@@ -1,8 +1,6 @@
-[← 图鉴](../README.md) · [Gallery](../README.en.md) · [下一位 调色尾 / Swatch →](swatch.md)
+[← 图鉴](../README.md) · [Gallery](../README.en.md)
 
-# 06　乌溜 · Inky
-
-乌溜有两档速度。马上到，和彻底化了。  Inky has two speeds. On my way, and a puddle on the floor.
+# 06　历史素材 · Archive
 
 点表情取透明原图。  Tap a sticker for the full PNG.
 

@@ -1,5 +1,7 @@
 """从指定的成品清单构建发行包，原档案、时间戳与本机属性均不带入。"""
+import base64
 import hashlib
+import json
 from pathlib import Path
 import re
 import sys
@@ -19,7 +21,9 @@ FILES = [
     *[f'references/{s}.png' for s in ('六种性格', '取景前', '同形异材', '四处小改动', '并排')]
 ]
 SKILL_FILES = {f'{SKILL}/{f}': PREFIX + f for f in FILES}
-GUIDES = {f: 'starter/' + f for f in ['从这里开始.html', 'START-HERE.en.md']}
+GUIDES = {f: 'starter/' + f for f in [
+    '从这里开始.html', 'START-HERE.html', 'START-HERE.md', 'START-HERE.en.md',
+    'lesson/start.css', 'lesson/start.js']}
 EXAMPLE = {f'puddle/{s}.png': f'examples/puddle/{s}.png' for s in [
     *[f'{i:02}' for i in range(1, 13)], 'icon-32', 'icon-64',
     'preview', 'character-board', 'sticker-board']}
@@ -36,7 +40,16 @@ def write_package(out, suffix, files):
             item = ZipInfo(name, (2026, 1, 1, 0, 0, 0))
             item.create_system = 3
             item.external_attr = 0o100644 << 16
-            archive.writestr(item, source.read_bytes(), compress_type=ZIP_DEFLATED, compresslevel=9)
+            data = source.read_bytes()
+            if src.startswith('starter/') and source.suffix in {'.html', '.md'}:
+                data = data.replace(b'../examples/puddle/', b'puddle/')
+            if name == 'lesson/start.js':
+                # 本地网页不能直接下载旁边的文件。给四个保存按钮提供原始 PNG 字节。
+                images = {s + '.png': base64.b64encode(
+                    (ROOT / EXAMPLE[f'puddle/{s}.png']).read_bytes()).decode('ascii')
+                    for s in ('05', '09', '11', '12')}
+                data = data.replace(b'const stickers = {}', b'const stickers = ' + json.dumps(images).encode('ascii'))
+            archive.writestr(item, data, compress_type=ZIP_DEFLATED, compresslevel=9)
     return hashlib.sha256(path.read_bytes()).hexdigest() + '  ' + path.name
 
 
@@ -46,9 +59,9 @@ def main():
     if any(out.iterdir()):
         raise SystemExit('请指定新的空目录 / Use an empty output directory.')
     sums = [write_package(out, '', SKILL_FILES),
-            write_package(out, '-starter', {**SKILL_FILES, **GUIDES}),
+            write_package(out, '-first-lesson', {**SKILL_FILES, **GUIDES, **EXAMPLE}),
             write_package(out, '-example', EXAMPLE)]
-    (out / 'SHA256SUMS.txt').write_bytes(('\n'.join(sums)+'\n').encode('ascii'))
+    (out / 'FIRST-LESSON-SHA256SUMS.txt').write_bytes(('\n'.join(sums)+'\n').encode('ascii'))
     print('\n'.join(sums))
 
 

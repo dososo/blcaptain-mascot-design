@@ -1,22 +1,117 @@
 [← Home](../README.en.md) · [中文](README.md) · [Prompts and files](../docs/guide.en.md)
 
-# Ten mascots, ninety replies
+# Nine characters, 81 replies
 
-**Choose a spokesperson.** Hush will listen. Inky is already on the way. If you’re still in bed, Dusk can cover for you.
-
-[Get the offline gallery](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip) · [Get all 90 stickers](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)
-
-On the left, the app icon, five sampled colors and three views. On the right, nine individual reactions. Click a spread to pick any of the nine stickers. Open the two Chinese presentation boards or a favorite text-free sticker under each image.
-
-Follow [the starter guide](../starter/START-HERE.en.md) from the [starter ZIP](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-starter-3.1.1.zip). Then open a new Codex chat and type `$mascot-design-icon` followed by any brief below. The briefs are written to help you try the idea. Your results will vary.
+**Choose an everyday predicament.** Want to hear a secret? Need another bedtime story? Click a name to open a nine-sticker picker. Tap a sticker for the transparent PNG.
 
 <a name="cast"></a>
 
-[01 Pop](#pop) · [02 Puff](#puff) · [03 Dusk](#dusk) · [04 Hush](#hush) · [05 Pip](#post) · [06 Inky](#ink) · [07 Swatch](#swatch) · [08 Chomp](#chomp) · [09 Puddle](#puddle) · [10 Purl](#yarn)
+[Puddle · Splash](replies/puddle.md)　·　[Hush · Listen](replies/hush.md)　·　[Chomp · Sneak a bite](replies/chomp.md)<br>
+[Pop · Peek](replies/pop.md)　·　[Puff · Hold it](replies/puff.md)　·　[Dusk · One more story](replies/dusk.md)<br>
+[Pip · Mail rush](replies/post.md)　·　[Purl · Hide](replies/yarn.md)　·　[Swatch · Blend in](replies/swatch.md)
+
+**Try directing three frames.** In each spread, find the icon, five colors, three views and nine poses. Read the tiny plot. Pick three files to tell it without words, then open the answer. There is more than one good cut.
+
+[Join the first lesson](../starter/START-HERE.en.md) to install the skill. In a fresh chat, type `$mascot-design-icon` and paste a brief below. These examples were written from finished artwork. Results will vary.
+
+File numbers follow the original archive. [All ten sets](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip) · [90 stickers](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)
+
+<a name="puddle"></a>
+
+## Puddle · Rainy-day adventures
+
+> My app gets kids out on rainy days. Design a mascot kit and show the icon first.
+
+[![Puddle’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-puddle.jpg)](replies/puddle.md)
+
+**Everyone walks around puddles. Puddle aims for every one.** The cuff, loop and chunky sole stay with the boot. The splash belongs to the landing. Even the cuff slumps at bedtime.
+
+Save the jump for making plans. Three kilometers later, reach for the flattened boot.
+
+[Icon](icons/09.png) · [Character](puddle/character-board.png) · [Sticker sheet](puddle/sticker-board.png) · [Get “Yay!”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png) · [Pick any of the nine](replies/puddle.md) · [Back to cast](#cast)
+
+**Tell it in three**　Jump in → sink further than expected → beg for a lift.
+
+<details>
+<summary>My cut, all nine filenames and the palette</summary>
+
+[05](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png) → [09](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/09.png) → [12](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/12.png)
+
+In the offline gallery, open `09-puddle/角色/` and use the PNG numbers below.
+
+- `04` Morning　`05` Yay!　`06` Ouch
+- `07` No fair　`08` Love this　`09` Help!
+- `10` Waaah　`11` Let’s go　`12` I’m spent
+
+`#FFD918` `#FD9E02` `#024A2F` `#89DCFD` `#019EF5`
+
+</details>
+
+<a name="hush"></a>
+
+## Hush · Voice notes
+
+> Draw a rabbit listening closely to a voice note. Show which side the sound comes from.
+
+[![Hush’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-hush.jpg)](replies/hush.md)
+
+**Hush is quiet. The ears do all the talking.** In the icon on the left, Hush lowers a paw and angles one ear toward the sound. In the “Go on” sticker, the paw comes back up to cup that ear.
+
+Send the listening pose to say “Go on.” Save the shush for the group chat at midnight.
+
+[Icon](icons/04.png) · [Character](../docs/art/boards/hush-role.jpg) · [Sticker sheet](../docs/art/boards/hush-stickers.jpg) · [Get “Go on”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/hush-04.png) · [Pick any of the nine](replies/hush.md) · [Back to cast](#cast)
+
+**Tell it in three**　“Want to hear a secret?” “Go on.” “It’s tomorrow’s exam.” “La la la!”
+
+<details>
+<summary>My cut, all nine filenames and the palette</summary>
+
+[04](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/hush-04.png) → [08](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/hush-08.png) → [09](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/hush-09.png)
+
+In the offline gallery, open `04-hush/角色/` and use the PNG numbers below.
+
+- `04` Go on　`05` Shh　`06` So happy
+- `07` Feeling shy　`08` Wow　`09` Not listening
+- `10` I could cry　`11` Hooray　`12` Bedtime
+
+`#A1F143` `#FEEFE9` `#F9A0AB` `#306E0E` `#6B3B24`
+
+</details>
+
+<a name="chomp"></a>
+
+## Chomp · Fridge inventory
+
+> Design a fridge inventory mascot caught sneaking a snack. Show the evidence.
+
+[![Chomp’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-chomp.jpg)](replies/chomp.md)
+
+**Chomp swears the fridge stayed shut. Check between the tusks.** Two cream whisker pads frame the blue ice cube. The tiny gap between the tusks holds the evidence.
+
+Send the taste test followed by “So cold!” The ice cube makes the second sticker a punchline.
+
+[Icon](icons/08.png) · [Character](../docs/art/boards/chomp-role.jpg) · [Sticker sheet](../docs/art/boards/chomp-stickers.jpg) · [Get “So cold!”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/chomp-07.png) · [Pick any of the nine](replies/chomp.md) · [Back to cast](#cast)
+
+**Tell it in three**　One midnight bite → instant brain freeze → blame the fridge.
+
+<details>
+<summary>My cut, all nine filenames and the palette</summary>
+
+[05](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/chomp-05.png) → [07](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/chomp-07.png) → [10](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/chomp-10.png)
+
+In the offline gallery, open `08-chomp/角色/` and use the PNG numbers below.
+
+- `04` Hi there　`05` One bite　`06` Hehe
+- `07` So cold!　`08` Please?　`09` Boohoo
+- `10` My fault?　`11` Too funny　`12` Zzz
+
+`#BE6C35` `#FEE6C9` `#73361A` `#73D8F2` `#FEF1E4`
+
+</details>
 
 <a name="pop"></a>
 
-## 01　Pop · Movie journal
+## Pop · Movie journal
 
 > Make a movie journal mascot who buys a ticket to a horror movie, then hides.
 
@@ -28,8 +123,12 @@ Try the peek on a spoiler cover. Switch to the 3D glasses when the reveal opens.
 
 [Icon](icons/01.png) · [Character](../docs/art/boards/pop-role.jpg) · [Sticker sheet](../docs/art/boards/pop-stickers.jpg) · [Get “One little peek”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-06.png) · [Pick any of the nine](replies/pop.md) · [Back to cast](#cast)
 
+**Tell it in three**　Front row seats → one very cautious peek → half a bucket of tears.
+
 <details>
-<summary>Sticker filenames and color values</summary>
+<summary>My cut, all nine filenames and the palette</summary>
+
+[11](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-11.png) → [06](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-06.png) → [10](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-10.png)
 
 In the offline gallery, open `01-pop/角色/` and use the PNG numbers below.
 
@@ -43,7 +142,7 @@ In the offline gallery, open `01-pop/角色/` and use the PNG numbers below.
 
 <a name="puff"></a>
 
-## 02　Puff · Breathing practice
+## Puff · Breathing practice
 
 > Draw a competitive pufferfish holding its breath until its cheeks balloon.
 
@@ -55,8 +154,12 @@ Compare the hold with the exhale. Can you tell which comes first without the cap
 
 [Icon](icons/02.png) · [Character](../docs/art/boards/puff-role.jpg) · [Sticker sheet](../docs/art/boards/puff-stickers.jpg) · [Get “Phew”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-06.png) · [Pick any of the nine](replies/puff.md) · [Back to cast](#cast)
 
+**Tell it in three**　First one to laugh loses. Hold your breath → spring a leak → roll over laughing.
+
 <details>
-<summary>Sticker filenames and color values</summary>
+<summary>My cut, all nine filenames and the palette</summary>
+
+[05](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-05.png) → [06](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-06.png) → [08](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-08.png)
 
 In the offline gallery, open `02-puff/角色/` and use the PNG numbers below.
 
@@ -70,7 +173,7 @@ In the offline gallery, open `02-puff/角色/` and use the PNG numbers below.
 
 <a name="dusk"></a>
 
-## 03　Dusk · Bedtime companion
+## Dusk · Bedtime companion
 
 > Give a bedtime story app a little bat. Let the bat figure out the blanket.
 
@@ -82,8 +185,12 @@ Use the yawn for a bedtime reminder. Save the upside-down goodnight for the end 
 
 [Icon](icons/03.png) · [Character](../docs/art/boards/dusk-role.jpg) · [Sticker sheet](../docs/art/boards/dusk-stickers.jpg) · [Get “Good night”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/dusk-12.png) · [Pick any of the nine](replies/dusk.md) · [Back to cast](#cast)
 
+**Tell it in three**　Beg for one more story → yawn at “once upon a time” → fall asleep before the dragon arrives.
+
 <details>
-<summary>Sticker filenames and color values</summary>
+<summary>My cut, all nine filenames and the palette</summary>
+
+[07](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/dusk-07.png) → [11](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/dusk-11.png) → [12](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/dusk-12.png)
 
 In the offline gallery, open `03-dusk/角色/` and use the PNG numbers below.
 
@@ -95,36 +202,9 @@ In the offline gallery, open `03-dusk/角色/` and use the PNG numbers below.
 
 </details>
 
-<a name="hush"></a>
-
-## 04　Hush · Voice notes
-
-> Draw a rabbit listening closely to a voice note. Show which side the sound comes from.
-
-[![Hush’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-hush.jpg)](replies/hush.md)
-
-**Hush is quiet. The ears do all the talking.** In the icon on the left, Hush lowers a paw and angles one ear toward the sound. In the “Go on” sticker, the paw comes back up to cup that ear.
-
-Send the listening pose to say “Go on.” Save the shush for the group chat at midnight.
-
-[Icon](icons/04.png) · [Character](../docs/art/boards/hush-role.jpg) · [Sticker sheet](../docs/art/boards/hush-stickers.jpg) · [Get “Go on”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/hush-04.png) · [Pick any of the nine](replies/hush.md) · [Back to cast](#cast)
-
-<details>
-<summary>Sticker filenames and color values</summary>
-
-In the offline gallery, open `04-hush/角色/` and use the PNG numbers below.
-
-- `04` Go on　`05` Shh　`06` So happy
-- `07` Feeling shy　`08` Wow　`09` Not listening
-- `10` I could cry　`11` Hooray　`12` Bedtime
-
-`#A1F143` `#FEEFE9` `#F9A0AB` `#306E0E` `#6B3B24`
-
-</details>
-
 <a name="post"></a>
 
-## 05　Pip · Slow mail
+## Pip · Slow mail
 
 > Make a mailbox for letters to your future self. It tries very hard to keep a secret.
 
@@ -136,8 +216,12 @@ Keep the slot shut while the letter is a draft. Raise the good-news flag once de
 
 [Icon](icons/05.png) · [Character](../docs/art/boards/post-role.jpg) · [Sticker sheet](../docs/art/boards/post-stickers.jpg) · [Get “Swamped”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/post-07.png) · [Pick any of the nine](replies/post.md) · [Back to cast](#cast)
 
+**Tell it in three**　Letter one → letter ninety-nine → the mailbox seals its lips.
+
 <details>
-<summary>Sticker filenames and color values</summary>
+<summary>My cut, all nine filenames and the palette</summary>
+
+[04](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/post-04.png) → [07](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/post-07.png) → [08](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/post-08.png)
 
 In the offline gallery, open `05-post/角色/` and use the PNG numbers below.
 
@@ -149,117 +233,9 @@ In the offline gallery, open `05-post/角色/` and use the PNG numbers below.
 
 </details>
 
-<a name="ink"></a>
-
-## 06　Inky · Doodle pad
-
-> Make an ink drop so eager to draw that it takes off before the pen touches paper.
-
-[![Inky’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-ink.jpg)](replies/ink.md)
-
-**Inky has two speeds. On my way, and a puddle on the floor.** A single brushstroke forms the body. It trails behind a sprint and spreads into a puddle when Inky runs out of steam.
-
-Cover the faces on the sprint and the puddle. You can still tell who has somewhere to be.
-
-[Icon](icons/06.png) · [Character](../docs/art/boards/ink-role.jpg) · [Sticker sheet](../docs/art/boards/ink-stickers.jpg) · [Get “I’m done”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/ink-12.png) · [Pick any of the nine](replies/ink.md) · [Back to cast](#cast)
-
-<details>
-<summary>Sticker filenames and color values</summary>
-
-In the offline gallery, open `06-ink/角色/` and use the PNG numbers below.
-
-- `04` Hehe　`05` On my way　`06` Cracking up
-- `07` Hmm?　`08` Love　`09` So annoying
-- `10` Sniff　`11` Oh no!　`12` I’m done
-
-`#FFEA06` `#201915` `#FFEFD2` `#EB321A` `#4F4031`
-
-</details>
-
-<a name="swatch"></a>
-
-## 07　Swatch · Color game
-
-> Make a chameleon for a color game. Which part of its body could be the color sample?
-
-[![Swatch’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-swatch.jpg)](replies/swatch.md)
-
-**Swatch takes a color chart everywhere. Just look at that tail.** Keep the curve unbroken from hip to tip. A backward glance turns the teal spiral into a color sample.
-
-Try the close look while comparing colors. Curl the tail into a heart when you find a favorite.
-
-[Icon](icons/07.png) · [Character](../docs/art/boards/swatch-role.jpg) · [Sticker sheet](../docs/art/boards/swatch-stickers.jpg) · [Get “Love”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/swatch-08.png) · [Pick any of the nine](replies/swatch.md) · [Back to cast](#cast)
-
-<details>
-<summary>Sticker filenames and color values</summary>
-
-In the offline gallery, open `07-swatch/角色/` and use the PNG numbers below.
-
-- `04` Hi!　`05` Let me see　`06` Not here
-- `07` Watching you　`08` Love　`09` What a scare
-- `10` Wiped out　`11` Yay　`12` Asleep
-
-`#F9677C` `#A4EE44` `#07B5A6` `#048862` `#FBDC4D`
-
-</details>
-
-<a name="chomp"></a>
-
-## 08　Chomp · Fridge inventory
-
-> Design a fridge inventory mascot caught sneaking a snack. Show the evidence.
-
-[![Chomp’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-chomp.jpg)](replies/chomp.md)
-
-**Chomp swears the fridge stayed shut. Check between the tusks.** Two cream whisker pads frame the blue ice cube. The tiny gap between the tusks holds the evidence.
-
-Send the taste test followed by “So cold!” The ice cube makes the second sticker a punchline.
-
-[Icon](icons/08.png) · [Character](../docs/art/boards/chomp-role.jpg) · [Sticker sheet](../docs/art/boards/chomp-stickers.jpg) · [Get “So cold!”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/chomp-07.png) · [Pick any of the nine](replies/chomp.md) · [Back to cast](#cast)
-
-<details>
-<summary>Sticker filenames and color values</summary>
-
-In the offline gallery, open `08-chomp/角色/` and use the PNG numbers below.
-
-- `04` Hi there　`05` One bite　`06` Hehe
-- `07` So cold!　`08` Please?　`09` Boohoo
-- `10` My fault?　`11` Too funny　`12` Zzz
-
-`#BE6C35` `#FEE6C9` `#73361A` `#73D8F2` `#FEF1E4`
-
-</details>
-
-<a name="puddle"></a>
-
-## 09　Puddle · Rainy-day adventures
-
-> My app gets kids out on rainy days. Design a mascot kit and show the icon first.
-
-[![Puddle’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-puddle.jpg)](replies/puddle.md)
-
-**Everyone walks around puddles. Puddle aims for every one.** The cuff, loop and chunky sole stay with the boot. The splash belongs to the landing. Even the cuff slumps at bedtime.
-
-Save the jump for making plans. Three kilometers later, reach for the flattened boot.
-
-[Icon](icons/09.png) · [Character](puddle/character-board.png) · [Sticker sheet](puddle/sticker-board.png) · [Get “Yay!”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png) · [Pick any of the nine](replies/puddle.md) · [Back to cast](#cast)
-
-<details>
-<summary>Sticker filenames and color values</summary>
-
-In the offline gallery, open `09-puddle/角色/` and use the PNG numbers below.
-
-- `04` Morning　`05` Yay!　`06` Ouch
-- `07` No fair　`08` Love this　`09` Help!
-- `10` Waaah　`11` Let’s go　`12` I’m spent
-
-`#FFD918` `#FD9E02` `#024A2F` `#89DCFD` `#019EF5`
-
-</details>
-
 <a name="yarn"></a>
 
-## 10　Purl · Knitting journal
+## Purl · Knitting journal
 
 > Make a shy cat for a knitting journal. What gives it away when it hides in the yarn?
 
@@ -271,8 +247,12 @@ Keep the peek and the hiding pose together. The second one comes in handy when s
 
 [Icon](icons/10.png) · [Character](../docs/art/boards/yarn-role.jpg) · [Sticker sheet](../docs/art/boards/yarn-stickers.jpg) · [Get “I’m hidden”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/yarn-06.png) · [Pick any of the nine](replies/yarn.md) · [Back to cast](#cast)
 
+**Tell it in three**　Did someone call me? → You can’t see me → Gotcha!
+
 <details>
-<summary>Sticker filenames and color values</summary>
+<summary>My cut, all nine filenames and the palette</summary>
+
+[05](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/yarn-05.png) → [06](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/yarn-06.png) → [11](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/yarn-11.png)
 
 In the offline gallery, open `10-yarn/角色/` and use the PNG numbers below.
 
@@ -281,6 +261,37 @@ In the offline gallery, open `10-yarn/角色/` and use the PNG numbers below.
 - `10` For you　`11` Pounce!　`12` Sleepy
 
 `#21E9F2` `#EF3741` `#B41F29` `#FEE9D5` `#F6898E`
+
+</details>
+
+<a name="swatch"></a>
+
+## Swatch · Color game
+
+> Make a chameleon for a color game. Which part of its body could be the color sample?
+
+[![Swatch’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-swatch.jpg)](replies/swatch.md)
+
+**Swatch takes a color chart everywhere. Just look at that tail.** Keep the curve unbroken from hip to tip. A backward glance turns the teal spiral into a color sample.
+
+Try the close look while comparing colors. Curl the tail into a heart when you find a favorite.
+
+[Icon](icons/07.png) · [Character](../docs/art/boards/swatch-role.jpg) · [Sticker sheet](../docs/art/boards/swatch-stickers.jpg) · [Get “Love”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/swatch-08.png) · [Pick any of the nine](replies/swatch.md) · [Back to cast](#cast)
+
+**Tell it in three**　Study the color → try to disappear into it → wait, you can still see me?
+
+<details>
+<summary>My cut, all nine filenames and the palette</summary>
+
+[05](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/swatch-05.png) → [06](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/swatch-06.png) → [09](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/swatch-09.png)
+
+In the offline gallery, open `07-swatch/角色/` and use the PNG numbers below.
+
+- `04` Hi!　`05` Let me see　`06` Not here
+- `07` Watching you　`08` Love　`09` What a scare
+- `10` Wiped out　`11` Yay　`12` Asleep
+
+`#F9677C` `#A4EE44` `#07B5A6` `#048862` `#FBDC4D`
 
 </details>
 

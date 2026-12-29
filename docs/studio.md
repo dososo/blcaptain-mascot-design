@@ -1,4 +1,4 @@
-[← 回首页](../README.md) · [English](studio.en.md) · [十个角色](../examples/README.md)
+[← 回首页](../README.md) · [English](studio.en.md) · [九个角色](../examples/README.md)
 
 # 画室里，椅子也笑场
 
@@ -24,6 +24,21 @@ $mascot-design-icon
 短绒。并排给我看，
 保留三张独立方图。
 ```
+
+### 加一场戏　第三排，请安静
+
+灯暗了，银幕上刚打出「请保持安静」，第三排就抖了起来。别画拟声字，怎么让人看出是谁笑出了声？
+
+1. **憋住。** 坐垫几乎放平，只许一个角偷偷抬起来。
+2. **没憋住。** 椅背往后仰，坐垫弹起来，中间露出一大块深色的笑口。
+3. **装没事。** 椅背坐直，坐垫落下。偏偏刚才那一角还翘着。
+
+<details>
+<summary>最后一格，为什么还留着那一角？</summary>
+
+它把自己出卖了。用手指遮住眼睛，光看坐垫还能猜出它在偷笑，这场戏就讲通了。上图展示同一姿势的三种材质，这三格剧情留给你练习。
+
+</details>
 
 ## 认识六位早来的朋友
 
@@ -84,6 +99,6 @@ $mascot-design-icon
 
 把自己的图标也缩小看看。请朋友先说「看见了谁」，再说「它在做什么」。等他答完，你再介绍产品。
 
-[拿八种用法去试](guide.md) · [看九十张表情](../examples/README.md) · [给画室出道题](https://github.com/dososo/blcaptain-mascot-design/issues)
+[拿八种用法去试](guide.md) · [挑一张表情](../examples/README.md) · [给画室出道题](https://github.com/dososo/blcaptain-mascot-design/issues)
 
 过往案例含 AI 辅助创作，画面为静态设计。© BLCaptain · [CC BY 4.0](../LICENSE-docs) · [许可说明](../NOTICE)

@@ -3,267 +3,119 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>从这里开始 · 吉祥物与应用图标 3.1.1</title>
-<style>
-*{box-sizing:border-box}
-:root{--ink:#163f39;--sub:#44645e;--line:#c7d9cd;--action:#00634c;--sun:#ffdb73;--light:#e6f3e9;--paper:#fffdf6}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;overflow-wrap:anywhere}
-main,header,footer{width:min(960px,92%);margin:auto}
-a{color:var(--action);text-underline-offset:4px}
-header,nav,.intro,footer,.actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
-header{padding:16px 0;border-bottom:1px solid var(--line)}
-header b{font-size:18px;letter-spacing:.04em}
-header small{margin-left:9px;font-size:13px;letter-spacing:0;color:var(--sub)}
-nav{gap:2px}
-nav a{display:grid;place-items:center;text-decoration:none;min-height:44px;padding:0 11px;border-radius:10px;font-size:16px;font-weight:650}
-nav a:hover,summary:hover{color:var(--action);background:var(--light)}
-.intro{padding:50px 0 42px;gap:22px}
-h1,h2,h3,p,figure,blockquote,dl,dd{margin:0}
-h1{font-size:clamp(27px,5vw,50px);line-height:1.25;letter-spacing:-.03em}
-h1 span{color:#dd472c}
-.intro p{margin-top:9px;max-width:35em}
-figure{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;max-width:248px;padding:0 8px;text-align:center}
-figure img{width:64px;height:64px;border-radius:18px;box-shadow:0 0 0 3px white,0 4px 12px #153f3822}
-figure img:first-child{transform:rotate(-9deg)}
-figure img:nth-child(2){transform:translateY(-7px)}
-figure img:nth-child(3){transform:rotate(9deg)}
-figcaption{width:100%;font-size:14px;color:var(--sub);margin-top:3px}
-section{display:grid;grid-template-columns:minmax(170px,23%) minmax(0,1fr);gap:0 4%;padding:35px 0 38px;border-top:1px solid var(--line)}
-h2{font-size:26px;line-height:1.4}
-h2 span{display:block;color:var(--action);font:700 16px/1.5 ui-monospace,monospace;letter-spacing:.08em;margin-bottom:8px}
-h3,summary,dt{font-size:18px;font-weight:700}
-p+p,.say+p,p+.say,.say+.say,details+p,p+details{margin-top:12px}
-.note{font-size:15px;color:var(--sub)}
-strong{font-weight:750}
-code{font:.95em/1.6 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
-ol{padding-left:1.45em;margin:0}
-li+li{margin-top:8px}
-li::marker{font-weight:700;color:var(--action)}
-fieldset{padding:0;margin:20px 0 0;border:none;min-width:0}
-legend{font-weight:700;margin:0 0 8px;padding:0}
-label{position:relative;display:inline-flex;min-height:46px;align-items:center;padding:8px 15px;cursor:pointer;border-radius:12px;border:1px solid var(--line);font-size:16px;font-weight:700}
-input{position:absolute;width:1px;height:1px;opacity:0}
-input:checked+label{background:var(--sun);border-color:var(--sun)}
-input:checked+label:before{content:"✓";margin-right:.35em}
-input:focus-visible+label,:focus-visible{outline:3px solid #bf3f24;outline-offset:3px}
-#only:checked~.personal,#all:checked~.project{display:none}
-fieldset>div{margin-top:10px}
-.say{background:var(--light);border-radius:17px;padding:19px 22px}
-.say p{user-select:text;-webkit-user-select:text}
-.actions{margin-top:12px;justify-content:flex-start}
-button{appearance:none;cursor:pointer;padding:10px 17px;min-height:44px;border:0;border-radius:11px;font:inherit;line-height:1.45;font-size:16px;font-weight:700;background:var(--action);color:white}
-button:hover{background:#084838}
-button:active{transform:translateY(1px)}
-.actions span{font-size:15px;flex:1 1 12em}
-details{border-top:1px solid var(--line);padding:4px 0}
-summary{cursor:pointer;padding:12px 4px;border-radius:8px}
-details[open]{padding-bottom:18px}
-details[open] summary{color:var(--action)}
-details p{padding:0 4px}
-details .say p{padding:0}
-dl{margin-top:16px}
-dl div{padding:12px 0;display:grid;grid-template-columns:8em 1fr;border-top:1px solid var(--line);gap:0 1em}
-dd{min-width:0}
-footer{border-top:1px solid var(--line);color:var(--sub);font-size:15px;padding:21px 0 38px}
-@media(max-width:820px){
-  .intro{padding:30px 0}
-  .intro div{flex:1 1 365px}
-  section{display:block;padding:28px 0}
-  h2{margin-bottom:15px;font-size:23px}
-  h2 span{display:inline;margin-right:10px}
-}
-@media(max-width:650px){
-  body{font-size:16px}
-  main,header,footer{width:90%}
-  header{padding:14px 0 6px;gap:4px}
-  nav{width:100%}
-  nav a{padding:0 4px}
-  .intro{display:block;padding:25px 0}
-  h1{font-size:clamp(24px,7.9vw,38px)}
-  figure{margin-top:22px;padding:0;align-items:center;justify-content:flex-start;max-width:100%;gap:5px}
-  figure img{width:44px;height:44px;border-radius:13px}
-  figure img:nth-child(2){transform:translateY(-4px)}
-  figcaption{width:auto;text-align:left;margin:0 0 0 9px;font-size:13px}
-  label{padding:8px 10px;font-size:15px}
-  .say{padding:15px}
-  dl div{display:block}
-  h3,summary,dt{font-size:17px}
-  .actions span:empty{display:none}
-}
-@media print{header nav,footer,.actions{display:none}section{display:block}h2{margin-bottom:1em}}
-</style>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; script-src 'self' file:; style-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>踩踩的第一堂课 · 万物有戏</title>
+<link rel="stylesheet" href="lesson/start.css">
+<script src="lesson/start.js" defer></script>
 </head>
 <body id="top">
 <header>
-  <b>吉祥物与应用图标<small>3.1.1</small></b>
-  <nav aria-label="使用步骤">
-    <a href="#install">安装</a><a href="#draw">开画</a><a href="#files">拿图</a><a href="#next">续作</a><a href="#help">排错</a>
-  </nav>
+  <a class="brand" href="#top"><img src="../examples/puddle/icon-64.png" alt="">万物有戏 <small>3.1.1</small></a>
+  <nav aria-label="使用步骤"><a href="#install">安装</a><a href="#check">确认</a><a href="#draw">开画</a><a href="#decide">定稿</a><a href="#files">拿图</a><a href="#next">续作</a><a href="#help">排错</a></nav>
+  <a lang="en" href="START-HERE.html">English</a>
 </header>
 <main>
-  <div class="intro">
+  <div class="hero">
     <div>
-      <h1>一句话，画个新朋友<span>。</span></h1>
-      <p>说说你做的应用，或挑件喜欢的小东西。让 Codex 给它画一枚图标、一套角色和九张能单独发的表情。</p>
+      <div class="eyebrow">吉祥物第一课</div>
+      <h1>说好只踩一个。</h1>
+      <p>雨停了，踩踩答应只踩一个水洼。它没说那个水洼有多深。</p>
+      <a class="pill" href="#install">跟着画一套 ↓</a>
     </div>
-    <figure>
-      <img src="data:image/png;base64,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" alt="戴着红盖子的咕嘟">
-      <img src="data:image/png;base64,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" alt="戴耳机的哼哼">
-      <img src="data:image/png;base64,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" alt="盯着鼻尖雨滴的啪嗒">
-      <figcaption>原创图标示例</figcaption>
-    </figure>
+    <img src="../examples/puddle/11.png" alt="一只兴冲冲的黄色雨靴">
   </div>
-  <section id="install">
-    <h2><span>01</span>装到哪里</h2>
-    <div>
-      <ol>
-        <li><strong>解压到一个新文件夹</strong>，找到同时放着本页和 <code>mascot-design-icon</code> 文件夹的那一层。第一次试用，保留这一层做你的项目就好。</li>
-        <li>在电脑上打开 <strong>Codex</strong>（使用 ChatGPT 桌面应用时，切到 Codex），把上面那一层作为本地项目打开。已有项目就先把整个 <code>mascot-design-icon</code> 复制到项目主文件夹，再打开那个项目。同名先停，别覆盖。</li>
-        <li>在项目里新建对话。选好下方的范围，复制对应的话，<strong>粘贴到 Codex 里发送</strong>。本页只帮你复制文字。</li>
-      </ol>
-      <fieldset>
-        <legend>选择使用范围</legend>
-        <input type="radio" id="only" name="scope" checked><label for="only">仅本项目</label>
-        <input type="radio" id="all" name="scope"><label for="all">个人多项目</label>
-        <p id="scope-note" class="note" role="status"></p>
-        <noscript>切换范围不会自动更改剪贴板，请重新复制当前范围的安装请求。</noscript>
-        <div class="project">
-          <p class="note">第一次推荐用这个。以后回到这个项目继续画。</p>
-          <blockquote class="say" data-action="复制项目安装请求"><p>请把项目主文件夹里的 mascot-design-icon 整个复制到本项目的 .agents/skills/mascot-design-icon，缺的父目录可以创建。先核对源 SKILL.md 的名称、版本 3.1.1 和配套文件。缺件、已安装同名技能或没权限就停下告诉我。不覆盖、不运行脚本、不改配置。复制后比对文件，告诉我已安装的 SKILL.md 完整路径和版本。</p></blockquote>
-        </div>
-        <div class="personal">
-          <p class="note">在这台电脑上，自己不同项目里都要用。可能需要你允许写入个人技能目录。</p>
-          <blockquote class="say" data-action="复制个人安装请求"><p>请把项目主文件夹里的 mascot-design-icon 整个复制到我的个人技能目录 ~/.agents/skills/mascot-design-icon，缺的父目录可以创建。先核对源 SKILL.md 的名称、版本 3.1.1 和配套文件。缺件、已安装同名技能或没权限就停下告诉我。不覆盖、不运行脚本、不改配置。复制后比对文件，告诉我已安装的 SKILL.md 完整路径和版本。</p></blockquote>
-        </div>
-      </fieldset>
-      <p class="note">复制按钮用不了时，直接拖选或长按浅绿色区域里的文字，选「复制」。</p>
+  <div class="scene">
+    <h2>「回家的路还长，走得动吗？」</h2>
+    <p class="note">替踩踩选一张回话。试用现成贴纸，无需安装，也不消耗生图额度。</p>
+    <div class="replies" hidden role="radiogroup" aria-label="选择一张表情">
+      <input id="r05" type="radio" name="reply" value="05" data-line="鞋底离开水面。它还想再来一下。" ><label for="r05"><img src="../examples/puddle/05.png" alt="">好耶！</label>
+      <input id="r09" type="radio" name="reply" value="09" data-line="靴子陷进水里，眼睛瞪圆了。" ><label for="r09"><img src="../examples/puddle/09.png" alt="">救命呀</label>
+      <input id="r12" type="radio" name="reply" value="12" data-line="连靴筒都站不住了。今天的步数到此为止。" checked><label for="r12"><img src="../examples/puddle/12.png" alt="">累扁了</label>
     </div>
-  </section>
-  <section id="check">
-    <h2><span>02</span>确认装好了</h2>
-    <div>
-      <p>在要画图的项目里<strong>新建对话</strong>。从「技能」找「吉祥物与应用图标」，也可试着输入 <code>@</code> 搜索。使用 <code>$</code> 的界面可输入 <code>$mascot-design-icon</code>。</p>
-      <blockquote class="say" data-action="复制确认请求"><p>请打开本对话已发现的 mascot-design-icon 技能，告诉我实际读到的 SKILL.md 路径、名称和版本。没发现请直说，别用解压出来的原始副本代替，先不画图。</p></blockquote>
-      <p>核对回复中的版本是 <strong>3.1.1</strong>，路径和安装时一致，末尾是 <code>.agents/skills/mascot-design-icon/SKILL.md</code>。<a href="#help">没找到？</a></p>
+    <div class="result" hidden><span id="reply" role="status"></span><a class="pill" id="save" href="../examples/puddle/12.png" download="12.png">打开 12.png</a></div>
+    <p class="note">原图也在解压包的 puddle 文件夹里。如果浏览器打开了图片，可以右键另存。</p>
+    <div id="fallback"><p><a href="../examples/puddle/05.png" target="_blank" rel="noopener">05 好耶</a> · <a href="../examples/puddle/09.png" target="_blank" rel="noopener">09 救命呀</a> · <a href="../examples/puddle/12.png" target="_blank" rel="noopener">12 累扁了</a></p><p class="note">关闭脚本时，请直接取文件并手动复制示范文字。</p></div>
+  </div>
+  <section id="install"><h2><span>01</span>先把技能放好</h2><div>
+    <p>接下来要用能读写项目、看图和生成图片的电脑端 Codex。技能不含模型和额度。先了解所用服务的费用和素材处理方式，只用有权使用的内容。</p>
+    <ol>
+      <li>完整解压新手包。找到同时有本页和 <code>mascot-design-icon</code> 文件夹的那一层。</li>
+      <li>在 Codex 中把这一层作为项目打开。先读技能文件，确认愿意启用。</li>
+      <li>保留「仅本项目」，复制下面一段，粘贴到项目对话里发送。</li>
+    </ol>
+    <details><summary>想装到手头已有的项目？</summary>
+    <p>先检查有没有同名文件夹，已有副本先比较版本。把完整的 <code>mascot-design-icon</code> 文件夹复制到项目主目录，再打开那个项目，别覆盖旧文件。</p></details>
+    <fieldset id="scope"><legend>使用范围</legend>
+      <div class="options"><input type="radio" id="only" name="scope" checked><label for="only">仅本项目</label>
+      <input type="radio" id="all" name="scope"><label for="all">个人多项目</label></div>
+      <p id="scope-note" class="note" role="status"></p>
+      <div class="project"><blockquote class="say" data-action="复制项目安装请求"><p>请把项目主文件夹里的 mascot-design-icon 整个复制到本项目的 .agents/skills/mascot-design-icon，缺的父目录可以创建。先核对源 SKILL.md 的名称、版本 3.1.1 和配套文件。缺件、已安装同名技能或没权限就停下告诉我。不覆盖、不运行脚本、不改配置。复制后比对文件，告诉我已安装的 SKILL.md 完整路径和版本。</p></blockquote></div>
+      <div class="personal"><p class="note">供同一台电脑的其他项目使用，可能需要允许写入个人目录。</p><blockquote class="say" data-action="复制个人安装请求"><p>请把项目主文件夹里的 mascot-design-icon 整个复制到我的个人技能目录 ~/.agents/skills/mascot-design-icon，缺的父目录可以创建。先核对源 SKILL.md 的名称、版本 3.1.1 和配套文件。缺件、已安装同名技能或没权限就停下告诉我。不覆盖、不运行脚本、不改配置。复制后比对文件，告诉我已安装的 SKILL.md 完整路径和版本。</p></blockquote></div>
+    </fieldset>
+    <p class="note">看到安装路径和 3.1.1 就能往下走。若复制按钮不可用，请直接选中蓝框里的文字复制。</p>
+  </div></section>
+  <section id="check"><h2><span>02</span>在新对话里找到它</h2><div>
+    <p>在刚才的项目里<strong>新建一个对话</strong>，发下面这句。这一步只检查环境，先不画图。</p>
+    <blockquote class="say" data-action="复制检查请求"><p>请打开本对话已发现的 mascot-design-icon 技能，告诉我实际读到的 SKILL.md 路径、名称和版本。没发现请直说，别用解压出来的原始副本代替，另查能否看图、生成图片、保存文件。没有实测的能力请说明。先不画图。</p></blockquote>
+    <p>要看到版本 <b>3.1.1</b>，安装路径要和上一步相同，以 <code>.agents/skills/mascot-design-icon/SKILL.md</code> 结尾。只读到解压目录，就回去查安装位置。</p>
+    <p class="note">技能列表里显示「吉祥物与应用图标」。缺少生图能力时先练上面的选图，再看<a href="#help">排错</a>。</p>
+  </div></section>
+  <section id="draw"><h2><span>03</span>先等那一声「啪嗒」</h2><div>
+    <p>现在发第一句。想让人一眼看出它喜欢下雨，就把画面停在鞋底碰到水的那一刻。</p>
+    <blockquote class="say" data-action="复制第一句话"><p>$mascot-design-icon 我做了个小朋友雨天出门探险的应用。主角是一只黄色雨靴，黄翻口，深绿齿底，专挑水洼踩。先画它刚踩出水花那一刻的图标。给我看方图和小图预览，等我选定再继续。</p></blockquote>
+    <p>先收到一枚图标和小图对照。生成会有变化。下面是踩踩定稿的实寸预览。</p>
+    <a target="_blank" rel="noopener" title="新标签页打开原图" href="../examples/puddle/preview.png"><img class="preview" src="../examples/puddle/preview.png" width="448" alt="浅色、深色、圆角、圆形和灰度下的踩踩"></a>
+    <p class="note">窄屏会缩图。点开原图，在电脑上按 100% 查看。</p>
+  </div></section>
+  <section id="decide"><h2><span>04</span>它像雨靴，还是水桶？</h2><div>
+    <p>挡住名字。鞋头往前探，齿底在下面，水花接住鞋底。缩到 32 像素，还能看出是哪只鞋、在做什么吗？</p>
+    <details><summary>看成水桶了，先改一处</summary>
+    <blockquote class="say" data-action="复制改稿请求"><p>小图看着像水桶。保留配色和表情，让鞋头再往前探，露出深绿的齿底。新旧两版并排缩小看，别盖掉原稿。</p></blockquote>
+    <p>用同样大小比较两版。若问题不同，把第一句换成你第一眼看到的东西。</p></details>
+    <h3>选中一张，接着做整套</h3>
+    <p>明确说是哪张，或者重新附上定稿。只需要图标的话就可以在这里收工。</p>
+    <blockquote class="say" data-action="复制整套请求"><p>就用我选中的这版。以同一张定稿为准，保留黄翻口和绿齿底。画主视觉、正侧背三视图和九张无字透明表情。其中三张依次演出跳进水洼、发现水太深、累得靴筒瘪下去。另交三档图标、实寸预览、角色板和表情板。保留原画和续作资料，给我完整作品包。</p></blockquote>
+  </div></section>
+  <section id="files"><h2><span>05</span>找出能发的那张</h2><div>
+    <p>先看角色板的造型和颜色，再挑一句回话。点开会在新标签页显示原图。</p>
+    <div class="shelf"><a target="_blank" rel="noopener" title="新标签页打开原图" href="../examples/puddle/character-board.png"><img loading="lazy" src="../examples/puddle/character-board.png" alt="">角色展示板</a><a target="_blank" rel="noopener" title="新标签页打开原图" href="../examples/puddle/sticker-board.png"><img loading="lazy" src="../examples/puddle/sticker-board.png" alt="">表情包展示板</a></div>
+    <dl>
+      <dt>跟练样例</dt><dd>打开解压包里的 <code>puddle/12.png</code>。你会看见瘪成一团的踩踩。<code>05.png</code> 是「好耶」。</dd>
+      <dt>你自己的成品</dt><dd>如果拿到的是压缩包，先完整解压。看 <code>输出</code> 里的两张板、三档图标和预览。再按 <code>角色.json</code> 的顺序去 <code>角色</code> 取件。01–03 是正侧背，04–12 是九张无字透明表情。你的第 12 张可能在笑。</dd>
+    </dl>
+    <details><summary>能看见图，却找不到文件</summary><blockquote class="say" data-action="复制取件请求"><p>请把这套成品的图标、两张展示板、九张单图和整包路径列出来，让我能逐个打开。帮我找出「累扁了」那一张。没有对应文件就直说，先别补画。</p></blockquote></details>
+  </div></section>
+  <section id="next"><h2><span>06</span>又一个水洼！</h2><div>
+    <p>刚才还要抱的踩踩突然从怀里弹了出去。猜猜它看见了什么？</p>
+    <details><summary>看它下一秒的动作</summary>
+      <a id="encore" href="../examples/puddle/11.png" download="11.png"><img class="preview" width="230" src="../examples/puddle/11.png" alt="靴筒弹起，踩踩又冲了出去">打开 11.png</a>
+      <p>刚才的靴筒瘪着，现在它挺起来了。上面用的是现成的第 11 号图。下面试着为自己的角色另添一张。</p>
+    </details>
+    <p>在自己的完整作品包里，附上 <code>原画.png</code>、三个转面和 <code>输出/续作.md</code>。只有教学样例时，改用 1024 图标与 01–03 参考，造型可能会有差异。</p>
+    <blockquote class="say" data-action="复制续作请求"><p>$mascot-design-icon 延续我附图里的造型。若附有续作说明，沿用里面的设定。补画一张「等等，前面还有一个！」靴筒一下子弹了起来，鞋尖已经朝向水洼。另存透明单图，保留原套。</p></blockquote>
+    <div id="custom" hidden>
+      <h3>轮到你的主角了</h3>
+      <p>改下面三处，蓝框里会变成你的第一句话。留空时使用示例。内容只在当前页面组合。</p>
+      <div class="fields"><label>帮谁做什么<input type="text" maxlength="110" autocomplete="off" placeholder="提醒我给花浇水"></label><label>谁来演<input type="text" maxlength="110" autocomplete="off" placeholder="一只小水壶"></label><label>它在干什么<input type="text" maxlength="110" autocomplete="off" placeholder="踮起脚尖够最高的花瓣"></label></div>
+      <blockquote class="say" data-action="复制我的创意"><p>$mascot-design-icon 画一只踮脚浇花的小水壶，先给我看图标。</p></blockquote>
     </div>
-  </section>
-  <section id="draw">
-    <h2><span>03</span>画第一套</h2>
-    <div>
-      <p>把「提醒我下雨前收衣服」换成你的想法。也可以原样发，先试试看。</p>
-      <blockquote class="say" data-action="复制第一句话"><p>用 $mascot-design-icon 给提醒我下雨前收衣服的应用做套吉祥物，先给我看图标，再给角色展示板、九宫格表情包展示板和完整作品包。</p></blockquote>
-      <p class="note">创作需要 Codex 能看图、生成图片和保存本地文件。技能包不含模型，出图会使用你已有的服务和额度。</p>
-      <details>
-        <summary>只想要一枚图标</summary>
-        <blockquote class="say" data-action="复制图标请求"><p>用 $mascot-design-icon 给一款散步时记录鸟鸣的应用只做一枚图标，给我独立方图和小尺寸预览。</p></blockquote>
-      </details>
-      <details>
-        <summary>想画一组能发给朋友的表情</summary>
-        <blockquote class="say" data-action="复制表情请求"><p>用 $mascot-design-icon 把一只总想赖床的闹钟画成九张聊天表情，只要九宫格表情包展示板和能单独发的透明图片。</p></blockquote>
-      </details>
-      <details>
-        <summary>有参考图，想借它的画风</summary>
-        <p>附上有权使用的图，或给出项目内的文件名。想保留图里那位角色，直接看<a href="#next">续作</a>。</p>
-        <blockquote class="say" data-action="复制参考请求"><p>用 $mascot-design-icon 只参考附图的圆润轮廓和暖色，给记账应用画个全新角色，不沿用原角色的脸和配件。</p></blockquote>
-      </details>
-    </div>
-  </section>
-  <section id="files">
-    <h2><span>04</span>拿到图片</h2>
-    <div>
-      <p>点开回复里的图片和作品包。把作品包解压到新文件夹，进入这次的角色目录。下面是标准全套的取图位置。</p>
-      <dl>
-        <div><dt>用图标</dt><dd>在「输出」找 <code>图标-1024.png</code>、<code>图标-64.png</code> 和 <code>图标-32.png</code>。查小图效果用 <code>实寸预览.png</code>。</dd></div>
-        <div><dt>看完整设计</dt><dd>在「输出」打开 <code>角色展示板.png</code> 和 <code>表情包展示板.png</code>。横幅是外层的 <code>主视觉.png</code>。</dd></div>
-        <div><dt>发一张表情</dt><dd>在「角色」挑 <strong>04.png 至 12.png</strong>，一共九张透明表情。<code>01.png</code> 至 <code>03.png</code> 展示三个角度的造型。</dd></div>
-        <div><dt>留着接着画</dt><dd>保留整套，尤其是 <code>原画.png</code>、「角色」文件夹和 <code>输出/续作.md</code>。续作说明里也能查到表情编号。</dd></div>
-      </dl>
-      <p class="note">只要单项，就取这次约好的图片。通用方图用于设计和预览，应用上架还要按目标平台处理。</p>
-    </div>
-  </section>
-  <section id="next">
-    <h2><span>05</span>接着画</h2>
-    <div>
-      <h3>让同一个角色再说一句</h3>
-      <p>把上次的作品包完整解压到项目里。若有多套，写明这次用哪个文件夹。旧版六张表情的套装也能续画，按原来的编号取图。</p>
-      <blockquote class="say" data-action="复制续作请求"><p>用 $mascot-design-icon 读取这套的原画、角色和续作说明，保持同一个角色，加一张「我马上到」的透明表情，另存新文件。</p></blockquote>
-      <h3 style="margin-top:24px">原画只改一点</h3>
-      <p>附上要改的那张原图，说清哪一处能动。</p>
-      <blockquote class="say" data-action="复制局部修改请求"><p>用 $mascot-design-icon 只把附图里的视线移到左边，其他地方保持原样，保留原稿，另存并告诉我还有哪里变了。</p></blockquote>
-    </div>
-  </section>
-  <section id="help">
-    <h2><span>06</span>遇到问题</h2>
-    <div>
-      <details>
-        <summary>找不到技能，或读到了旧版</summary>
-        <p>确认主文件夹选对了。完全退出再打开 Codex，回到这个项目新建对话。还不行就发下面这句。</p>
-        <blockquote class="say" data-action="复制检查请求"><p>请只读核对项目和个人技能目录中的 mascot-design-icon，查一下实际路径、版本、是否重复或多套了一层文件夹。告诉我哪里不对和最小改法，先别移动、删除、覆盖或更改配置。</p></blockquote>
-      </details>
-      <details>
-        <summary>找不到安装源，或提示不能写入</summary>
-        <p>在电脑上打开项目主文件夹，应该能直接看见 <code>mascot-design-icon</code>，再进去一层能看到 <code>SKILL.md</code>。如果只有压缩包，先完整解压。个人目录没权限，可以在有写入权限的项目内选「仅本项目」。</p>
-      </details>
-      <details>
-        <summary>只有文字、缺了图片，或做到一半停了</summary>
-        <p>先回原对话核对已经保存了什么，避免从头再画。</p>
-        <blockquote class="say" data-action="复制恢复请求"><p>请先检查这次已保存的文件和本对话的看图、出图、保存能力。能继续就用现有工具只补缺件，做不了就给我已完成的文件、缺项和原因，不要自行装软件、付费或外传素材。</p></blockquote>
-      </details>
-      <details>
-        <summary>看到了图，找不到能用的文件</summary>
-        <blockquote class="say" data-action="复制取件请求"><p>请打开这次的成品，给我可点开的原图、两张展示板、单张表情和作品包链接，标出实际保存位置。缺的先说明，不重复出图。</p></blockquote>
-      </details>
-    </div>
-  </section>
+  </div></section>
+  <section id="help"><h2><span>07</span>卡住了，接着来</h2><div>
+    <details><summary>没有发现技能，或已经有旧版</summary>
+      <p>检查是不是多套了一层同名目录。读项目或个人安装位置的 SKILL.md，对照名称和版本。重新打开项目再建对话。已有副本先备份和比对，别覆盖。</p>
+    </details>
+    <details><summary>只得到了文字，或做到一半</summary>
+      <blockquote class="say" data-action="复制检查缺项请求"><p>核对这个项目里已存的成品，按本次委托列出已完成、缺少和无法确认的项目。先告诉我缺什么、能否补齐。保留已完成文件，不重复生成，不自动安装软件或付费。</p></blockquote>
+      <p>只有文字工具时可以先写好委托。换到能看图、画图和读写文件的环境再继续。导出若缺依赖，先核对需要的软件和安装范围。</p>
+    </details>
+    <details><summary>只想画一枚图标，或只要贴纸</summary>
+      <blockquote class="say" data-action="复制单图请求"><p>$mascot-design-icon 只为雨天探索应用设计一枚踩水的雨靴图标。给我三档图标和实寸预览。</p></blockquote>
+      <blockquote class="say" data-action="复制九张请求"><p>$mascot-design-icon 用我附的角色画九种不同动作。给我九张无字透明表情和带回话的九宫格合览。</p></blockquote>
+    </details>
+    <details><summary>只想借鉴参考图的风格</summary>
+      <blockquote class="say" data-action="复制参考请求"><p>$mascot-design-icon 只参考附图的明亮色彩和柔软质感，给我的应用设计新角色。先让我看图标。</p></blockquote>
+    </details>
+  </div></section>
 </main>
-<footer><span>本页可以离线阅读，复制时只写入所选的那段文字。</span><a href="#top">回到开头 ↑</a></footer>
-<script>
-let revision=0,writing
-const scope=document.querySelector('fieldset')
-const scopeName=()=>scope.querySelector('input:checked').labels[0].textContent
-function clearCopy(){
-  for(const status of document.querySelectorAll('[role="status"]'))status.textContent=''
-  return ++revision
-}
-scope.addEventListener('change',()=>{
-  clearCopy()
-  document.querySelector('#scope-note').textContent='已切换到「'+scopeName()+'」。剪贴板不会自动改变，请重新复制当前范围的安装请求。'
-})
-document.addEventListener('copy',clearCopy)
-for(const box of document.querySelectorAll('.say')){
-  const words=box.querySelector('p')
-  const actions=document.createElement('div')
-  const button=document.createElement('button')
-  const status=document.createElement('span')
-  actions.className='actions'
-  button.type='button'
-  button.textContent=box.dataset.action
-  status.setAttribute('role','status')
-  actions.append(button,status)
-  box.append(actions)
-  button.addEventListener('click',async()=>{
-    const request=clearCopy()
-    const target=scope.contains(box)?'「'+scopeName()+'」安装请求':box.dataset.action.slice(2)
-    status.textContent='正在复制'+target+'…'
-    if(writing)await writing.catch(()=>{})
-    if(request!==revision)return
-    try{
-      writing=navigator.clipboard.writeText(words.textContent)
-      await writing
-      if(request===revision)status.textContent='已复制'+target+'，请粘贴到 Codex 核对后发送。'
-    }catch{
-      if(request!==revision)return
-      status.textContent=target+'未能自动复制。请选中文字，按 ⌘C 或 Ctrl+C，也可长按复制。'
-      const range=document.createRange()
-      range.selectNodeContents(words)
-      const selection=window.getSelection()
-      selection.removeAllRanges()
-      selection.addRange(range)
-    }finally{writing=null}
-  })
-}
-</script>
-</body>
-</html>
+<footer><span>示例含 AI 辅助创作。分享时请署名并附上<a href="https://github.com/dososo/blcaptain-mascot-design">作品来源</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>，改动请标明。</span><a href="#top">回到开头 ↑</a></footer>
+</body></html>

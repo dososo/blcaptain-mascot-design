@@ -1,8 +1,10 @@
-[← 回首页](../README.md) · [English](guide.en.md) · [十个案例](../examples/README.md) · [直达文件清单](#files)
+[← 回首页](../README.md) · [English](guide.en.md) · [九个案例](../examples/README.md) · [直达文件清单](#files)
 
 # 想画什么，挑一句开聊
 
-解压[新手包](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-starter-3.1.1.zip)，打开 `从这里开始.html` 按引导安装。在 Codex 新对话里复制下面任意一个代码框，把产品和动作换成自己的。涉及旧稿时，一起附上有权使用的图。只想发张表情？[直接挑图](../examples/README.md)，省下画图的工夫。
+**第一次来？** [从踩踩的第一课开始](../starter/START-HERE.md)，或[下载离线第一课](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip)，解压后打开 `从这里开始.html`。跟着选一个动作、改一次稿、找到一张贴纸。
+
+**已经装好？** 选一个眼下的问题，把下面对应的代码框复制到 Codex 新对话，换成自己的产品和动作。提到旧稿时，附上有权使用的图。今天只想回消息？[直接挑一张](../examples/README.md)。
 
 [找点子](#idea) · [图标](#icon) · [整套](#kit) · [九张回话](#reply) · [借鉴风格](#style) · [局部改稿](#tweak) · [第十张](#extra) · [小图验收](#review)
 
@@ -77,11 +79,11 @@ $mascot-design-icon
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/hush-04.png"><img width="76" src="../examples/replies/hush-04.png" alt="你说"></a>
-  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/ink-05.png"><img width="76" src="../examples/replies/ink-05.png" alt="马上到"></a>
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/post-09.png"><img width="76" src="../examples/replies/post-09.png" alt="啊？！"></a>
   <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/dusk-12.png"><img width="76" src="../examples/replies/dusk-12.png" alt="晚安啦"></a>
 </p>
 
-同样是回朋友消息，[小声侧耳听](../examples/replies/hush.md)、[乌溜往前冲](../examples/replies/ink.md)、[夜兜打烊睡觉](../examples/replies/dusk.md)。点一张打开透明原图。
+同样是回朋友消息，[小声侧耳听](../examples/replies/hush.md)、[红豆邮差大吃一惊](../examples/replies/post.md)、[夜兜打烊睡觉](../examples/replies/dusk.md)。点一张打开透明原图。
 
 <a name="style"></a>
 
@@ -194,8 +196,9 @@ $mascot-design-icon
 
 ### 公开下载，选一份就好
 
-- **[双语离线图册](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip)**　解压整个包，双击 `index.html`，可选十位角色。每位有上面的 `角色` 和 `输出` 两个文件夹及 `角色.json`，共 20 张 PNG 和两份资料。续作说明按公开文件改写。未收录原画、单独的主视觉、两份原始网页及创作记录。浏览器阻止本地跳转时，直接打开编号文件夹。
-- **[90 张贴纸](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)**　只要聊天用图就拿这个。打开 `06-ink/12.png` 就是「我化了」。图册里同一张在 `06-ink/角色/12.png`。两包的 `README.md` 都有中英对照和编号。
+- **[离线第一课](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip)**　含 3.1.1 技能、入门页和下方「踩踩单套」的全部 18 张示例图。双击 `从这里开始.html`，选一张，再点保存。只装技能时，复制 `mascot-design-icon` 文件夹即可。
+- **[原版双语离线图册](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip)**　解压整个包，双击 `index.html`，可选十位角色。每位有上面的 `角色` 和 `输出` 两个文件夹及 `角色.json`，共 20 张 PNG 和两份资料。续作说明按公开文件改写。未收录原画、单独的主视觉、两份原始网页及创作记录。浏览器阻止本地跳转时，直接打开编号文件夹。
+- **[90 张贴纸](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)**　只要聊天用图就拿这个。打开 `09-puddle/12.png` 就是踩踩的「累扁了」。图册里同一张在 `09-puddle/角色/12.png`。两包的 `README.md` 都有中英对照和编号。
 - **[踩踩单套](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-example-3.1.1.zip)**　`puddle` 下平铺 18 张 PNG。三档图标以 `icon-` 开头，预览叫 `preview.png`，两张板叫 `character-board.png` 和 `sticker-board.png`，其余为 01 至 12。没有字标和续作资料。
 
 **打不开或少图时**，先完整解压到新文件夹，别单独拖走网页。找不到技能时，按[安装说明](../skills/mascot-design-icon/先读我.md)在新对话里核对位置和版本。当前工具不能生成或查看图片时，可以先整理构思，换到支持图片的环境再出图。

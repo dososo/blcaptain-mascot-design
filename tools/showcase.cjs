@@ -21,7 +21,20 @@ const style = `
   .sub {left:106px;top:482px;font-size:41px;letter-spacing:2px;font-weight:600}
   .sub.en {font-size:37px;letter-spacing:0;font-weight:600}
   .hero {right:58px;top:34px;width:678px}
-  .icons {height:100vh;display:grid;grid-template-columns:repeat(5,1fr);gap:32px;padding:48px;background:#fffaea}
+  .icons {display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding:48px;background:#fff9e9}
+  .strip {height:100vh;display:grid;grid-template-columns:repeat(3,1fr);font-weight:900}
+  .strip section {position:relative;text-align:center;background:#c5edff;color:#003878;isolation:isolate}
+  .strip section:nth-child(2) {background:#075be4;color:white}
+  .strip section:nth-child(3) {background:#ffe469;color:#543500}
+  .strip small {display:block;font:900 27px/1 Arial;letter-spacing:4px;margin-top:46px}
+  .strip img {position:absolute;left:11%;width:78%;top:100px;height:335px;object-fit:contain}
+  .strip strong {position:absolute;inset:auto 0 43px;font:900 60px/1.15 "PingFang SC",Arial;-webkit-text-stroke:2px}
+  .strip.en strong {font:900 49px/1.2 "Arial Rounded MT Bold",Arial;letter-spacing:-2px;-webkit-text-stroke:1px}
+  .strip section:before {content:"";position:absolute;width:70%;height:36px;top:398px;left:15%;border-radius:50%;background:#2893ff38;z-index:-1}
+  .strip section:nth-child(2):before {background:#65daff66;top:376px;height:62px;box-shadow:0 0 0 8px #075be4,0 0 0 12px #65daff}
+  .strip section:nth-child(3):before {background:#faac2a80;top:386px;height:26px}
+  .strip section:nth-child(3) img {top:114px}
+  .strip section:nth-child(3):after {content:"z  Z";font:900 53px "Arial Rounded MT Bold",Arial;position:absolute;right:87px;top:108px;transform:rotate(-15deg)}
   .icons img {width:100%;border-radius:23%}
   .paper {display:grid;grid-template-columns:520px 1fr;gap:30px;padding:36px;background:#e0f6ef}
   .paper>img {width:520px}
@@ -60,8 +73,13 @@ async function render() {
       await page.screenshot({path:path.join(out,name+'.jpg'),type:'jpeg',quality:94})
     }
     for (const lang of ['zh','en']) await poster(lang,1600,660,header(lang==='en'))
-    const icons = Array.from({length:10},(_,i)=>image('icons/'+String(i+1).padStart(2,'0'))).join('')
-    await poster('icons',1624,688,'<div class="icons">'+icons+'</div>')
+    const icons = ['09','04','08','01','02','03','05','10','07'].map(i=>image('icons/'+i)).join('')
+    await poster('icons',1236,1236,'<div class="icons">'+icons+'</div>')
+    for (const lang of ['zh','en']) {
+      const words = lang==='zh' ? ['只踩一个。','这算游泳吗？','抱我回去。'] : ['Just one.','Am I swimming?','Carry me?']
+      const panels = ['05','09','12'].map((id,i)=>`<section><small>0${i+1}</small>${image('puddle/'+id)}<strong>${words[i]}</strong></section>`)
+      await poster('chat-'+lang,1560,580,`<div class="strip ${lang}">${panels.join('')}</div>`)
+    }
     const views = [1,2,3].map(i=>image('puddle/0'+i)).join('')
     await poster('puddle',1601,1630,`<div class="paper">${image('puddle/character-board')}
       <div class="right"><div class="turn">${views}</div>${image('puddle/sticker-board','stickers')}</div></div>`)

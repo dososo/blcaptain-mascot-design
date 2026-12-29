@@ -2,7 +2,9 @@
 
 # Eight prompts to get you drawing
 
-Extract the [starter ZIP](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-starter-3.1.1.zip) and follow [START-HERE.en.md](../starter/START-HERE.en.md). Start a new Codex chat, then copy any block below and swap in your product or character. Attach art you have permission to use when a prompt refers to an existing design. Just need a reply for the group chat? [Pick a PNG](../examples/README.en.md).
+**First visit?** [Follow Puddle’s first lesson](../starter/START-HERE.en.md) or [get the offline lesson](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip) and open `START-HERE.html`. You’ll learn to pick a frame, give feedback and find a sticker.
+
+**Already set up?** Copy one block below into a new Codex chat. Swap in your product or character. Attach art you have permission to use when a prompt refers to an existing design. Just here for a reply? [Pick a PNG](../examples/README.en.md).
 
 [Ideas](#idea) · [Icon](#icon) · [Full kit](#kit) · [Stickers](#reply) · [Style](#style) · [Small fix](#tweak) · [One more](#extra) · [Review](#review)
 
@@ -90,11 +92,11 @@ short captions.
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/hush-04.png"><img width="76" src="../examples/replies/hush-04.png" alt="Go on"></a>
-  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/ink-05.png"><img width="76" src="../examples/replies/ink-05.png" alt="On my way"></a>
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/post-09.png"><img width="76" src="../examples/replies/post-09.png" alt="What?!"></a>
   <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/dusk-12.png"><img width="76" src="../examples/replies/dusk-12.png" alt="Good night"></a>
 </p>
 
-Three ways to answer a friend. [Hush listens](../examples/replies/hush.md), [Inky rushes over](../examples/replies/ink.md) and [Dusk calls it a night](../examples/replies/dusk.md). Click a picture for the transparent PNG.
+Three ways to answer a friend. [Hush listens](../examples/replies/hush.md), [Pip gasps](../examples/replies/post.md) and [Dusk calls it a night](../examples/replies/dusk.md). Click a picture for the transparent PNG.
 
 <a name="style"></a>
 
@@ -224,8 +226,9 @@ With a custom color wordmark you may also have `字标.png` and `输出/彩色�
 
 ### Which public sample should I get?
 
-- **[Bilingual offline gallery](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip)** · Extract the whole archive, open `index.html` and pick a character. Each of the ten folders includes `角色`, `输出` and `角色.json` as described above. That’s 20 PNGs and two supporting files per character. The continuation notes use only the public references. Original generation files, standalone hero art, the two production HTML pages and process notes stay out of the public sample. If local links are blocked, browse the numbered folders.
-- **[90 stickers](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)** · Open `06-ink/12.png` for “I’m done.” In the full gallery the same sticker lives at `06-ink/角色/12.png`. Both archives have a bilingual caption index in `README.md`.
+- **[Offline first lesson](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip)** · Includes the 3.1.1 skill, walkthrough and all 18 images in the Puddle sample. Extract it and open `START-HERE.html`. Only the `mascot-design-icon` folder needs installing.
+- **[Original bilingual gallery](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip)** · Extract the whole archive, open `index.html` and pick a character. Each of the ten folders includes `角色`, `输出` and `角色.json` as described above. That’s 20 PNGs and two supporting files per character. The continuation notes use only the public references. Original generation files, standalone hero art, the two production HTML pages and process notes stay out of the public sample. If local links are blocked, browse the numbered folders.
+- **[90 stickers](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)** · Open `09-puddle/12.png` for Puddle’s “I’m spent.” In the full gallery the same sticker lives at `09-puddle/角色/12.png`. Both archives have a bilingual caption index in `README.md`.
 - **[Puddle only](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-example-3.1.1.zip)** · The `puddle` folder contains 18 PNGs. The three icon names start with `icon-`. Look for `preview.png`, `character-board.png`, `sticker-board.png` and files 01 through 12. Wordmarks and continuation notes are in the larger gallery.
 
 **Missing pictures?** Extract to a fresh folder and keep the HTML beside its files. If Codex can’t find the skill, check the [installation path and version](../starter/START-HERE.en.md) in a new chat. A text-only session can help plan the brief. Use a session with image generation and viewing to produce the art.

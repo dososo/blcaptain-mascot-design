@@ -13,6 +13,6 @@
 
 [图标 · Icon](../icons/02.png) · [三视图与配色 · Views and palette](../../docs/art/cast-puff.jpg) · [角色板 · Character](../../docs/art/boards/puff-role.jpg) · [表情板 · Stickers](../../docs/art/boards/puff-stickers.jpg)
 
-[下载 90 张 · All 90 stickers](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip) · [离线图册 · Offline gallery](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip)
+[原版 90 张 · Original 90](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip) · [离线图册 · Offline gallery](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip)
 
 [万物有戏 · Mascot Design](../../README.md) · [BLCaptain](https://github.com/dososo) · [CC BY 4.0](../../LICENSE-docs) · [NOTICE](../../NOTICE)

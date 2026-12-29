@@ -27,6 +27,21 @@ and save each as
 a separate square.
 ```
 
+### A seat gets a part in the film
+
+The house lights go down. Someone whispers “Please be quiet.” The first seat in row three starts to shake. Can you tell the joke without drawing a single sound effect?
+
+1. **Hold it in.** Place the seat cushion almost flat. Let one corner lift by the tiniest amount.
+2. **Lose it.** Tip the backrest and lift the cushion. Leave a clear dark gap for the laugh.
+3. **Play innocent.** Bring the chair upright. Leave that same corner just a little too high.
+
+<details>
+<summary>Why keep that corner raised?</summary>
+
+The last frame gives the game away. Cover the eyes. If the seat still looks guilty, the object is doing the acting. This is a storyboard exercise. The three pictures above show material choices for the same pose.
+
+</details>
+
 ## Six friends from the sketchbook
 
 ![A goose carrying a snail, butter on toast, a lifting sprout, a dandelion blowing a seed, a steaming kettle and a stretching orange cat.](art/archive.jpg)
@@ -86,6 +101,6 @@ These observations came from independent AI agents reviewing images during devel
 
 Try this with a friend. Ask who they see, then what the character is doing. Wait for both answers before you tell them what your app does.
 
-[Try eight briefs](guide.en.md) · [See the ninety stickers](../examples/README.en.md) · [Suggest an object](https://github.com/dososo/blcaptain-mascot-design/issues)
+[Try eight briefs](guide.en.md) · [Pick a sticker](../examples/README.en.md) · [Suggest an object](https://github.com/dososo/blcaptain-mascot-design/issues)
 
 These earlier examples include AI-assisted artwork. The images are static designs. © BLCaptain · [CC BY 4.0](../LICENSE-docs) · [NOTICE](../NOTICE)

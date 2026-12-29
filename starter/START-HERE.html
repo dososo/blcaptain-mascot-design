@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; script-src 'self' file:; style-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Puddle’s first lesson · Mascot Design</title>
+<link rel="stylesheet" href="lesson/start.css">
+<script src="lesson/start.js" defer></script>
+</head>
+<body id="top">
+<header>
+  <a class="brand" href="#top"><img src="../examples/puddle/icon-64.png" alt="">Mascot Design <small>3.1.1</small></a>
+  <nav aria-label="Steps"><a href="#install">Install</a><a href="#check">Check</a><a href="#draw">Draw</a><a href="#decide">Choose</a><a href="#files">Files</a><a href="#next">More</a><a href="#help">Help</a></nav>
+  <a lang="zh-CN" href="从这里开始.html">中文</a>
+</header>
+<main>
+  <div class="hero">
+    <div>
+      <div class="eyebrow">A first lesson</div>
+      <h1>Just one puddle.</h1>
+      <p>Puddle promised to jump in just one puddle. Nobody mentioned how deep it was.</p>
+      <a class="pill" href="#install">Make a set ↓</a>
+    </div>
+    <img src="../examples/puddle/11.png" alt="A yellow boot dashing off">
+  </div>
+  <div class="scene">
+    <h2>“It’s a long walk home. You good?”</h2>
+    <p class="note">Choose a reply. These are finished stickers. No installation or image credits needed.</p>
+    <div class="replies" hidden role="radiogroup" aria-label="Choose a reply">
+      <input id="r05" type="radio" name="reply" value="05" data-line="The sole leaves the water. Ready for another jump." ><label for="r05"><img src="../examples/puddle/05.png" alt="">Yay!</label>
+      <input id="r09" type="radio" name="reply" value="09" data-line="Wide eyes, one boot in over its head." ><label for="r09"><img src="../examples/puddle/09.png" alt="">Help!</label>
+      <input id="r12" type="radio" name="reply" value="12" data-line="Even the cuff has given up. That’s enough steps for today." checked><label for="r12"><img src="../examples/puddle/12.png" alt="">Carry me</label>
+    </div>
+    <div class="result" hidden><span id="reply" role="status"></span><a class="pill" id="save" href="../examples/puddle/12.png" download="12.png">Open 12.png</a></div>
+    <p class="note">You can also find these PNGs in the puddle folder. If a picture opens in your browser, right-click to save it.</p>
+    <div id="fallback"><p><a href="../examples/puddle/05.png" target="_blank" rel="noopener">05 Yay!</a> · <a href="../examples/puddle/09.png" target="_blank" rel="noopener">09 Help!</a> · <a href="../examples/puddle/12.png" target="_blank" rel="noopener">12 Carry me?</a></p><p class="note">With scripts disabled, use the files directly and copy the prompts by hand.</p></div>
+  </div>
+  <section id="install"><h2><span>01</span>Give the skill a home</h2><div>
+    <p>Use Codex on a computer with project access and image viewing and generation. No models or credits are included. Check your service’s costs and data handling. Use art you have permission to share.</p>
+    <ol>
+      <li>Extract the entire lesson ZIP. Find the folder containing this page and the <code>mascot-design-icon</code> folder.</li>
+      <li>Open that folder as a project in Codex. Read the skill files before enabling them.</li>
+      <li>Leave “This project” selected. Copy the request below and send it in the project chat.</li>
+    </ol>
+    <details><summary>Using an existing project?</summary>
+    <p>Check for an existing copy before moving anything. If present, compare versions first. Otherwise copy the entire <code>mascot-design-icon</code> folder into your project root and open that project.</p></details>
+    <fieldset id="scope"><legend>Where to install</legend>
+      <div class="options"><input type="radio" id="only" name="scope" checked><label for="only">This project</label>
+      <input type="radio" id="all" name="scope"><label for="all">Personal</label></div>
+      <p id="scope-note" class="note" role="status"></p>
+      <div class="project"><blockquote class="say" data-action="Copy project install"><p>Check that the mascot-design-icon folder in this project contains SKILL.md at version 3.1.1 and its companion files. Copy the whole folder into .agents/skills/mascot-design-icon under the project root. Stop if it already exists or anything is missing. Don't run scripts or change settings. Compare the copy with the source and report the installed path and version.</p></blockquote></div>
+      <div class="personal"><p class="note">For other projects on this computer. You may need permission to write to your home folder.</p><blockquote class="say" data-action="Copy personal install"><p>Check that the mascot-design-icon folder in this project contains SKILL.md at version 3.1.1 and its companion files. Copy the whole folder into ~/.agents/skills/mascot-design-icon under my home folder. Stop if it already exists or anything is missing. Don't run scripts or change settings. Compare the copy with the source and report the installed path and version.</p></blockquote></div>
+    </fieldset>
+    <p class="note">Look for the installed path and version 3.1.1. If a copy button fails, select the text inside the blue box.</p>
+  </div></section>
+  <section id="check"><h2><span>02</span>Find it in a new chat</h2><div>
+    <p>Start a <strong>new chat in that project</strong> and send this check before generating anything.</p>
+    <blockquote class="say" data-action="Copy check"><p>Read the mascot-design-icon skill discovered in this chat. Report the installed SKILL.md path, name and version. If missing, say so. Do not substitute the unpacked source. Check whether image viewing, generation and local saving are available. Flag untested capabilities. Do not generate art yet.</p></blockquote>
+    <p>Expect version <b>3.1.1</b> and the same installed path as before, ending in <code>.agents/skills/mascot-design-icon/SKILL.md</code>. Seeing only the unpacked source? Check the installation folder.</p>
+    <p class="note">The display name is 吉祥物与应用图标. If image tools are missing, try the sticker exercise or see <a href="#help">Help</a>.</p>
+  </div></section>
+  <section id="draw"><h2><span>03</span>Catch the splash</h2><div>
+    <p>Send this in the same chat. Show how much the boot loves rain by catching the instant the sole hits water.</p>
+    <blockquote class="say" data-action="Copy first brief"><p>$mascot-design-icon My app gets kids out on rainy days. Draw a yellow boot with a yellow cuff and dark green tread. It loves puddles. Catch the instant it makes a splash. Show a square icon and a size preview. Wait for my choice.</p></blockquote>
+    <p>Look for a square icon and a small preview. Your results will vary. Here’s the preview from our finished set.</p>
+    <a target="_blank" rel="noopener" title="Open original in a new tab" href="../examples/puddle/preview.png"><img class="preview" src="../examples/puddle/preview.png" width="448" alt="Puddle under different crops and backgrounds"></a>
+    <p class="note">Small screens resize this. Open the original and view it at 100% on a computer.</p>
+  </div></section>
+  <section id="decide"><h2><span>04</span>Boot or bucket?</h2><div>
+    <p>Hide the name. Look for a toe that sticks out, a ridged sole underneath and a splash where the sole lands. Does the jump still read at 32 pixels?</p>
+    <details><summary>Looks like a bucket? Change one thing</summary>
+    <blockquote class="say" data-action="Copy revision"><p>It reads as a bucket. Keep the expression and colors. Bring the toe forward and show the green tread. Compare both small. Save a new file.</p></blockquote>
+    <p>Compare at the same size. If you saw something else, describe that instead.</p></details>
+    <h3>Choose one to carry forward</h3>
+    <p>Identify the exact image or attach it again. If you only needed an icon, you can stop here.</p>
+    <blockquote class="say" data-action="Copy full brief"><p>Use the icon I chose. Keep its yellow cuff and green tread. Draw a hero scene, three views and nine text-free transparent stickers. Include the jump, the shock and a tired slump. Add three icon sizes, a size preview and both display boards. Keep original art and notes for later. Zip the whole kit.</p></blockquote>
+  </div></section>
+  <section id="files"><h2><span>05</span>Find a sticker to send</h2><div>
+    <p>Open the two sample boards below. One shows the design and palette. The other shows nine reactions. The board captions are in Chinese.</p>
+    <div class="shelf"><a target="_blank" rel="noopener" title="Open original in a new tab" href="../examples/puddle/character-board.png"><img loading="lazy" src="../examples/puddle/character-board.png" alt="">Character board</a><a target="_blank" rel="noopener" title="Open original in a new tab" href="../examples/puddle/sticker-board.png"><img loading="lazy" src="../examples/puddle/sticker-board.png" alt="">Sticker board</a></div>
+    <dl>
+      <dt>Lesson sample</dt><dd>In the unzipped sample <code>puddle/12.png</code> is the exhausted boot. Open <code>05.png</code> for “Yay!”</dd>
+      <dt>Your own files</dt><dd>Extract your kit first if it came as a ZIP. Open <code>输出</code> for both boards, three icons and the preview. Match <code>角色.json</code> to files in <code>角色</code>. 01–03 are views and 04–12 are nine transparent stickers. Your number 12 might be smiling.</dd>
+    </dl>
+    <details><summary>See a picture but can’t find the file?</summary><blockquote class="say" data-action="Copy file request"><p>Show me where to open my icon, both boards, the individual stickers and the ZIP. Identify the exhausted pose. Flag missing items without generating anything.</p></blockquote></details>
+  </div></section>
+  <section id="next"><h2><span>06</span>One more puddle!</h2><div>
+    <p>A second ago Puddle wanted a lift. Now it’s flying out of your arms. What caught its eye?</p>
+    <details><summary>Reveal the next second</summary>
+      <a id="encore" href="../examples/puddle/11.png" download="11.png"><img class="preview" width="230" src="../examples/puddle/11.png" alt="The cuff springs up and Puddle takes off">Open 11.png</a>
+      <p>The cuff springs upright. This is number 11 in the sample. Try adding a new pose to your own project.</p>
+    </details>
+    <p>From your full project, attach <code>原画.png</code>, the views and <code>输出/续作.md</code>. With only the sample, use the 1024 icon and 01–03 as references. Details may vary.</p>
+    <blockquote class="say" data-action="Copy new pose"><p>$mascot-design-icon Match the attached art and any notes I’ve included. Add “One more!” The cuff springs up. The toe points at another puddle. Save a separate PNG with transparency. Keep the set intact.</p></blockquote>
+    <div id="custom" hidden>
+      <h3>Your turn</h3>
+      <p>Fill in three details to make your own brief. Blank fields use the examples. Text stays on this page until you copy it.</p>
+      <div class="fields"><label>My product helps people…<input type="text" maxlength="110" autocomplete="off" placeholder="remember to water plants"></label><label>The character<input type="text" maxlength="110" autocomplete="off" placeholder="a tiny watering can"></label><label>The character…<input type="text" maxlength="110" autocomplete="off" placeholder="stands on tiptoe to reach a flower"></label></div>
+      <blockquote class="say" data-action="Copy my brief"><p>$mascot-design-icon Draw a watering can on tiptoe. Show the icon first.</p></blockquote>
+    </div>
+  </div></section>
+  <section id="help"><h2><span>07</span>Pick up where you left off</h2><div>
+    <details><summary>Missing skill or previous version</summary>
+      <p>Check for a duplicated folder inside the install path. Compare the installed name and version, reopen the project and start a new chat. Back up an old copy before changing anything.</p>
+    </details>
+    <details><summary>Only text, or an incomplete set</summary>
+      <blockquote class="say" data-action="Copy recovery check"><p>Check the saved work against my brief. List what is finished, missing or unverified. Tell me what you can recover before continuing. Keep finished files. Do not regenerate them, install software or make purchases.</p></blockquote>
+      <p>Use a text session to draft your idea. Continue in an environment with image tools and file access. If export tools are missing, review the required software and installation scope first.</p>
+    </details>
+    <details><summary>Only need an icon or stickers?</summary>
+      <blockquote class="say" data-action="Copy icon brief"><p>$mascot-design-icon Draw a splashing rain boot for an app. Give me just the icon in three sizes and a size preview.</p></blockquote>
+      <blockquote class="say" data-action="Copy sticker brief"><p>$mascot-design-icon Give my attached character nine distinct poses. Save nine text-free transparent stickers and a captioned sheet.</p></blockquote>
+    </details>
+    <details><summary>Borrow the style of a reference</summary>
+      <blockquote class="say" data-action="Copy style brief"><p>$mascot-design-icon Borrow the bright palette and soft texture of my reference. Create an original mascot and show the icon first.</p></blockquote>
+    </details>
+  </div></section>
+</main>
+<footer><span>AI-assisted sample art. Credit BLCaptain and link to the <a href="https://github.com/dososo/blcaptain-mascot-design">source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Indicate changes.</span><a href="#top">Back to top ↑</a></footer>
+</body></html>
