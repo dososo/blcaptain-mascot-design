@@ -10,9 +10,9 @@
 
 ## Always read the third message before accepting free boba
 
-[![“Free tonight?” Inky looks curious. “Boba’s on me.” Inky takes off at a sprint. “Help me move?” Inky melts into a puddle.](docs/art/chat-en.jpg)](examples/README.en.md#ink)
+[![“Free tonight?” Inky looks curious. “Boba’s on me.” Inky takes off at a sprint. “Help me move?” Inky melts into a puddle.](docs/art/chat-en.jpg)](examples/replies/ink.md)
 
-You can pinpoint the exact moment this drop of ink regretted making plans.
+“Free tonight?” “Boba’s on me.” “Help me move?” You can pinpoint the moment Inky regretted making plans.
 
 Save a reply　[Hmm?](examples/replies/ink-07.png) · [On my way](examples/replies/ink-05.png) · [I’m done](examples/replies/ink-12.png)
 
@@ -20,7 +20,7 @@ Save a reply　[Hmm?](examples/replies/ink-07.png) · [On my way](examples/repli
 
 [![Ten app icons. A popcorn carton, a pufferfish, a bat, a rabbit and a mailbox above an ink drop, a chameleon, a walrus, a rain boot and a kitten.](docs/art/icons.jpg)](examples/README.en.md)
 
-[Find a film critic who scares easily](examples/README.en.md#pop) · [Tell a rabbit a secret](examples/README.en.md#hush) · [Catch the fridge thief](examples/README.en.md#chomp)
+[Find a film critic who scares easily](examples/replies/pop.md) · [Tell a rabbit a secret](examples/replies/hush.md) · [Catch the fridge thief](examples/replies/chomp.md)
 
 **[Browse all ten characters →](examples/README.en.md)** Each comes with a sample brief, five colors, three views, nine reactions and two presentation boards. You can also [get individual icons](examples/icons).
 
@@ -46,7 +46,7 @@ Show the icon first.
 
 Meet **Puddle (踩踩)**. Everybody else walks around puddles. This little boot aims for every single one. The golden cuff, side loop and chunky green sole make it recognizable even from behind. For “Yay!” the whole boot jumps out of the water. For “I'm spent,” even the cuff gives up.
 
-[![Puddle’s character board, palette and rainy-day scene on the left. Three views and nine chat reactions on the right.](docs/art/puddle.jpg)](examples/README.en.md#puddle)
+[![Puddle’s character board, palette and rainy-day scene on the left. Three views and nine chat reactions on the right.](docs/art/puddle.jpg)](examples/replies/puddle.md)
 
 <p align="center">
   <a href="examples/puddle/character-board.png">Character</a> · <a href="examples/puddle/sticker-board.png">Stickers</a> · <a href="examples/puddle/05.png">“Yay!” PNG</a>
@@ -69,9 +69,9 @@ Try another brief　[Start from scratch](docs/guide.en.md#idea) · [Just an icon
 
 [![Pop puts on glasses, peeks and sobs. Pip takes a letter, overflows and clams up. Purl peeks out of the yarn, hides and pounces.](docs/art/encore.jpg)](examples/README.en.md)
 
-- [Pop](examples/README.en.md#pop) bought a ticket to a horror movie. Glasses on for the trailers. One tiny peek over the rim for the good bits. Floods of tears at the credits.
-- [Pip](examples/README.en.md#post) is all smiles at the first letter. By letter ninety-nine, this mailbox is keeping its mouth firmly shut.
-- [Purl](examples/README.en.md#yarn) hears someone call and ducks into the ball of yarn. Then the loose end twitches.
+- [Pop](examples/replies/pop.md) bought a ticket to a horror movie. Glasses on for the trailers. One tiny peek over the rim for the good bits. Floods of tears at the credits.
+- [Pip](examples/replies/post.md) is all smiles at the first letter. By letter ninety-nine, this mailbox is keeping its mouth firmly shut.
+- [Purl](examples/replies/yarn.md) hears someone call and ducks into the ball of yarn. Then the loose end twitches.
 
 Earlier in the studio, even a folding seat got a laugh.
 
@@ -110,12 +110,10 @@ The examples include AI-assisted artwork. Results vary. These are static designs
 
 The host generates images. The sheet splitter uses Node.js and sharp. Board rendering also needs Playwright, Chrome or its matching Chromium build, and Chinese fonts. Use only trusted local layouts. Dependencies are not bundled. Try the existing icon from the repository root with a new output directory.
 
-```sh
-node skills/mascot-design-icon/scripts/board.cjs examples/icons/09.png preview-out
-python3 tools/package.py
-```
+1. **Render the size preview** with `node skills/mascot-design-icon/scripts/board.cjs examples/icons/09.png preview-out`.
+2. **Rebuild the three original ZIPs** with `python3 tools/package.py`. This step needs only the Python 3 standard library. Start with an empty `dist/` directory for the starter, skill, Puddle sample and checksums.
 
-The first command uses the rendering dependencies above. The second uses only the Python 3 standard library to build the starter, skill and Puddle ZIPs with a checksum file in an empty `dist/` directory. The gallery and stickers are separate collections of finished art. The [cover and icon grid layout](tools/showcase.cjs) uses Playwright and local fonts. Running it updates `docs/art/`. You can install the skill without running these commands.
+The gallery and stickers are separate collections of finished art. The [cover and icon grid layout](tools/showcase.cjs) uses Playwright and local fonts. Running it updates `docs/art/`. You can install the skill without running these commands.
 
 </details>
 
@@ -123,9 +121,9 @@ The first command uses the rendering dependencies above. The second uses only th
 
 Independently created and maintained by **爆裂队长NEXT (BLCaptain)**. After 15 years in product management, I now build products with a team of AI agents. I work on AI and HarmonyOS and share what worked, what broke and what I learned.
 
-[GitHub @dososo](https://github.com/dososo)　·　[X @thinkszyg](https://x.com/thinkszyg)　·　[Feedback and issues](https://github.com/dososo/blcaptain-mascot-design/issues)　·　[Public contact page](https://github.com/dososo/blcaptain-measure-cjk#关于作者)
+[GitHub @dososo](https://github.com/dososo) · [X @thinkszyg](https://x.com/thinkszyg) · [Feedback and issues](https://github.com/dososo/blcaptain-mascot-design/issues) · [Public contact page](https://github.com/dososo/blcaptain-measure-cjk#关于作者)
 
-More from BLCaptain　[Wényàng](https://wenyang.net)　·　[Zhangfa](https://github.com/dososo/blcaptain-zhangfa)　·　[Measure](https://github.com/dososo/blcaptain-measure-cjk)　·　[Color Formula](https://github.com/dososo/blcaptain-color-formula)
+More from BLCaptain　[Wényàng](https://wenyang.net) · [Zhangfa](https://github.com/dososo/blcaptain-zhangfa) · [Measure](https://github.com/dososo/blcaptain-measure-cjk) · [Color Formula](https://github.com/dososo/blcaptain-color-formula)
 
 ## License
 

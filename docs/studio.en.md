@@ -74,11 +74,11 @@ Each pair runs from **earlier sketch on the left to final icon on the right**. W
 <details>
 <summary>Reveal the mix-ups and the fixes</summary>
 
-**Puff was holding a breath. It looked like a kiss.** The red mouth stood out too much. Tucking it between the cheeks and looking up at the surface helped. One intermediate draft read well but lost the fan tail and soft red spikes, so we took another pass. [See Puff](../examples/README.en.md#puff)
+**Puff was holding a breath. It looked like a kiss.** The red mouth stood out too much. Tucking it between the cheeks and looking up at the surface helped. One intermediate draft read well but lost the fan tail and soft red spikes, so we took another pass. [See Puff](../examples/replies/puff.md)
 
-**Hush was listening. It looked like a wave.** At small sizes the paw merged into the ear. Lowering it gave the tilted head and cupped ear room to speak. [See Hush](../examples/README.en.md#hush)
+**Hush was listening. It looked like a wave.** At small sizes the paw merged into the ear. Lowering it gave the tilted head and cupped ear room to speak. [See Hush](../examples/replies/hush.md)
 
-**Swatch was studying a tail. Some saw a tongue.** The tip sat too close to the mouth. Moving the spiral to one side revealed where the tail begins. The eyes followed. The tongue reading is still worth checking at small sizes. [See Swatch](../examples/README.en.md#swatch)
+**Swatch was studying a tail. Some saw a tongue.** The tip sat too close to the mouth. Moving the spiral to one side revealed where the tail begins. The eyes followed. The tongue reading is still worth checking at small sizes. [See Swatch](../examples/replies/swatch.md)
 
 These observations came from independent AI agents reviewing images during development. Human preference and real-device performance remain untested here.
 

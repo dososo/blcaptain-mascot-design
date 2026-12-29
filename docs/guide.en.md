@@ -2,7 +2,7 @@
 
 # Eight prompts to get you drawing
 
-[Install the skill](../README.en.md#start), start a new Codex chat, then copy any block below and swap in your product or character. Attach art you have permission to use when a prompt refers to an existing design. Just need a reply for the group chat? [Pick a PNG](../examples/README.en.md).
+Extract the [starter ZIP](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-starter-3.1.1.zip) and follow [START-HERE.en.md](../starter/START-HERE.en.md). Start a new Codex chat, then copy any block below and swap in your product or character. Attach art you have permission to use when a prompt refers to an existing design. Just need a reply for the group chat? [Pick a PNG](../examples/README.en.md).
 
 [Ideas](#idea) · [Icon](#icon) · [Full kit](#kit) · [Stickers](#reply) · [Style](#style) · [Small fix](#tweak) · [One more](#extra) · [Review](#review)
 
@@ -14,9 +14,9 @@ Ask for ideas first. Hide the product name and see whether the gesture gives it 
 
 ```text
 $mascot-design-icon
-My app reminds people
-to water their plants.
-No guilt trips, please.
+My app sends plant
+watering reminders.
+No guilt, please.
 Pitch three mascots.
 Give each one a way
 to welcome me back.
@@ -65,7 +65,7 @@ and notes for later.
 Zip the finished set.
 ```
 
-[![Puddle’s project highlights, from silhouette and palette to nine stickers](art/puddle.jpg)](../examples/README.en.md#puddle)
+[![Puddle’s project highlights, from silhouette and palette to nine stickers](art/puddle.jpg)](../examples/replies/puddle.md)
 
 <a name="reply"></a>
 
@@ -84,7 +84,8 @@ Off work! Good night.
 Give each a new pose.
 Save nine text-free
 transparent PNGs and
-a captioned 3×3 sheet.
+a 3×3 sheet with
+short captions.
 ```
 
 <p align="center">
@@ -93,7 +94,7 @@ a captioned 3×3 sheet.
   <a href="../examples/replies/dusk-12.png"><img width="76" src="../examples/replies/dusk-12.png" alt="Good night"></a>
 </p>
 
-Three ways to answer a friend. [Hush listens](../examples/README.en.md#hush), [Inky rushes over](../examples/README.en.md#ink) and [Dusk calls it a night](../examples/README.en.md#dusk). Click a picture for the transparent PNG.
+Three ways to answer a friend. [Hush listens](../examples/replies/hush.md), [Inky rushes over](../examples/replies/ink.md) and [Dusk calls it a night](../examples/replies/dusk.md). Click a picture for the transparent PNG.
 
 <a name="style"></a>
 
@@ -119,7 +120,7 @@ Draw a close-up icon.
 
 ## 06　Listening or waving?
 
-Tell the artist what you read at first glance. [Hush’s earlier icon](studio.en.md#revisions) inspired this example.
+Tell the artist what you read at first glance. See the middle pair in [the comparison](art/revisions.jpg) for Hush before and after the fix.
 
 ```text
 $mascot-design-icon
@@ -156,8 +157,8 @@ Keep the same colors
 and proportions.
 Save a new text-free
 transparent PNG.
-Keep the nine originals
-and boards intact.
+Keep all nine
+and the boards safe.
 ```
 
 <a name="review"></a>
@@ -175,7 +176,7 @@ Number the files.
 Show 32-pixel icons,
 then 64. Record who
 they see, the action
-and any other reading.
+and any mix-ups.
 Reveal the brief and
 the large art last.
 List any mix-ups and

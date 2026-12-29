@@ -2,7 +2,7 @@
 
 # 想画什么，挑一句开聊
 
-[先装好技能](../README.md#start)，在 Codex 新对话里复制下面任意一个代码框，把产品和动作换成自己的。涉及旧稿时，一起附上有权使用的图。只想发张表情？[直接挑图](../examples/README.md)，省下画图的工夫。
+解压[新手包](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-starter-3.1.1.zip)，打开 `从这里开始.html` 按引导安装。在 Codex 新对话里复制下面任意一个代码框，把产品和动作换成自己的。涉及旧稿时，一起附上有权使用的图。只想发张表情？[直接挑图](../examples/README.md)，省下画图的工夫。
 
 [找点子](#idea) · [图标](#icon) · [整套](#kit) · [九张回话](#reply) · [借鉴风格](#style) · [局部改稿](#tweak) · [第十张](#extra) · [小图验收](#review)
 
@@ -56,7 +56,7 @@ $mascot-design-icon
 最后打包给我。
 ```
 
-[![踩踩的作品拼图，左边讲造型和配色，右边排三视图和九个回复](art/puddle.jpg)](../examples/README.md#puddle)
+[![踩踩的作品拼图，左边讲造型和配色，右边排三视图和九个回复](art/puddle.jpg)](../examples/replies/puddle.md)
 
 <a name="reply"></a>
 
@@ -81,7 +81,7 @@ $mascot-design-icon
   <a href="../examples/replies/dusk-12.png"><img width="76" src="../examples/replies/dusk-12.png" alt="晚安啦"></a>
 </p>
 
-同样是回朋友消息，[小声侧耳听](../examples/README.md#hush)、[乌溜往前冲](../examples/README.md#ink)、[夜兜打烊睡觉](../examples/README.md#dusk)。点一张打开透明原图。
+同样是回朋友消息，[小声侧耳听](../examples/replies/hush.md)、[乌溜往前冲](../examples/replies/ink.md)、[夜兜打烊睡觉](../examples/replies/dusk.md)。点一张打开透明原图。
 
 <a name="style"></a>
 
@@ -103,7 +103,7 @@ $mascot-design-icon
 
 ## 06　它在听，怎么像在招手
 
-能说出第一眼的误会，比「再可爱一点」更好改。下面这句对应[小声的旧稿](studio.md#revisions)。
+能说出第一眼的误会，比「再可爱一点」更好改。看[这组对照](art/revisions.jpg)中间的兔子，左边旧稿，右边改完。
 
 ```text
 $mascot-design-icon
@@ -187,7 +187,7 @@ $mascot-design-icon
 - [实寸预览.png](../examples/puddle/preview.png)　把原图保存到本地，以 100% 查看深浅底、不同裁切和灰度。手机网页会缩放。
 - [角色展示板.png](../examples/puddle/character-board.png)　角色三视图、使用场景、造型、用色和性格。
 - [表情包展示板.png](../examples/puddle/sticker-board.png)　九张表情合览，配上能接话的短句。
-- `字标-黑.png` 和 `字标-白.png`　透明字标。白字标像消失了？放到深底上试试。
+- `字标-黑.png` 和 `字标-白.png` 都是透明字标。白字标像消失了？放到深底上试试。
 - `续作.md`　下次画谁、保留哪些特征、哪里可以变。
 
 另有定制彩色字标时，可保留根目录的 `字标.png` 和导出的 `输出/彩色字标.png`。它们不在上面这 27 件内。三视图是二维造型参考，手机上架图和可旋转的三维模型另有制作要求。

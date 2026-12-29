@@ -6,9 +6,9 @@
 
 [Get the offline gallery](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip) · [Get all 90 stickers](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)
 
-On the left, the app icon, five sampled colors and three views. On the right, nine individual reactions. Open the two Chinese presentation boards or a favorite text-free sticker under each image.
+On the left, the app icon, five sampled colors and three views. On the right, nine individual reactions. Click a spread to pick any of the nine stickers. Open the two Chinese presentation boards or a favorite text-free sticker under each image.
 
-[Install the skill](../README.en.md#start), open a new Codex chat and type `$mascot-design-icon` followed by any brief below. The briefs are written to help you try the idea. Your results will vary.
+Follow [the starter guide](../starter/START-HERE.en.md) from the [starter ZIP](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-starter-3.1.1.zip). Then open a new Codex chat and type `$mascot-design-icon` followed by any brief below. The briefs are written to help you try the idea. Your results will vary.
 
 <a name="cast"></a>
 
@@ -20,13 +20,13 @@ On the left, the app icon, five sampled colors and three views. On the right, ni
 
 > Make a movie journal mascot who buys a ticket to a horror movie, then hides.
 
-![Pop’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-pop.jpg)
+[![Pop’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-pop.jpg)](replies/pop.md)
 
 **Pop bought a ticket and ended up in the snack aisle.** The rim doubles as a hiding place. Pop peeks over it during the scary bits and nearly jumps out at the punchline.
 
 Try the peek on a spoiler cover. Switch to the 3D glasses when the reveal opens.
 
-[Icon](icons/01.png) · [Character](../docs/art/boards/pop-role.jpg) · [Sticker sheet](../docs/art/boards/pop-stickers.jpg) · [Get “One little peek”](replies/pop-06.png) · [Back to cast](#cast)
+[Icon](icons/01.png) · [Character](../docs/art/boards/pop-role.jpg) · [Sticker sheet](../docs/art/boards/pop-stickers.jpg) · [Get “One little peek”](replies/pop-06.png) · [Pick any of the nine](replies/pop.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -47,13 +47,13 @@ In the offline gallery, open `01-pop/角色/` and use the PNG numbers below.
 
 > Draw a competitive pufferfish holding its breath until its cheeks balloon.
 
-![Puff’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-puff.jpg)
+[![Puff’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-puff.jpg)](replies/puff.md)
 
 **Puff has mastered breathing in. A little help with step two, please.** Round cheeks squeeze the little fan tail to one side. On the exhale, the face softens and a bubble floats away.
 
 Compare the hold with the exhale. Can you tell which comes first without the captions?
 
-[Icon](icons/02.png) · [Character](../docs/art/boards/puff-role.jpg) · [Sticker sheet](../docs/art/boards/puff-stickers.jpg) · [Get “Phew”](replies/puff-06.png) · [Back to cast](#cast)
+[Icon](icons/02.png) · [Character](../docs/art/boards/puff-role.jpg) · [Sticker sheet](../docs/art/boards/puff-stickers.jpg) · [Get “Phew”](replies/puff-06.png) · [Pick any of the nine](replies/puff.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -74,13 +74,13 @@ In the offline gallery, open `02-puff/角色/` and use the PNG numbers below.
 
 > Give a bedtime story app a little bat. Let the bat figure out the blanket.
 
-![Dusk’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-dusk.jpg)
+[![Dusk’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-dusk.jpg)](replies/dusk.md)
 
 **Dusk travels light. The blanket doubles as a pair of wings.** The toes hook over the branch and the wings fold into a quilt. Pink ears and two tiny teeth keep Dusk recognizable upside down.
 
 Use the yawn for a bedtime reminder. Save the upside-down goodnight for the end of a story.
 
-[Icon](icons/03.png) · [Character](../docs/art/boards/dusk-role.jpg) · [Sticker sheet](../docs/art/boards/dusk-stickers.jpg) · [Get “Good night”](replies/dusk-12.png) · [Back to cast](#cast)
+[Icon](icons/03.png) · [Character](../docs/art/boards/dusk-role.jpg) · [Sticker sheet](../docs/art/boards/dusk-stickers.jpg) · [Get “Good night”](replies/dusk-12.png) · [Pick any of the nine](replies/dusk.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -101,13 +101,13 @@ In the offline gallery, open `03-dusk/角色/` and use the PNG numbers below.
 
 > Draw a rabbit listening closely to a voice note. Show which side the sound comes from.
 
-![Hush’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-hush.jpg)
+[![Hush’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-hush.jpg)](replies/hush.md)
 
 **Hush is quiet. The ears do all the talking.** In the icon on the left, Hush lowers a paw and angles one ear toward the sound. In the “Go on” sticker, the paw comes back up to cup that ear.
 
 Send the listening pose to say “Go on.” Save the shush for the group chat at midnight.
 
-[Icon](icons/04.png) · [Character](../docs/art/boards/hush-role.jpg) · [Sticker sheet](../docs/art/boards/hush-stickers.jpg) · [Get “Go on”](replies/hush-04.png) · [Back to cast](#cast)
+[Icon](icons/04.png) · [Character](../docs/art/boards/hush-role.jpg) · [Sticker sheet](../docs/art/boards/hush-stickers.jpg) · [Get “Go on”](replies/hush-04.png) · [Pick any of the nine](replies/hush.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -128,13 +128,13 @@ In the offline gallery, open `04-hush/角色/` and use the PNG numbers below.
 
 > Make a mailbox for letters to your future self. It tries very hard to keep a secret.
 
-![Pip’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-post.jpg)
+[![Pip’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-post.jpg)](replies/post.md)
 
 **Pip promises to keep a secret. The little red flag immediately gives it away.** The mail slot is a mouth. One envelope peeks out of a smile. A whole stack jams the slot on a busy day.
 
 Keep the slot shut while the letter is a draft. Raise the good-news flag once delivery is confirmed.
 
-[Icon](icons/05.png) · [Character](../docs/art/boards/post-role.jpg) · [Sticker sheet](../docs/art/boards/post-stickers.jpg) · [Get “Swamped”](replies/post-07.png) · [Back to cast](#cast)
+[Icon](icons/05.png) · [Character](../docs/art/boards/post-role.jpg) · [Sticker sheet](../docs/art/boards/post-stickers.jpg) · [Get “Swamped”](replies/post-07.png) · [Pick any of the nine](replies/post.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -155,13 +155,13 @@ In the offline gallery, open `05-post/角色/` and use the PNG numbers below.
 
 > Make an ink drop so eager to draw that it takes off before the pen touches paper.
 
-![Inky’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-ink.jpg)
+[![Inky’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-ink.jpg)](replies/ink.md)
 
 **Inky has two speeds. On my way, and a puddle on the floor.** A single brushstroke forms the body. It trails behind a sprint and spreads into a puddle when Inky runs out of steam.
 
 Cover the faces on the sprint and the puddle. You can still tell who has somewhere to be.
 
-[Icon](icons/06.png) · [Character](../docs/art/boards/ink-role.jpg) · [Sticker sheet](../docs/art/boards/ink-stickers.jpg) · [Get “I’m done”](replies/ink-12.png) · [Back to cast](#cast)
+[Icon](icons/06.png) · [Character](../docs/art/boards/ink-role.jpg) · [Sticker sheet](../docs/art/boards/ink-stickers.jpg) · [Get “I’m done”](replies/ink-12.png) · [Pick any of the nine](replies/ink.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -182,13 +182,13 @@ In the offline gallery, open `06-ink/角色/` and use the PNG numbers below.
 
 > Make a chameleon for a color game. Which part of its body could be the color sample?
 
-![Swatch’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-swatch.jpg)
+[![Swatch’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-swatch.jpg)](replies/swatch.md)
 
 **Swatch takes a color chart everywhere. Just look at that tail.** Keep the curve unbroken from hip to tip. A backward glance turns the teal spiral into a color sample.
 
 Try the close look while comparing colors. Curl the tail into a heart when you find a favorite.
 
-[Icon](icons/07.png) · [Character](../docs/art/boards/swatch-role.jpg) · [Sticker sheet](../docs/art/boards/swatch-stickers.jpg) · [Get “Love”](replies/swatch-08.png) · [Back to cast](#cast)
+[Icon](icons/07.png) · [Character](../docs/art/boards/swatch-role.jpg) · [Sticker sheet](../docs/art/boards/swatch-stickers.jpg) · [Get “Love”](replies/swatch-08.png) · [Pick any of the nine](replies/swatch.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -209,13 +209,13 @@ In the offline gallery, open `07-swatch/角色/` and use the PNG numbers below.
 
 > Design a fridge inventory mascot caught sneaking a snack. Show the evidence.
 
-![Chomp’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-chomp.jpg)
+[![Chomp’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-chomp.jpg)](replies/chomp.md)
 
 **Chomp swears the fridge stayed shut. Check between the tusks.** Two cream whisker pads frame the blue ice cube. The tiny gap between the tusks holds the evidence.
 
 Send the taste test followed by “So cold!” The ice cube makes the second sticker a punchline.
 
-[Icon](icons/08.png) · [Character](../docs/art/boards/chomp-role.jpg) · [Sticker sheet](../docs/art/boards/chomp-stickers.jpg) · [Get “So cold!”](replies/chomp-07.png) · [Back to cast](#cast)
+[Icon](icons/08.png) · [Character](../docs/art/boards/chomp-role.jpg) · [Sticker sheet](../docs/art/boards/chomp-stickers.jpg) · [Get “So cold!”](replies/chomp-07.png) · [Pick any of the nine](replies/chomp.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -236,13 +236,13 @@ In the offline gallery, open `08-chomp/角色/` and use the PNG numbers below.
 
 > My app gets kids out on rainy days. Design a mascot kit and show the icon first.
 
-![Puddle’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-puddle.jpg)
+[![Puddle’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-puddle.jpg)](replies/puddle.md)
 
 **Everyone walks around puddles. Puddle aims for every one.** The cuff, loop and chunky sole stay with the boot. The splash belongs to the landing. Even the cuff slumps at bedtime.
 
 Save the jump for making plans. Three kilometers later, reach for the flattened boot.
 
-[Icon](icons/09.png) · [Character](puddle/character-board.png) · [Sticker sheet](puddle/sticker-board.png) · [Get “Yay!”](puddle/05.png) · [Back to cast](#cast)
+[Icon](icons/09.png) · [Character](puddle/character-board.png) · [Sticker sheet](puddle/sticker-board.png) · [Get “Yay!”](puddle/05.png) · [Pick any of the nine](replies/puddle.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -263,13 +263,13 @@ In the offline gallery, open `09-puddle/角色/` and use the PNG numbers below.
 
 > Make a shy cat for a knitting journal. What gives it away when it hides in the yarn?
 
-![Purl’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-yarn.jpg)
+[![Purl’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-yarn.jpg)](replies/yarn.md)
 
 **Purl has found the perfect hiding place. The tail has other plans.** Red yarn forms the body. Two paws pull the strands apart for a peek. The ear tips and tail still stick out when Purl ducks back in.
 
 Keep the peek and the hiding pose together. The second one comes in handy when someone asks for volunteers.
 
-[Icon](icons/10.png) · [Character](../docs/art/boards/yarn-role.jpg) · [Sticker sheet](../docs/art/boards/yarn-stickers.jpg) · [Get “I’m hidden”](replies/yarn-06.png) · [Back to cast](#cast)
+[Icon](icons/10.png) · [Character](../docs/art/boards/yarn-role.jpg) · [Sticker sheet](../docs/art/boards/yarn-stickers.jpg) · [Get “I’m hidden”](replies/yarn-06.png) · [Pick any of the nine](replies/yarn.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
