@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">中文</a> · <strong>English</strong>　 <a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-starter-3.1.1.zip"><strong>Starter kit</strong></a> · <a href="https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1">Releases</a>
+  <a href="README.md">中文</a> · <strong>English</strong>　<a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-starter-3.1.1.zip"><strong>Starter</strong></a> · <a href="https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1">Releases</a>
 </p>
 
 ![Mascot Design. A yellow rain boot leaps into a puddle.](docs/art/en.jpg)
@@ -12,17 +12,16 @@
 
 The **popcorn carton** starts shaking before the punchline. The **mailbox** swears it can keep a secret, but its flag goes up first. The **chameleon** checks every new color against the tip of its tail.
 
-[Browse the ten icons](examples/icons)　·　[Download the Puddle sample](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-example-3.1.1.zip)　·　[Art direction guide in Chinese](skills/mascot-design-icon/references/art.md)
+[Icons](examples/icons) · [Sample ZIP](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-example-3.1.1.zip) · [Art guide (中文)](skills/mascot-design-icon/references/art.md)
 
 ## Start with one sentence
 
 ```text
-Use $mascot-design-icon
-to design a mascot for an app
-that gets kids out in the rain.
-Show the icon first. Include
-both boards, nine stickers
-and the full bundle.
+$mascot-design-icon
+My app gets kids
+out on rainy days.
+Design a mascot kit.
+Show the icon first.
 ```
 
 Meet **Puddle (踩踩)**. Everybody else walks around puddles. This little boot aims for every single one. The golden cuff, side loop and chunky green sole make it recognizable even from behind. For “Yay!” the whole boot jumps out of the water. For “I'm spent,” even the cuff gives up.
@@ -30,10 +29,10 @@ Meet **Puddle (踩踩)**. Everybody else walks around puddles. This little boot 
 [![Puddle’s character board, palette and rainy-day scene on the left. Three views and nine chat reactions on the right.](docs/art/puddle.jpg)](examples/puddle)
 
 <p align="center">
-  <a href="examples/puddle/character-board.png">Character board</a> · <a href="examples/puddle/sticker-board.png">Sticker board</a> · <a href="examples/puddle/05.png">“Yay!” PNG</a>
+  <a href="examples/puddle/character-board.png">Character</a> · <a href="examples/puddle/sticker-board.png">Stickers</a> · <a href="examples/puddle/05.png">“Yay!” PNG</a>
 </p>
 
-Can you still tell who it is and what it's doing at **32 pixels**? At **64 pixels**, compare rounded and circular crops, light and dark backgrounds, and grayscale. Hide the name and see what reads first. On narrow screens, [open the original preview](examples/puddle/preview.png) at 100% zoom to check the intended sizes.
+Can you still tell who it is and what it's doing at **32 pixels**? At **64 pixels**, compare rounded and circular crops, light and dark backgrounds, and grayscale. Hide the name and see what reads first. Narrow screens scale the image down. Save the [original preview](examples/puddle/preview.png) and view it locally at 100% zoom to check the intended sizes.
 
 <p align="center">
   <a href="examples/puddle/preview.png"><img width="448" src="examples/puddle/preview.png" alt="Simulated 32 and 64 pixel icons on light and dark backgrounds, with grayscale at the right"></a>

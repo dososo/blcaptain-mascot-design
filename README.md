@@ -1,5 +1,5 @@
 <p align="center">
-  <strong>简体中文</strong> · <a href="README.en.md">English</a>　 <a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-starter-3.1.1.zip"><strong>下载新手包</strong></a> · <a href="https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1">全部下载</a>
+  <strong>中文</strong> · <a href="README.en.md">English</a>　<a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-starter-3.1.1.zip"><strong>新手包</strong></a> · <a href="https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1">全部下载</a>
 </p>
 
 ![万物有戏 · 一枚图标，一个会接话的角色。黄色雨靴正往水洼里跳。](docs/art/zh.jpg)
@@ -12,15 +12,16 @@
 
 **爆米** 还没听到笑点，桶就开始抖了。**红豆邮差** 嘴上说保密，旗子却先竖了起来。**调色尾** 每见到一种新颜色，都要拿自己的尾巴比一比。
 
-[查看十枚独立图标](examples/icons)　·　[下载「踩踩」示例包](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-example-3.1.1.zip)　·　[阅读美术方法](skills/mascot-design-icon/references/art.md)
+[图标原图](examples/icons) · [踩踩示例包](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-example-3.1.1.zip) · [美术方法](skills/mascot-design-icon/references/art.md)
 
 ## 从一句话开始
 
 ```text
-用 $mascot-design-icon
-给雨天亲子出游应用设计吉祥物。
-先看图标，再给我两张展示板、
-九张表情和完整作品包。
+$mascot-design-icon
+我的应用鼓励小朋友
+雨天也出门玩。
+请设计一套吉祥物，
+先给我看图标。
 ```
 
 我们给这只小雨靴起名叫 **踩踩**。别人绕开水洼，它偏要挨个踩。高靴筒、金黄翻口和深绿齿底让它转过身也认得出来。说「好耶」时整只靴子弹出水面，说「累扁了」时连靴筒都撑不住了。
@@ -28,10 +29,10 @@
 [![左侧是踩踩的角色设计、色样和雨天场景。右侧是三视图与九张表情，从早呀到累扁了。](docs/art/puddle.jpg)](examples/puddle)
 
 <p align="center">
-  <a href="examples/puddle/character-board.png">角色板原图</a> · <a href="examples/puddle/sticker-board.png">表情板原图</a> · <a href="examples/puddle/05.png">取贴纸「好耶！」</a>
+  <a href="examples/puddle/character-board.png">角色板</a> · <a href="examples/puddle/sticker-board.png">表情板</a> · <a href="examples/puddle/05.png">「好耶！」贴纸</a>
 </p>
 
-画完还要缩小看。先在 **32 像素** 下认角色、看动作，再到 **64 像素** 对照浅底、深底、圆角、圆形和灰度。遮住名字，看看第一眼读到了什么。窄屏会自动缩图，请[打开预览原图](examples/puddle/preview.png)按 100% 比例查看。
+画完还要缩小看。先在 **32 像素** 下认角色、看动作，再到 **64 像素** 对照浅底、深底、圆角、圆形和灰度。遮住名字，看看第一眼读到了什么。窄屏会自动缩图。要看实际尺寸，请将[预览原图](examples/puddle/preview.png)保存到本机，以 100% 比例查看。
 
 <p align="center">
   <a href="examples/puddle/preview.png"><img width="448" src="examples/puddle/preview.png" alt="踩踩的 32 和 64 像素模拟预览，上浅下深，最后一列是灰度"></a>
