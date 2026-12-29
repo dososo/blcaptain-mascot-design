@@ -26,7 +26,7 @@
 
 把「偷偷看一眼」放到剧透折叠处，点开后换「开看！」。
 
-[图标](icons/01.png) · [角色板](../docs/art/boards/pop-role.jpg) · [表情板](../docs/art/boards/pop-stickers.jpg) · [取「偷偷看一眼」](replies/pop-06.png) · [九张任选](replies/pop.md) · [回目录](#cast)
+[图标](icons/01.png) · [角色板](../docs/art/boards/pop-role.jpg) · [表情板](../docs/art/boards/pop-stickers.jpg) · [取「偷偷看一眼」](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-06.png) · [九张任选](replies/pop.md) · [回目录](#cast)
 
 <details>
 <summary>查这九句的文件名和配色</summary>
@@ -53,7 +53,7 @@
 
 把「憋住了」和「呼……」并排看，藏掉文字还能分清两拍吗？
 
-[图标](icons/02.png) · [角色板](../docs/art/boards/puff-role.jpg) · [表情板](../docs/art/boards/puff-stickers.jpg) · [取「呼……」](replies/puff-06.png) · [九张任选](replies/puff.md) · [回目录](#cast)
+[图标](icons/02.png) · [角色板](../docs/art/boards/puff-role.jpg) · [表情板](../docs/art/boards/puff-stickers.jpg) · [取「呼……」](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-06.png) · [九张任选](replies/puff.md) · [回目录](#cast)
 
 <details>
 <summary>查这九句的文件名和配色</summary>
@@ -80,7 +80,7 @@
 
 睡前提醒用「好困呀」，故事讲完才倒挂说「晚安啦」。
 
-[图标](icons/03.png) · [角色板](../docs/art/boards/dusk-role.jpg) · [表情板](../docs/art/boards/dusk-stickers.jpg) · [取「晚安啦」](replies/dusk-12.png) · [九张任选](replies/dusk.md) · [回目录](#cast)
+[图标](icons/03.png) · [角色板](../docs/art/boards/dusk-role.jpg) · [表情板](../docs/art/boards/dusk-stickers.jpg) · [取「晚安啦」](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/dusk-12.png) · [九张任选](replies/dusk.md) · [回目录](#cast)
 
 <details>
 <summary>查这九句的文件名和配色</summary>
@@ -107,7 +107,7 @@
 
 想让对方继续说，发「你说」。想把群聊关小一点，发「嘘……」。
 
-[图标](icons/04.png) · [角色板](../docs/art/boards/hush-role.jpg) · [表情板](../docs/art/boards/hush-stickers.jpg) · [取「你说」](replies/hush-04.png) · [九张任选](replies/hush.md) · [回目录](#cast)
+[图标](icons/04.png) · [角色板](../docs/art/boards/hush-role.jpg) · [表情板](../docs/art/boards/hush-stickers.jpg) · [取「你说」](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/hush-04.png) · [九张任选](replies/hush.md) · [回目录](#cast)
 
 <details>
 <summary>查这九句的文件名和配色</summary>
@@ -134,7 +134,7 @@
 
 写信时用「不说了」，确认真正投递成功后再亮出「好消息！」。
 
-[图标](icons/05.png) · [角色板](../docs/art/boards/post-role.jpg) · [表情板](../docs/art/boards/post-stickers.jpg) · [取「忙不过来了」](replies/post-07.png) · [九张任选](replies/post.md) · [回目录](#cast)
+[图标](icons/05.png) · [角色板](../docs/art/boards/post-role.jpg) · [表情板](../docs/art/boards/post-stickers.jpg) · [取「忙不过来了」](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/post-07.png) · [九张任选](replies/post.md) · [回目录](#cast)
 
 <details>
 <summary>查这九句的文件名和配色</summary>
@@ -161,7 +161,7 @@
 
 试着把「马上到」和「我化了」互换眼睛。光看轮廓，速度还在。
 
-[图标](icons/06.png) · [角色板](../docs/art/boards/ink-role.jpg) · [表情板](../docs/art/boards/ink-stickers.jpg) · [取「我化了」](replies/ink-12.png) · [九张任选](replies/ink.md) · [回目录](#cast)
+[图标](icons/06.png) · [角色板](../docs/art/boards/ink-role.jpg) · [表情板](../docs/art/boards/ink-stickers.jpg) · [取「我化了」](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/ink-12.png) · [九张任选](replies/ink.md) · [回目录](#cast)
 
 <details>
 <summary>查这九句的文件名和配色</summary>
@@ -188,7 +188,7 @@
 
 配色还没定时发「我瞧瞧」。真心喜欢一组颜色，就让尾巴卷成一颗心。
 
-[图标](icons/07.png) · [角色板](../docs/art/boards/swatch-role.jpg) · [表情板](../docs/art/boards/swatch-stickers.jpg) · [取「比个心」](replies/swatch-08.png) · [九张任选](replies/swatch.md) · [回目录](#cast)
+[图标](icons/07.png) · [角色板](../docs/art/boards/swatch-role.jpg) · [表情板](../docs/art/boards/swatch-stickers.jpg) · [取「比个心」](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/swatch-08.png) · [九张任选](replies/swatch.md) · [回目录](#cast)
 
 <details>
 <summary>查这九句的文件名和配色</summary>
@@ -215,7 +215,7 @@
 
 「我先尝一口」后面接「好冰！」。同一块冰让两张贴纸有了前因后果。
 
-[图标](icons/08.png) · [角色板](../docs/art/boards/chomp-role.jpg) · [表情板](../docs/art/boards/chomp-stickers.jpg) · [取「好冰！」](replies/chomp-07.png) · [九张任选](replies/chomp.md) · [回目录](#cast)
+[图标](icons/08.png) · [角色板](../docs/art/boards/chomp-role.jpg) · [表情板](../docs/art/boards/chomp-stickers.jpg) · [取「好冰！」](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/chomp-07.png) · [九张任选](replies/chomp.md) · [回目录](#cast)
 
 <details>
 <summary>查这九句的文件名和配色</summary>
@@ -242,7 +242,7 @@
 
 约到朋友用「好耶！」，真跑完三公里后留一张「累扁了」。
 
-[图标](icons/09.png) · [角色板](puddle/character-board.png) · [表情板](puddle/sticker-board.png) · [取「好耶！」](puddle/05.png) · [九张任选](replies/puddle.md) · [回目录](#cast)
+[图标](icons/09.png) · [角色板](puddle/character-board.png) · [表情板](puddle/sticker-board.png) · [取「好耶！」](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png) · [九张任选](replies/puddle.md) · [回目录](#cast)
 
 <details>
 <summary>查这九句的文件名和配色</summary>
@@ -269,7 +269,7 @@
 
 把「偷看一下」和「我藏好了」做成一对。下次群里有人点名，你会需要第二张。
 
-[图标](icons/10.png) · [角色板](../docs/art/boards/yarn-role.jpg) · [表情板](../docs/art/boards/yarn-stickers.jpg) · [取「我藏好了」](replies/yarn-06.png) · [九张任选](replies/yarn.md) · [回目录](#cast)
+[图标](icons/10.png) · [角色板](../docs/art/boards/yarn-role.jpg) · [表情板](../docs/art/boards/yarn-stickers.jpg) · [取「我藏好了」](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/yarn-06.png) · [九张任选](replies/yarn.md) · [回目录](#cast)
 
 <details>
 <summary>查这九句的文件名和配色</summary>

@@ -14,7 +14,7 @@
 
 “Free tonight?” “Boba’s on me.” “Help me move?” You can pinpoint the moment Inky regretted making plans.
 
-Save a reply　[Hmm?](examples/replies/ink-07.png) · [On my way](examples/replies/ink-05.png) · [I’m done](examples/replies/ink-12.png)
+Save a reply　[Hmm?](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/ink-07.png) · [On my way](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/ink-05.png) · [I’m done](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/ink-12.png)
 
 ## Anything can be a mascot. Anything can be a reaction.
 
@@ -49,7 +49,7 @@ Meet **Puddle (踩踩)**. Everybody else walks around puddles. This little boot 
 [![Puddle’s character board, palette and rainy-day scene on the left. Three views and nine chat reactions on the right.](docs/art/puddle.jpg)](examples/replies/puddle.md)
 
 <p align="center">
-  <a href="examples/puddle/character-board.png">Character</a> · <a href="examples/puddle/sticker-board.png">Stickers</a> · <a href="examples/puddle/05.png">“Yay!” PNG</a>
+  <a href="examples/puddle/character-board.png">Character</a> · <a href="examples/puddle/sticker-board.png">Stickers</a> · <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png">“Yay!” PNG</a>
 </p>
 
 <details>

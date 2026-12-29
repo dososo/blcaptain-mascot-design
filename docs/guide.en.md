@@ -89,9 +89,9 @@ short captions.
 ```
 
 <p align="center">
-  <a href="../examples/replies/hush-04.png"><img width="76" src="../examples/replies/hush-04.png" alt="Go on"></a>
-  <a href="../examples/replies/ink-05.png"><img width="76" src="../examples/replies/ink-05.png" alt="On my way"></a>
-  <a href="../examples/replies/dusk-12.png"><img width="76" src="../examples/replies/dusk-12.png" alt="Good night"></a>
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/hush-04.png"><img width="76" src="../examples/replies/hush-04.png" alt="Go on"></a>
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/ink-05.png"><img width="76" src="../examples/replies/ink-05.png" alt="On my way"></a>
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/dusk-12.png"><img width="76" src="../examples/replies/dusk-12.png" alt="Good night"></a>
 </p>
 
 Three ways to answer a friend. [Hush listens](../examples/replies/hush.md), [Inky rushes over](../examples/replies/ink.md) and [Dusk calls it a night](../examples/replies/dusk.md). Click a picture for the transparent PNG.
@@ -207,9 +207,9 @@ Flag missing tests.
 
 | 04–06 | 07–09 | 10–12 |
 | --- | --- | --- |
-| <a href="../examples/puddle/04.png"><img width="51" src="../examples/puddle/04.png" alt="Morning"><br>04.png</a><br>Morning | <a href="../examples/puddle/07.png"><img width="51" src="../examples/puddle/07.png" alt="No fair"><br>07.png</a><br>No fair | <a href="../examples/puddle/10.png"><img width="51" src="../examples/puddle/10.png" alt="Waaah"><br>10.png</a><br>Waaah |
-| <a href="../examples/puddle/05.png"><img width="51" src="../examples/puddle/05.png" alt="Yay!"><br>05.png</a><br>Yay! | <a href="../examples/puddle/08.png"><img width="51" src="../examples/puddle/08.png" alt="Love this"><br>08.png</a><br>Love this | <a href="../examples/puddle/11.png"><img width="51" src="../examples/puddle/11.png" alt="Let’s go"><br>11.png</a><br>Let’s go |
-| <a href="../examples/puddle/06.png"><img width="51" src="../examples/puddle/06.png" alt="Ouch"><br>06.png</a><br>Ouch | <a href="../examples/puddle/09.png"><img width="51" src="../examples/puddle/09.png" alt="Help!"><br>09.png</a><br>Help! | <a href="../examples/puddle/12.png"><img width="51" src="../examples/puddle/12.png" alt="I’m spent"><br>12.png</a><br>I’m spent |
+| <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/04.png"><img width="51" src="../examples/puddle/04.png" alt="Morning"><br>04.png</a><br>Morning | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/07.png"><img width="51" src="../examples/puddle/07.png" alt="No fair"><br>07.png</a><br>No fair | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/10.png"><img width="51" src="../examples/puddle/10.png" alt="Waaah"><br>10.png</a><br>Waaah |
+| <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png"><img width="51" src="../examples/puddle/05.png" alt="Yay!"><br>05.png</a><br>Yay! | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/08.png"><img width="51" src="../examples/puddle/08.png" alt="Love this"><br>08.png</a><br>Love this | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/11.png"><img width="51" src="../examples/puddle/11.png" alt="Let’s go"><br>11.png</a><br>Let’s go |
+| <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/06.png"><img width="51" src="../examples/puddle/06.png" alt="Ouch"><br>06.png</a><br>Ouch | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/09.png"><img width="51" src="../examples/puddle/09.png" alt="Help!"><br>09.png</a><br>Help! | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/12.png"><img width="51" src="../examples/puddle/12.png" alt="I’m spent"><br>12.png</a><br>I’m spent |
 
 ### 输出 · Eight images and a guide
 

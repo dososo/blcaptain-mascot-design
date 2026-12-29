@@ -26,7 +26,7 @@ Follow [the starter guide](../starter/START-HERE.en.md) from the [starter ZIP](h
 
 Try the peek on a spoiler cover. Switch to the 3D glasses when the reveal opens.
 
-[Icon](icons/01.png) · [Character](../docs/art/boards/pop-role.jpg) · [Sticker sheet](../docs/art/boards/pop-stickers.jpg) · [Get “One little peek”](replies/pop-06.png) · [Pick any of the nine](replies/pop.md) · [Back to cast](#cast)
+[Icon](icons/01.png) · [Character](../docs/art/boards/pop-role.jpg) · [Sticker sheet](../docs/art/boards/pop-stickers.jpg) · [Get “One little peek”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-06.png) · [Pick any of the nine](replies/pop.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -53,7 +53,7 @@ In the offline gallery, open `01-pop/角色/` and use the PNG numbers below.
 
 Compare the hold with the exhale. Can you tell which comes first without the captions?
 
-[Icon](icons/02.png) · [Character](../docs/art/boards/puff-role.jpg) · [Sticker sheet](../docs/art/boards/puff-stickers.jpg) · [Get “Phew”](replies/puff-06.png) · [Pick any of the nine](replies/puff.md) · [Back to cast](#cast)
+[Icon](icons/02.png) · [Character](../docs/art/boards/puff-role.jpg) · [Sticker sheet](../docs/art/boards/puff-stickers.jpg) · [Get “Phew”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-06.png) · [Pick any of the nine](replies/puff.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -80,7 +80,7 @@ In the offline gallery, open `02-puff/角色/` and use the PNG numbers below.
 
 Use the yawn for a bedtime reminder. Save the upside-down goodnight for the end of a story.
 
-[Icon](icons/03.png) · [Character](../docs/art/boards/dusk-role.jpg) · [Sticker sheet](../docs/art/boards/dusk-stickers.jpg) · [Get “Good night”](replies/dusk-12.png) · [Pick any of the nine](replies/dusk.md) · [Back to cast](#cast)
+[Icon](icons/03.png) · [Character](../docs/art/boards/dusk-role.jpg) · [Sticker sheet](../docs/art/boards/dusk-stickers.jpg) · [Get “Good night”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/dusk-12.png) · [Pick any of the nine](replies/dusk.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -107,7 +107,7 @@ In the offline gallery, open `03-dusk/角色/` and use the PNG numbers below.
 
 Send the listening pose to say “Go on.” Save the shush for the group chat at midnight.
 
-[Icon](icons/04.png) · [Character](../docs/art/boards/hush-role.jpg) · [Sticker sheet](../docs/art/boards/hush-stickers.jpg) · [Get “Go on”](replies/hush-04.png) · [Pick any of the nine](replies/hush.md) · [Back to cast](#cast)
+[Icon](icons/04.png) · [Character](../docs/art/boards/hush-role.jpg) · [Sticker sheet](../docs/art/boards/hush-stickers.jpg) · [Get “Go on”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/hush-04.png) · [Pick any of the nine](replies/hush.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -134,7 +134,7 @@ In the offline gallery, open `04-hush/角色/` and use the PNG numbers below.
 
 Keep the slot shut while the letter is a draft. Raise the good-news flag once delivery is confirmed.
 
-[Icon](icons/05.png) · [Character](../docs/art/boards/post-role.jpg) · [Sticker sheet](../docs/art/boards/post-stickers.jpg) · [Get “Swamped”](replies/post-07.png) · [Pick any of the nine](replies/post.md) · [Back to cast](#cast)
+[Icon](icons/05.png) · [Character](../docs/art/boards/post-role.jpg) · [Sticker sheet](../docs/art/boards/post-stickers.jpg) · [Get “Swamped”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/post-07.png) · [Pick any of the nine](replies/post.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -161,7 +161,7 @@ In the offline gallery, open `05-post/角色/` and use the PNG numbers below.
 
 Cover the faces on the sprint and the puddle. You can still tell who has somewhere to be.
 
-[Icon](icons/06.png) · [Character](../docs/art/boards/ink-role.jpg) · [Sticker sheet](../docs/art/boards/ink-stickers.jpg) · [Get “I’m done”](replies/ink-12.png) · [Pick any of the nine](replies/ink.md) · [Back to cast](#cast)
+[Icon](icons/06.png) · [Character](../docs/art/boards/ink-role.jpg) · [Sticker sheet](../docs/art/boards/ink-stickers.jpg) · [Get “I’m done”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/ink-12.png) · [Pick any of the nine](replies/ink.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -188,7 +188,7 @@ In the offline gallery, open `06-ink/角色/` and use the PNG numbers below.
 
 Try the close look while comparing colors. Curl the tail into a heart when you find a favorite.
 
-[Icon](icons/07.png) · [Character](../docs/art/boards/swatch-role.jpg) · [Sticker sheet](../docs/art/boards/swatch-stickers.jpg) · [Get “Love”](replies/swatch-08.png) · [Pick any of the nine](replies/swatch.md) · [Back to cast](#cast)
+[Icon](icons/07.png) · [Character](../docs/art/boards/swatch-role.jpg) · [Sticker sheet](../docs/art/boards/swatch-stickers.jpg) · [Get “Love”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/swatch-08.png) · [Pick any of the nine](replies/swatch.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -215,7 +215,7 @@ In the offline gallery, open `07-swatch/角色/` and use the PNG numbers below.
 
 Send the taste test followed by “So cold!” The ice cube makes the second sticker a punchline.
 
-[Icon](icons/08.png) · [Character](../docs/art/boards/chomp-role.jpg) · [Sticker sheet](../docs/art/boards/chomp-stickers.jpg) · [Get “So cold!”](replies/chomp-07.png) · [Pick any of the nine](replies/chomp.md) · [Back to cast](#cast)
+[Icon](icons/08.png) · [Character](../docs/art/boards/chomp-role.jpg) · [Sticker sheet](../docs/art/boards/chomp-stickers.jpg) · [Get “So cold!”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/chomp-07.png) · [Pick any of the nine](replies/chomp.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -242,7 +242,7 @@ In the offline gallery, open `08-chomp/角色/` and use the PNG numbers below.
 
 Save the jump for making plans. Three kilometers later, reach for the flattened boot.
 
-[Icon](icons/09.png) · [Character](puddle/character-board.png) · [Sticker sheet](puddle/sticker-board.png) · [Get “Yay!”](puddle/05.png) · [Pick any of the nine](replies/puddle.md) · [Back to cast](#cast)
+[Icon](icons/09.png) · [Character](puddle/character-board.png) · [Sticker sheet](puddle/sticker-board.png) · [Get “Yay!”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png) · [Pick any of the nine](replies/puddle.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>
@@ -269,7 +269,7 @@ In the offline gallery, open `09-puddle/角色/` and use the PNG numbers below.
 
 Keep the peek and the hiding pose together. The second one comes in handy when someone asks for volunteers.
 
-[Icon](icons/10.png) · [Character](../docs/art/boards/yarn-role.jpg) · [Sticker sheet](../docs/art/boards/yarn-stickers.jpg) · [Get “I’m hidden”](replies/yarn-06.png) · [Pick any of the nine](replies/yarn.md) · [Back to cast](#cast)
+[Icon](icons/10.png) · [Character](../docs/art/boards/yarn-role.jpg) · [Sticker sheet](../docs/art/boards/yarn-stickers.jpg) · [Get “I’m hidden”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/yarn-06.png) · [Pick any of the nine](replies/yarn.md) · [Back to cast](#cast)
 
 <details>
 <summary>Sticker filenames and color values</summary>

@@ -76,9 +76,9 @@ $mascot-design-icon
 ```
 
 <p align="center">
-  <a href="../examples/replies/hush-04.png"><img width="76" src="../examples/replies/hush-04.png" alt="你说"></a>
-  <a href="../examples/replies/ink-05.png"><img width="76" src="../examples/replies/ink-05.png" alt="马上到"></a>
-  <a href="../examples/replies/dusk-12.png"><img width="76" src="../examples/replies/dusk-12.png" alt="晚安啦"></a>
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/hush-04.png"><img width="76" src="../examples/replies/hush-04.png" alt="你说"></a>
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/ink-05.png"><img width="76" src="../examples/replies/ink-05.png" alt="马上到"></a>
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/dusk-12.png"><img width="76" src="../examples/replies/dusk-12.png" alt="晚安啦"></a>
 </p>
 
 同样是回朋友消息，[小声侧耳听](../examples/replies/hush.md)、[乌溜往前冲](../examples/replies/ink.md)、[夜兜打烊睡觉](../examples/replies/dusk.md)。点一张打开透明原图。
@@ -177,9 +177,9 @@ $mascot-design-icon
 
 | 04 至 06 | 07 至 09 | 10 至 12 |
 | --- | --- | --- |
-| <a href="../examples/puddle/04.png"><img width="51" src="../examples/puddle/04.png" alt="早呀！"><br>04.png</a><br>早呀！ | <a href="../examples/puddle/07.png"><img width="51" src="../examples/puddle/07.png" alt="我不服"><br>07.png</a><br>我不服 | <a href="../examples/puddle/10.png"><img width="51" src="../examples/puddle/10.png" alt="哇呜呜"><br>10.png</a><br>哇呜呜 |
-| <a href="../examples/puddle/05.png"><img width="51" src="../examples/puddle/05.png" alt="好耶！"><br>05.png</a><br>好耶！ | <a href="../examples/puddle/08.png"><img width="51" src="../examples/puddle/08.png" alt="喜欢！"><br>08.png</a><br>喜欢！ | <a href="../examples/puddle/11.png"><img width="51" src="../examples/puddle/11.png" alt="冲呀！"><br>11.png</a><br>冲呀！ |
-| <a href="../examples/puddle/06.png"><img width="51" src="../examples/puddle/06.png" alt="哎哟"><br>06.png</a><br>哎哟 | <a href="../examples/puddle/09.png"><img width="51" src="../examples/puddle/09.png" alt="救命呀"><br>09.png</a><br>救命呀 | <a href="../examples/puddle/12.png"><img width="51" src="../examples/puddle/12.png" alt="累扁了"><br>12.png</a><br>累扁了 |
+| <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/04.png"><img width="51" src="../examples/puddle/04.png" alt="早呀！"><br>04.png</a><br>早呀！ | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/07.png"><img width="51" src="../examples/puddle/07.png" alt="我不服"><br>07.png</a><br>我不服 | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/10.png"><img width="51" src="../examples/puddle/10.png" alt="哇呜呜"><br>10.png</a><br>哇呜呜 |
+| <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png"><img width="51" src="../examples/puddle/05.png" alt="好耶！"><br>05.png</a><br>好耶！ | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/08.png"><img width="51" src="../examples/puddle/08.png" alt="喜欢！"><br>08.png</a><br>喜欢！ | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/11.png"><img width="51" src="../examples/puddle/11.png" alt="冲呀！"><br>11.png</a><br>冲呀！ |
+| <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/06.png"><img width="51" src="../examples/puddle/06.png" alt="哎哟"><br>06.png</a><br>哎哟 | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/09.png"><img width="51" src="../examples/puddle/09.png" alt="救命呀"><br>09.png</a><br>救命呀 | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/12.png"><img width="51" src="../examples/puddle/12.png" alt="累扁了"><br>12.png</a><br>累扁了 |
 
 ### 输出目录 · 八张图和一份说明
 

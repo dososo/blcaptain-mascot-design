@@ -14,7 +14,7 @@
 
 「有空吗？」「我请你喝奶茶。」「顺便帮我搬家。」猜猜乌溜从哪句开始后悔？
 
-直接拿去回消息 [嗯？](examples/replies/ink-07.png) · [马上到](examples/replies/ink-05.png) · [我化了](examples/replies/ink-12.png)
+直接拿去回消息 [嗯？](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/ink-07.png) · [马上到](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/ink-05.png) · [我化了](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/ink-12.png)
 
 ## 万物皆可表情包，皆可 Mascot Design
 
@@ -49,7 +49,7 @@ $mascot-design-icon
 [![左侧是踩踩的角色设计、色样和雨天场景。右侧是三视图与九张表情，从早呀到累扁了。](docs/art/puddle.jpg)](examples/replies/puddle.md)
 
 <p align="center">
-  <a href="examples/puddle/character-board.png">角色板</a> · <a href="examples/puddle/sticker-board.png">表情板</a> · <a href="examples/puddle/05.png">「好耶！」贴纸</a>
+  <a href="examples/puddle/character-board.png">角色板</a> · <a href="examples/puddle/sticker-board.png">表情板</a> · <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png">「好耶！」贴纸</a>
 </p>
 
 <details>
