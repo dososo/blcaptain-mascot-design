@@ -37,14 +37,17 @@ Credits · [My bucket leaks!](https://raw.githubusercontent.com/dososo/blcaptain
 Give it somewhere to hide. When Pop laughs, the whole kernel nearly jumps out of the bucket. When things get scary, only two eyes and two hands peek over the rim. **You can measure Pop’s courage by how much popcorn you see.**
 
 ```text
-Use mascot-design-icon.
-My movie journal needs
-a popcorn mascot.
+Use the skill called
+mascot-design-icon.
+Draw Pop, a popcorn
+mascot for my
+movie journal.
 Pop scares easily but
 always sits up front.
 Draw Pop laughing,
-about to tumble out of
-a red-striped bucket.
+about to tumble out
+of a red-and-white
+striped bucket.
 Show a square icon
 and a size preview.
 Wait for my pick.

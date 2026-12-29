@@ -49,7 +49,8 @@ mascot-design-icon。
 **还没选图标？** 先用[首页那句话](../README.md#start)画一版。**已经选好了？** 在原对话里接着发下面这段，换了对话就附上定稿。
 
 ```text
-请用 mascot-design-icon
+请使用技能
+mascot-design-icon。
 沿用我选定的爆米图标，
 保留红白条纹和桶沿比例。
 画主视觉、三视图、
@@ -79,7 +80,8 @@ mascot-design-icon。
 </p>
 
 ```text
-请用 mascot-design-icon
+请使用技能
+mascot-design-icon。
 用我附的角色画九张表情。
 憋住了、呼、笑翻了、
 不敢看、我真生气了、

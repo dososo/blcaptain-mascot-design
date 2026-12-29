@@ -53,22 +53,24 @@ Icon only, please.
 **Starting from scratch?** Try [the short movie journal brief](../README.en.md#start) first. **Already picked an icon?** Send the request below in that conversation. In a new chat, attach the chosen design.
 
 ```text
-Use mascot-design-icon.
+Use the skill called
+mascot-design-icon.
 Keep my chosen Pop
 design, red stripes
 and bucket shape.
 Draw a hero scene,
 three views and nine
-text-free stickers on
-transparent backgrounds.
+text-free stickers
+on transparent
+backgrounds.
 Include a big laugh,
 a peek over the rim
 and a flood of tears.
 Include three icon
-sizes, a size preview,
-both boards, the
-original and notes
-for future poses.
+sizes, a size
+preview, both boards,
+the original and
+notes for new poses.
 Zip the finished kit.
 ```
 
@@ -89,7 +91,8 @@ Puff promised to keep a straight face. A bubble gives the game away. Try these t
 </p>
 
 ```text
-Use mascot-design-icon.
+Use the skill called
+mascot-design-icon.
 Make nine stickers
 with my attached art.
 Holding it in. Phew.
