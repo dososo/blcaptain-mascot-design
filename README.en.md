@@ -1,63 +1,73 @@
 <p align="center">
-  <a href="README.md">中文</a> · <strong>English</strong>　<a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip"><strong>Lesson ZIP</strong></a> · <a href="https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1">Archive</a>
+  <a href="README.md">中文</a> · <strong>English</strong>　<a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip"><strong>Puddle lesson ZIP</strong></a>
 </p>
 
-![Mascot Design. A yellow rain boot leaps into a puddle.](docs/art/en.jpg)
+[![Mascot Design. Pop wears 3D glasses in the front row. One icon. Nine stickers. Two boards.](docs/art/en.jpg)](examples/README.en.md#pop)
 
-**Mascot Design** is an [Agent Skill](https://agentskills.io/specification) for **Claude, Codex, Gemini CLI, GitHub Copilot and other AI agents**. Tell it who your product helps. Pick a favorite icon and turn that character into nine stickers, two presentation boards and a kit for future stories.
+**Most people take popcorn to the movies. Ours bought a front-row ticket.**
 
-**[Choose your agent](#agents)** · [First lesson](starter/START-HERE.en.md) · [What you get](#kit) · [Gallery](examples/README.en.md) · [Eight briefs](docs/guide.en.md) · [Downloads](#downloads)
+Give your AI agent a little direction. “Draw a popcorn mascot for my movie journal. Pop loves horror movies and is terrified of them.”
 
-## Just one puddle
+[![Pop laughs, “Scared? Me?” Peeking over the rim, “Is it over?” Then, through tears, “My bucket leaks!”](docs/art/pop-chat-en.jpg)](examples/replies/pop.md)
 
-The rain stops. Puddle, a little yellow boot, promises to jump in just one puddle. Nobody checks how deep it is.
-
-[![Puddle leaps in, sinks past the toe and finally flops over. “Just one.” “Am I swimming?” “Carry me?”](docs/art/chat-en.jpg)](examples/replies/puddle.md)
-
-Which one are you today? Open a reply and save the transparent PNG.
-
-[Just one](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png) · [Am I swimming?](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/09.png) · [Carry me?](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/12.png)
+**Save a transparent sticker**<br>
+Opening · [Scared? Me?](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-05.png)<br>
+Midway · [Is it over?](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-06.png)<br>
+Credits · [My bucket leaks!](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-10.png)
 
 <details>
-<summary><strong>Another puddle on the way home. Guess what happens.</strong></summary>
+<summary><strong>The credits roll. How many stars did Pop give it?</strong></summary>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/11.png"><img width="176" src="examples/puddle/11.png" alt="Puddle springs up and sprints away"></a>
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-08.png"><img width="164" src="examples/replies/pop-08.png" alt="Pop hugs a red heart"></a>
 </p>
 
-“Put me down! I know this one!” A second ago that cuff could barely stand up. [Save the comeback](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/11.png).
+**“Five stars for the sound. My eyes were closed.”** Pop posts the review and books the same seat for the sequel. [Save the heart](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-08.png)
 
 </details>
 
+**Mascot Design** is an [Agent Skill](https://agentskills.io/specification) for **Claude, Codex, Gemini CLI, GitHub Copilot and other AI agents**. Tell it who your product helps and how. Pick an icon and turn that character into nine stickers, two presentation boards and a kit for future stories.
+
+**[Choose your agent](#agents)** · [Draw Pop](#start) · [First lesson with Puddle](starter/START-HERE.en.md) · [What you get](#kit) · [Eight briefs](docs/guide.en.md) · [Downloads](#downloads)
+
 <a name="start"></a>
 
-## Give it a part. Draw one second.
+## How do you make popcorn look scared?
 
-Imagine an app that gets kids outdoors after the rain. **A yellow boot** gives us a shape. **A boot that aims for puddles** gives us a character.
+Give it somewhere to hide. When Pop laughs, the whole kernel nearly jumps out of the bucket. When things get scary, only two eyes and two hands peek over the rim. **You can measure Pop’s courage by how much popcorn you see.**
 
 ```text
-Use the skill called
-mascot-design-icon.
-My app gets kids
-out on rainy days.
-Draw a yellow boot
-with a yellow cuff
-and dark green tread.
-It loves puddles.
-Catch the instant
-it makes a splash.
+Use mascot-design-icon.
+My movie journal needs
+a popcorn mascot.
+Pop scares easily but
+always sits up front.
+Draw Pop laughing,
+about to tumble out of
+a red-striped bucket.
 Show a square icon
 and a size preview.
-Wait for my choice.
+Wait for my pick.
 ```
+
+[![Pop’s app icon, five colors and three views on the left. Nine sticker poses on the right.](docs/art/cast-pop.jpg)](examples/replies/pop.md)
+
+**[Icon](examples/icons/01.png)** · [Character board](docs/art/boards/pop-role.jpg) · [Sticker board](docs/art/boards/pop-stickers.jpg) · [All nine stickers](examples/replies/pop.md) · [Make the full kit](docs/guide.en.md#kit)
+
+## Who’s up next?
+
+| [![A dandelion blowing a seed away](docs/art/seed.jpg)](docs/studio.en.md#seed) | [![A pufferfish holding its breath](docs/art/fish.jpg)](examples/replies/puff.md) | [![A yellow boot splashing in water](docs/art/boot.jpg)](starter/START-HERE.en.md) |
+| :---: | :---: | :---: |
+| **[Find<br>an idea](docs/studio.en.md#seed)** | **[Act<br>it out](examples/replies/puff.md)** | **[Lesson<br>one](starter/START-HERE.en.md)** |
+| Puffball blows a curl away. | Puff tries not to laugh. Blub! | Just one puddle. How deep? |
 
 <a name="agents"></a>
 
 ## Which agent are you using?
 
-- **Working on a computer?** [Get the first lesson](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip), extract it and open `START-HERE.html`. Pick your agent and installation scope, then copy the location-specific request. You can try a sticker offline first.
+- **Working on a computer?** [Get Puddle’s first lesson](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip), extract it and open `START-HERE.html`. Pick your agent and installation scope, then copy the location-specific request. You can try a sticker offline first.
 - **Using Claude on the web?** [Get the skill-only ZIP](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-3.1.2.zip). Use the [upload route](starter/START-HERE.en.md#claude-web). No local project is needed.
-- **Ready to draw?** Check that `mascot-design-icon` is enabled. In a new chat, send the boot brief above. Start with the preview and give the go-ahead when you like it.
+- **Ready to draw?** Check that `mascot-design-icon` is enabled. Start a new chat to [draw Pop](#start) or [work through Puddle’s lesson](starter/START-HERE.en.md). Check the small preview before you go ahead.
 
 <details>
 <summary>Install locations, other agents and what we tested</summary>
@@ -69,7 +79,7 @@ Copy the entire `mascot-design-icon` folder into **one** parent listed below. Th
 | [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills`<br>`~/.claude/skills` |
 | [Codex](https://developers.openai.com/codex/skills) | `.agents/skills`<br>`~/.agents/skills` |
 | [Gemini CLI](https://geminicli.com/docs/cli/skills/) | `.gemini/skills`<br>`~/.gemini/skills` |
-| [VS Code](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference) | `.github/skills`<br>`~/.copilot/skills` |
+| [VS Code](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference) | `.github/skills`<br><code>~/.copilot/<wbr>skills</code> |
 
 In Claude Code, type `/mascot-design-icon`. In Codex, use the skills menu or `$mascot-design-icon`. In Gemini CLI, use `/skills reload` then `/skills list`. In VS Code’s GitHub Copilot Chat, type `/` to look it up.
 
@@ -81,7 +91,14 @@ In Claude Code, type `/mascot-design-icon`. In Codex, use the skills menu or `$m
 
 **To make new art**, your agent needs image generation, image viewing and a way to save files. The included exporter uses Node.js, sharp, Playwright, Chrome or Chromium, and Chinese fonts. Check tool access, data handling and fees first. Models and credits come from your provider. A text-only session can plan the character and write briefs.
 
-## What if your friend sees a bucket?
+## First lesson · Where did the toe go?
+
+Pop needs a bucket to hide in. If your friend sees a bucket in Puddle’s rain boot, it’s time for a redraw. Follow [seven steps with Puddle](starter/START-HERE.en.md) from the first splash to the walk home.
+
+<details>
+<summary><strong>Try a quick test. At icon size, do you see a boot or a bucket?</strong></summary>
+
+[![Puddle jumps in, sinks past the toe and flops over. “Just one.” “Am I swimming?” “Carry me?”](docs/art/chat-en.jpg)](examples/replies/puddle.md)
 
 Keep the answer a secret. Save the [size preview](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/preview.png) and view it at 100%. Can you see the toe? Can you tell the sole from the splash?
 
@@ -94,11 +111,13 @@ Keep the answer a secret. Save the [size preview](https://raw.githubusercontent.
 
 For “I’m spent”, open `puddle/12.png` in the sample. To draw another pose later, keep your own original, views and continuation notes.
 
+</details>
+
 <a name="kit"></a>
 
 ## What do I get?
 
-**Take the icon to your app, the boards to your team and the stickers to your group chat.** [Open the file-by-file inventory](docs/guide.en.md#files) for exact names, variations and sample images.
+**Take the icon to your app, the boards to your team and the stickers to your group chat.** [Check each file against Puddle’s sample](docs/guide.en.md#files).
 
 | Qty | Files and uses |
 | :-: | --- |
@@ -117,35 +136,39 @@ For one character with nine stickers and automatic black and white wordmarks, th
 
 ## Anything can be a mascot. Anything can be a reaction.
 
-[![Puddle, Hush, Chomp, Pop, Puff, Dusk, Pip, Purl and Swatch in a three-by-three grid.](docs/art/icons.jpg)](examples/README.en.md)
+[![Pop, Puff, Puddle, Hush, Chomp, Dusk, Pip, Purl and Swatch in a three-by-three grid.](docs/art/icons.jpg)](examples/README.en.md)
 
 **[Nine characters, nine three-frame challenges →](examples/README.en.md)** Each has a brief, a palette, three views and nine reactions. Pick three poses to tell a story, then compare your cut with mine.
 
 [Tell a rabbit a secret](examples/replies/hush.md) · [Catch Chomp raiding the fridge](examples/replies/chomp.md) · [Add a pose of your own](docs/guide.en.md#extra)
 
-## Three ways to say “Uh-oh”
+## Row one is crying. Row two is trying not to laugh.
 
-[![Pop puts on glasses, peeks and sobs. Pip takes a letter, overflows and clams up. Purl peeks out of the yarn, hides and pounces.](docs/art/encore.jpg)](examples/README.en.md)
+Puff the pufferfish promised Pop a straight face. Pick a reply to send.
 
-- [Pop](examples/replies/pop.md) bought a ticket to a horror movie. Glasses on for the trailers. One tiny peek over the rim for the good bits. Floods of tears at the credits.
-- [Pip](examples/replies/post.md) is all smiles at the first letter. By letter ninety-nine, this mailbox is keeping its mouth firmly shut.
-- [Purl](examples/replies/yarn.md) hears someone call and ducks into the ball of yarn. Then the loose end twitches.
+<p align="center">
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-05.png"><img width="28%" src="examples/replies/puff-05.png" alt="Puff inflates both cheeks to hold in a laugh"></a>
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-06.png"><img width="28%" src="examples/replies/puff-06.png" alt="A few bubbles slip out"></a>
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-08.png"><img width="28%" src="examples/replies/puff-08.png" alt="Puff doubles over laughing"></a>
+</p>
 
-Earlier in the studio, even a folding seat got a laugh.
+**[Hold it → One bubble → Lost it. See all nine reactions](examples/replies/puff.md)**
 
-[![Giggles, a smirking theater seat in flat color, cut paper and plush.](docs/art/chair.jpg)](docs/studio.en.md)
+Something is shaking in row three, too. Even the seat cushion is trying to hide a grin.
 
-[Seven early designs and three before-and-afters →](docs/studio.en.md) Can you spot the one that looks like it wants a kiss?
+[![Giggles, a smirking theater seat in flat color, cut paper and plush.](docs/art/chair.jpg)](docs/studio.en.md#chair)
+
+[How a seat smiles](docs/studio.en.md#chair) · [How a dandelion loses a hairdo](docs/studio.en.md#seed) · [Three changes that made a difference](docs/studio.en.md#revisions)
 
 <a name="downloads"></a>
 
 ## Which download do I need?
 
-**Choose the lesson for local practice, the skill ZIP for Claude web or the sample for pictures.** The lesson is bilingual. Sample boards and some file names are in Chinese.
+**Here for Pop? [Save a sticker directly](examples/replies/pop.md).** The bilingual lesson and the sample ZIP both feature Puddle, so the filenames match the walkthrough. Sample boards and some filenames are in Chinese.
 
 | Goal | How to use it |
 | --- | --- |
-| [Offline first lesson · ~24 MB](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip) | Open `START-HERE.html` to try a sticker, install the skill and compose a brief |
+| [Puddle’s lesson · ~24 MB](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip) | Open `START-HERE.html` to try a sticker, install the skill and compose a brief |
 | [Skill only](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-3.1.2.zip) | [Choose a route](starter/START-HERE.en.md#install). Locally, copy the folder. On Claude web, upload this ZIP intact |
 | [Puddle sample](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-example-3.1.2.zip) | Open `puddle` for three icon sizes, preview, two boards, three views and nine poses |
 
@@ -164,7 +187,7 @@ These examples include AI-assisted artwork. Results vary. They show static desig
 
 ## Who’s next?
 
-“A stapler that’s afraid of needles.” What would you draw? [Suggest an everyday object and a funny habit](https://github.com/dososo/blcaptain-mascot-design/issues). Issues are public, so keep unreleased product details private.
+Pop is back for the sequel. In the next seat, a stapler with a fear of needles is already shaking. What did it see before the movie even started? [Suggest an everyday object and a funny habit](https://github.com/dososo/blcaptain-mascot-design/issues). Issues are public, so keep unreleased product details private.
 
 **Star** this repository to find it again. For new characters and sketches from the cutting room floor, follow [BLCaptain on GitHub](https://github.com/dososo) or [say hi on X](https://x.com/thinkszyg).
 
@@ -178,7 +201,7 @@ The host generates images. The sheet splitter uses Node.js and sharp. Board rend
 1. **Render the size preview** with `node skills/mascot-design-icon/scripts/board.cjs examples/icons/09.png preview-out`.
 2. **Build the three current ZIPs** with `python3 tools/package.py`. This step needs only the Python 3 standard library. Start with an empty `dist/` directory for the lesson, skill, Puddle sample and `FIRST-LESSON-SHA256SUMS.txt`.
 
-The gallery and stickers are separate collections of finished art. The [cover and icon grid layout](tools/showcase.cjs) uses Playwright and local fonts. Running it updates `docs/art/`. You can install the skill without running these commands.
+The gallery and stickers are separate collections of finished art. The [bilingual covers, comic strips and icon grid script](tools/showcase.cjs) uses Playwright and local fonts. Running it updates `docs/art/`. You can install the skill without running these commands.
 
 </details>
 

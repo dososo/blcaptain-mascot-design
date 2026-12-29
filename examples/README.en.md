@@ -6,8 +6,8 @@
 
 <a name="cast"></a>
 
-[Splash](replies/puddle.md) · [Listen](replies/hush.md) · [Sneak a bite](replies/chomp.md)<br>
-[Peek](replies/pop.md) · [Hold it](replies/puff.md) · [Bedtime](replies/dusk.md)<br>
+[Peek](replies/pop.md) · [Hold it](replies/puff.md) · [Splash](replies/puddle.md)<br>
+[Listen](replies/hush.md) · [Sneak a bite](replies/chomp.md) · [Bedtime](replies/dusk.md)<br>
 [Mail rush](replies/post.md) · [Hide](replies/yarn.md) · [Blend in](replies/swatch.md)
 
 **Try directing three frames.** In each spread, find the icon, five colors, three views and nine poses. Read the tiny plot. Pick three files to tell it without words, then open the answer. There is more than one good cut.
@@ -15,6 +15,70 @@
 [Choose your agent in the first lesson](../starter/START-HERE.en.md#install). In a fresh chat, start with “Use the mascot-design-icon skill.” Then paste any brief below. These examples were written from finished artwork. Results will vary.
 
 The file numbers match the archive. [All ten sets](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip) · [90 stickers](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)
+
+<a name="pop"></a>
+
+## Pop · Movie journal
+
+> Give my movie journal a popcorn mascot. Pop scares easily but always buys a front-row seat.
+
+[![Pop’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-pop.jpg)](replies/pop.md)
+
+**Only Pop buys a ticket to spend two hours hiding in a bucket.** The rim doubles as a hiding place. Pop peeks over it during the scary bits and nearly jumps out at the punchline.
+
+Try the peek on a spoiler cover. Switch to the 3D glasses when the reveal opens.
+
+[Icon](icons/01.png) · [Character](../docs/art/boards/pop-role.jpg) · [Sticker sheet](../docs/art/boards/pop-stickers.jpg) · [Get “One little peek”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-06.png) · [Pick any of the nine](replies/pop.md) · [Back to cast](#cast)
+
+**Tell it in three**　“Scared? Me?” → “Is it over?” → “My bucket leaks!”
+
+<details>
+<summary>My cut, all nine filenames and the palette</summary>
+
+[05](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-05.png) → [06](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-06.png) → [10](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-10.png)
+
+[08, five stars for sound](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-08.png) closes the story. [11, 3D glasses](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-11.png) puts Pop back in the front row for the sequel.
+
+In the offline gallery, open `01-pop/角色/` and use the PNG numbers below.
+
+- `04` Hi!　`05` Hahaha　`06` One little peek
+- `07` What?　`08` Love you　`09` Not talking to you
+- `10` I sobbed　`11` Showtime　`12` Just resting my eyes
+
+`#00D5CB` `#FFF5DF` `#F9B04D` `#E52623` `#622315`
+
+</details>
+
+<a name="puff"></a>
+
+## Puff · Breathing practice
+
+> Draw a competitive pufferfish holding its breath until its cheeks balloon.
+
+[![Puff’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-puff.jpg)](replies/puff.md)
+
+**Puff has mastered breathing in. A little help with step two, please.** Round cheeks squeeze the little fan tail to one side. On the exhale, the face softens and a bubble floats away.
+
+Puff sits right behind Pop. Can you see the exact moment that promise to keep a straight face springs a leak? [Draw nine reactions](../docs/guide.en.md#reply)
+
+[Icon](icons/02.png) · [Character](../docs/art/boards/puff-role.jpg) · [Sticker sheet](../docs/art/boards/puff-stickers.jpg) · [Get “Phew”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-06.png) · [Pick any of the nine](replies/puff.md) · [Back to cast](#cast)
+
+**Tell it in three**　First one to laugh loses. Hold your breath → spring a leak → roll over laughing.
+
+<details>
+<summary>My cut, all nine filenames and the palette</summary>
+
+[05](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-05.png) → [06](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-06.png) → [08](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-08.png)
+
+In the offline gallery, open `02-puff/角色/` and use the PNG numbers below.
+
+- `04` Hi!　`05` Holding it　`06` Phew
+- `07` Poor me　`08` Rolling with laughter　`09` A kiss
+- `10` Can’t look　`11` Now I’m mad　`12` Taking five
+
+`#0A169B` `#FD821F` `#EE2E1B` `#FFCE77` `#72CEFB`
+
+</details>
 
 <a name="puddle"></a>
 
@@ -26,7 +90,7 @@ The file numbers match the archive. [All ten sets](https://github.com/dososo/blc
 
 **Everyone walks around puddles. Puddle aims for every one.** The cuff, loop and chunky sole stay with the boot. The splash belongs to the landing. Even the cuff slumps at bedtime.
 
-Save the jump for making plans. Three kilometers later, reach for the flattened boot.
+Save the jump for making plans. Three kilometers later, reach for the flattened boot. [Try the first lesson](../starter/START-HERE.en.md)
 
 [Icon](icons/09.png) · [Character](puddle/character-board.png) · [Sticker sheet](puddle/sticker-board.png) · [Get “Yay!”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png) · [Pick any of the nine](replies/puddle.md) · [Back to cast](#cast)
 
@@ -61,7 +125,7 @@ Send the listening pose to say “Go on.” Save the shush for the group chat at
 
 [Icon](icons/04.png) · [Character](../docs/art/boards/hush-role.jpg) · [Sticker sheet](../docs/art/boards/hush-stickers.jpg) · [Get “Go on”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/hush-04.png) · [Pick any of the nine](replies/hush.md) · [Back to cast](#cast)
 
-**Tell it in three**　“Want to hear a secret?” “Go on.” “It’s tomorrow’s exam.” “La la la!”
+**Tell it in three**　“Go on.” → “Wait, tomorrow’s exam questions?” → “La la la!”
 
 <details>
 <summary>My cut, all nine filenames and the palette</summary>
@@ -106,68 +170,6 @@ In the offline gallery, open `08-chomp/角色/` and use the PNG numbers below.
 - `10` My fault?　`11` Too funny　`12` Zzz
 
 `#BE6C35` `#FEE6C9` `#73361A` `#73D8F2` `#FEF1E4`
-
-</details>
-
-<a name="pop"></a>
-
-## Pop · Movie journal
-
-> Make a movie journal mascot who buys a ticket to a horror movie, then hides.
-
-[![Pop’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-pop.jpg)](replies/pop.md)
-
-**Pop bought a ticket and ended up in the snack aisle.** The rim doubles as a hiding place. Pop peeks over it during the scary bits and nearly jumps out at the punchline.
-
-Try the peek on a spoiler cover. Switch to the 3D glasses when the reveal opens.
-
-[Icon](icons/01.png) · [Character](../docs/art/boards/pop-role.jpg) · [Sticker sheet](../docs/art/boards/pop-stickers.jpg) · [Get “One little peek”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-06.png) · [Pick any of the nine](replies/pop.md) · [Back to cast](#cast)
-
-**Tell it in three**　Front row seats → one very cautious peek → half a bucket of tears.
-
-<details>
-<summary>My cut, all nine filenames and the palette</summary>
-
-[11](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-11.png) → [06](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-06.png) → [10](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-10.png)
-
-In the offline gallery, open `01-pop/角色/` and use the PNG numbers below.
-
-- `04` Hi!　`05` Hahaha　`06` One little peek
-- `07` What?　`08` Love you　`09` Not talking to you
-- `10` I sobbed　`11` Showtime　`12` Just resting my eyes
-
-`#00D5CB` `#FFF5DF` `#F9B04D` `#E52623` `#622315`
-
-</details>
-
-<a name="puff"></a>
-
-## Puff · Breathing practice
-
-> Draw a competitive pufferfish holding its breath until its cheeks balloon.
-
-[![Puff’s icon, color palette, front, side and back views and nine reactions](../docs/art/cast-puff.jpg)](replies/puff.md)
-
-**Puff has mastered breathing in. A little help with step two, please.** Round cheeks squeeze the little fan tail to one side. On the exhale, the face softens and a bubble floats away.
-
-Compare the hold with the exhale. Can you tell which comes first without the captions?
-
-[Icon](icons/02.png) · [Character](../docs/art/boards/puff-role.jpg) · [Sticker sheet](../docs/art/boards/puff-stickers.jpg) · [Get “Phew”](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-06.png) · [Pick any of the nine](replies/puff.md) · [Back to cast](#cast)
-
-**Tell it in three**　First one to laugh loses. Hold your breath → spring a leak → roll over laughing.
-
-<details>
-<summary>My cut, all nine filenames and the palette</summary>
-
-[05](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-05.png) → [06](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-06.png) → [08](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-08.png)
-
-In the offline gallery, open `02-puff/角色/` and use the PNG numbers below.
-
-- `04` Hi!　`05` Holding it　`06` Phew
-- `07` Poor me　`08` Rolling with laughter　`09` A kiss
-- `10` Can’t look　`11` Now I’m mad　`12` Taking five
-
-`#0A169B` `#FD821F` `#EE2E1B` `#FFCE77` `#72CEFB`
 
 </details>
 
@@ -297,6 +299,6 @@ In the offline gallery, open `07-swatch/角色/` and use the PNG numbers below.
 
 ---
 
-Curious why the rabbit put its paw down? [See three revisions and seven earlier characters](../docs/studio.en.md) · [Make a set of your own](../docs/guide.en.md)
+Want to cast an everyday object? [See how a dandelion blew its own hair away](../docs/studio.en.md#seed) · [Three before-and-afters](../docs/studio.en.md#revisions) · [Make a set of your own](../docs/guide.en.md)
 
 The gallery uses AI-assisted artwork. Board previews are scaled for the web. The offline gallery includes the original export sizes. [BLCaptain](https://github.com/dososo) · [CC BY 4.0](../LICENSE-docs) · [NOTICE](../NOTICE)

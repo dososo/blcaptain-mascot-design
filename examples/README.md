@@ -6,8 +6,8 @@
 
 <a name="cast"></a>
 
-[踩水洼](replies/puddle.md)　·　[听秘密](replies/hush.md)　·　[偷一口](replies/chomp.md)<br>
-[偷偷看](replies/pop.md)　·　[憋住笑](replies/puff.md)　·　[讲故事](replies/dusk.md)<br>
+[偷偷看](replies/pop.md)　·　[憋住笑](replies/puff.md)　·　[踩水洼](replies/puddle.md)<br>
+[听秘密](replies/hush.md)　·　[偷一口](replies/chomp.md)　·　[讲故事](replies/dusk.md)<br>
 [收来信](replies/post.md)　·　[躲猫猫](replies/yarn.md)　·　[玩变色](replies/swatch.md)
 
 **试着当一次导演。** 每张大图里有图标、五个色样、三视图和九个动作。读完小剧情，先凭感觉挑三张图，把故事讲明白。展开看我的选法，你可以剪出不同的结尾。
@@ -15,6 +15,70 @@
 [按工具选好入口](../starter/START-HERE.md#install)后，新对话先说「请用 mascot-design-icon 技能」，再接上任意一句委托。例句根据成品重新写过，每次生成会有变化。
 
 查文件名可对照旧版下载。[原版十套图册](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip) · [原版 90 张贴纸](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)
+
+<a name="pop"></a>
+
+## 爆米 · 观影日记
+
+> 给观影日记做一桶爆米花，胆子小，买票却只挑第一排。
+
+[![爆米的图标、五个代表色、正侧背三视图和九个无字表情](../docs/art/cast-pop.jpg)](replies/pop.md)
+
+**花了张电影票的钱，爆米在桶里躲了两个小时。** 桶沿替它挡住了最吓人的镜头。害怕时只露半张脸，笑到忘乎所以时，整颗爆米花都快蹦出来了。
+
+把「偷偷看一眼」放到剧透折叠处，点开后换「开看！」。
+
+[图标](icons/01.png) · [角色板](../docs/art/boards/pop-role.jpg) · [表情板](../docs/art/boards/pop-stickers.jpg) · [取「偷偷看一眼」](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-06.png) · [九张任选](replies/pop.md) · [回目录](#cast)
+
+**三张讲完**　「这片能吓到我？」→「那段过了吗？」→「我没哭，桶漏了。」
+
+<details>
+<summary>看我的选法、九句文件名和配色</summary>
+
+[05](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-05.png) → [06](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-06.png) → [10](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-10.png)
+
+散场彩蛋用 [08，给音效五星](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-08.png)。换成封面上的 [11，戴好眼镜](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-11.png)，故事就接上了续集。
+
+在离线图册里打开 `01-pop/角色/`，按下面的编号取 PNG。
+
+- `04` 嗨！　`05` 哈哈哈哈　`06` 偷偷看一眼
+- `07` 啊？　`08` 喜欢你　`09` 哼，不理你
+- `10` 哭惨了　`11` 开看！　`12` 我眯一会
+
+`#00D5CB` `#FFF5DF` `#F9B04D` `#E52623` `#622315`
+
+</details>
+
+<a name="puff"></a>
+
+## 鼓鼓 · 呼吸练习
+
+> 画一条爱逞强的河豚。它非要比谁憋气久，腮帮子都撑圆了。
+
+[![鼓鼓的图标、五个代表色、正侧背三视图和九个无字表情](../docs/art/cast-puff.jpg)](replies/puff.md)
+
+**鼓鼓最擅长吸气。下一步得提醒它。** 吸气时脸颊撑圆，短扇尾挤到一边。呼气时嘴朝着气泡，身体跟着松开。
+
+它坐在爆米正后方。把「憋住了」和「呼……」并排看，猜猜它在哪一秒破功？[用自己的角色画九张](../docs/guide.md#reply)
+
+[图标](icons/02.png) · [角色板](../docs/art/boards/puff-role.jpg) · [表情板](../docs/art/boards/puff-stickers.jpg) · [取「呼……」](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-06.png) · [九张任选](replies/puff.md) · [回目录](#cast)
+
+**三张讲完**　谁先笑谁输。深吸一口 → 漏了一小口气 → 输了个底朝天。
+
+<details>
+<summary>看我的选法、九句文件名和配色</summary>
+
+[05](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-05.png) → [06](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-06.png) → [08](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-08.png)
+
+在离线图册里打开 `02-puff/角色/`，按下面的编号取 PNG。
+
+- `04` 嗨！　`05` 憋住了　`06` 呼……
+- `07` 委屈巴巴　`08` 笑翻了　`09` 亲一个
+- `10` 不敢看　`11` 我真生气了　`12` 歇会儿
+
+`#0A169B` `#FD821F` `#EE2E1B` `#FFCE77` `#72CEFB`
+
+</details>
 
 <a name="puddle"></a>
 
@@ -26,7 +90,7 @@
 
 **别人绕开水洼，踩踩偏要挨个踩。** 翻口、侧拉环和齿底跟着靴子走。跳进水洼才有飞溅的水花，睡着的时候，靴筒也软了下来。
 
-约到朋友用「好耶！」，真跑完三公里后留一张「累扁了」。
+约到朋友用「好耶！」，真跑完三公里后留一张「累扁了」。[跟踩踩上第一课](../starter/START-HERE.md)
 
 [图标](icons/09.png) · [角色板](puddle/character-board.png) · [表情板](puddle/sticker-board.png) · [取「好耶！」](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png) · [九张任选](replies/puddle.md) · [回目录](#cast)
 
@@ -61,7 +125,7 @@
 
 [图标](icons/04.png) · [角色板](../docs/art/boards/hush-role.jpg) · [表情板](../docs/art/boards/hush-stickers.jpg) · [取「你说」](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/hush-04.png) · [九张任选](replies/hush.md) · [回目录](#cast)
 
-**三张讲完**　「我有个秘密。」「你说。」「是明天的考题。」「我不听！」
+**三张讲完**　「你说。」→「什么，明天的考题？」→「我不听！」
 
 <details>
 <summary>看我的选法、九句文件名和配色</summary>
@@ -106,68 +170,6 @@
 - `10` 怪我咯？　`11` 笑倒了　`12` 呼呼
 
 `#BE6C35` `#FEE6C9` `#73361A` `#73D8F2` `#FEF1E4`
-
-</details>
-
-<a name="pop"></a>
-
-## 爆米 · 观影手帐
-
-> 给观影手帐做个吉祥物。它买了恐怖片的票，又不敢看。
-
-[![爆米的图标、五个代表色、正侧背三视图和九个无字表情](../docs/art/cast-pop.jpg)](replies/pop.md)
-
-**爆米把自己当观众，偏偏坐在零食区。** 把桶沿当成遮眼的手。害怕时只露半张脸，笑到忘乎所以时，整颗爆米花都快蹦出来了。
-
-把「偷偷看一眼」放到剧透折叠处，点开后换「开看！」。
-
-[图标](icons/01.png) · [角色板](../docs/art/boards/pop-role.jpg) · [表情板](../docs/art/boards/pop-stickers.jpg) · [取「偷偷看一眼」](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-06.png) · [九张任选](replies/pop.md) · [回目录](#cast)
-
-**三张讲完**　买了前排座 → 正片只敢看一眼 → 散场哭掉半桶。
-
-<details>
-<summary>看我的选法、九句文件名和配色</summary>
-
-[11](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-11.png) → [06](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-06.png) → [10](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/pop-10.png)
-
-在离线图册里打开 `01-pop/角色/`，按下面的编号取 PNG。
-
-- `04` 嗨！　`05` 哈哈哈哈　`06` 偷偷看一眼
-- `07` 啊？　`08` 喜欢你　`09` 哼，不理你
-- `10` 哭惨了　`11` 开看！　`12` 我眯一会
-
-`#00D5CB` `#FFF5DF` `#F9B04D` `#E52623` `#622315`
-
-</details>
-
-<a name="puff"></a>
-
-## 鼓鼓 · 呼吸练习
-
-> 画一条爱逞强的河豚。它非要比谁憋气久，腮帮子都撑圆了。
-
-[![鼓鼓的图标、五个代表色、正侧背三视图和九个无字表情](../docs/art/cast-puff.jpg)](replies/puff.md)
-
-**鼓鼓最擅长吸气。下一步得提醒它。** 吸气时脸颊撑圆，短扇尾挤到一边。呼气时嘴朝着气泡，身体跟着松开。
-
-把「憋住了」和「呼……」并排看，藏掉文字还能分清两拍吗？
-
-[图标](icons/02.png) · [角色板](../docs/art/boards/puff-role.jpg) · [表情板](../docs/art/boards/puff-stickers.jpg) · [取「呼……」](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-06.png) · [九张任选](replies/puff.md) · [回目录](#cast)
-
-**三张讲完**　比赛谁先笑。深吸一口 → 漏了一小口气 → 输了个底朝天。
-
-<details>
-<summary>看我的选法、九句文件名和配色</summary>
-
-[05](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-05.png) → [06](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-06.png) → [08](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-08.png)
-
-在离线图册里打开 `02-puff/角色/`，按下面的编号取 PNG。
-
-- `04` 嗨！　`05` 憋住了　`06` 呼……
-- `07` 委屈巴巴　`08` 笑翻了　`09` 亲一个
-- `10` 不敢看　`11` 我真生气了　`12` 歇会儿
-
-`#0A169B` `#FD821F` `#EE2E1B` `#FFCE77` `#72CEFB`
 
 </details>
 
@@ -297,6 +299,6 @@
 
 ---
 
-想知道兔子为什么把手放下了？[看三次改稿与七件旧作](../docs/studio.md) · [动手给自己的产品做一套](../docs/guide.md)
+想把身边的东西变成主角？[看蒲公英怎么吹掉自己的发型](../docs/studio.md#seed) · [看三次改稿](../docs/studio.md#revisions) · [动手给自己的产品做一套](../docs/guide.md)
 
 示例含 AI 辅助创作。展示板预览为便于阅读缩放，离线图册保留完整分辨率。 [BLCaptain](https://github.com/dososo) · [CC BY 4.0](../LICENSE-docs) · [NOTICE](../NOTICE)

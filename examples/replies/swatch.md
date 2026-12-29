@@ -1,4 +1,4 @@
-[← 图鉴](../README.md) · [Gallery](../README.en.md) · [下一位 踩踩 / Puddle →](puddle.md)
+[← 图鉴](../README.md) · [Gallery](../README.en.md) · [下一位 爆米 / Pop →](pop.md)
 
 # 07　调色尾 · Swatch
 

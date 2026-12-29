@@ -12,7 +12,7 @@
 
 ## 01　I know my product. Who should play the lead?
 
-Ask for ideas first. Hide the product name and see whether the gesture gives it away.
+Try [Puffball’s trick](studio.en.md#seed). We blow on dandelions. This one blows its own seeds away. Give your object the part you usually play, then ask for a few different takes.
 
 ```text
 Use the skill called
@@ -48,45 +48,54 @@ Icon only, please.
 
 <a name="kit"></a>
 
-## 03　From a boot to a rainy afternoon
+## 03　From Pop’s first laugh to a full kit
 
-Start with an icon you like. Let the same character carry the whole kit.
+**Starting from scratch?** Try [the short movie journal brief](../README.en.md#start) first. **Already picked an icon?** Send the request below in that conversation. In a new chat, attach the chosen design.
 
 ```text
-Use the skill called
-mascot-design-icon.
-My app gets kids
-out on rainy days.
-Draw a rain boot
-that loves puddles.
-Show the icon first
-and wait for my pick.
-Then build a full kit
-with hero art, three
-views, nine stickers
-and both boards.
-Keep the original
-and notes for later.
-Zip the finished set.
+Use mascot-design-icon.
+Keep my chosen Pop
+design, red stripes
+and bucket shape.
+Draw a hero scene,
+three views and nine
+text-free stickers on
+transparent backgrounds.
+Include a big laugh,
+a peek over the rim
+and a flood of tears.
+Include three icon
+sizes, a size preview,
+both boards, the
+original and notes
+for future poses.
+Zip the finished kit.
 ```
 
-[![Puddle’s project highlights, from silhouette and palette to nine stickers](art/puddle.jpg)](../examples/replies/puddle.md)
+[![Pop’s icon, palette, three views and nine reactions](art/cast-pop.jpg)](../examples/replies/pop.md)
+
+[Character board](art/boards/pop-role.jpg) · [Sticker board](art/boards/pop-stickers.jpg) · [Recreate the three frames](../examples/README.en.md#pop) · [Check the files with Puddle](#files)
 
 <a name="reply"></a>
 
-## 04　Let a familiar face run the group chat
+## 04　Give an old friend nine new reactions
 
-Attach the original art. Swap in the nine things your friends actually say.
+Puff promised to keep a straight face. A bubble gives the game away. Try these three in a chat, then give your own character nine lines to play.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-05.png"><img width="25%" src="../examples/replies/puff-05.png" alt="Holding it in"></a>
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-06.png"><img width="25%" src="../examples/replies/puff-06.png" alt="A bubble slips out"></a>
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-08.png"><img width="25%" src="../examples/replies/puff-08.png" alt="Laughing out loud"></a>
+</p>
 
 ```text
-Use the skill called
-mascot-design-icon.
-Use my character for
-nine chat stickers.
-Got it. Wait for me.
-Yay! Go on. Yikes!
-My bad. Big hug.
-Off work! Good night.
+Use mascot-design-icon.
+Make nine stickers
+with my attached art.
+Holding it in. Phew.
+Lost it! Can’t look.
+Now I’m mad. Poor me.
+Hi! A kiss. Time out.
 Give each a new pose.
 Save nine text-free
 transparent PNGs and
@@ -94,19 +103,13 @@ a 3×3 sheet with
 short captions.
 ```
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/hush-04.png"><img width="76" src="../examples/replies/hush-04.png" alt="Go on"></a>
-  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/post-09.png"><img width="76" src="../examples/replies/post-09.png" alt="What?!"></a>
-  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/dusk-12.png"><img width="76" src="../examples/replies/dusk-12.png" alt="Good night"></a>
-</p>
-
-Three ways to answer a friend. [Hush listens](../examples/replies/hush.md), [Pip gasps](../examples/replies/post.md) and [Dusk calls it a night](../examples/replies/dusk.md). Click a picture for the transparent PNG.
+[See Puff’s nine poses](../examples/replies/puff.md) · [See why the first sketch looked like a kiss](studio.en.md#revisions)
 
 <a name="style"></a>
 
 ## 05　Borrow the warmth, invent the story
 
-Say what you like about the reference. Try the [three finishes in the studio](studio.en.md).
+Say what you like about the reference. Try the [three finishes in the studio](studio.en.md#chair).
 
 ```text
 Use the skill called
@@ -145,7 +148,7 @@ Compare both at
 small sizes.
 ```
 
-[![Puff, Hush and Swatch. Each earlier icon is on the left and the revised version is on the right.](art/revisions.jpg)](studio.en.md)
+[![Puff, Hush and Swatch. Each earlier icon is on the left and the revised version is on the right.](art/revisions.jpg)](studio.en.md#revisions)
 
 <a name="extra"></a>
 
@@ -173,6 +176,8 @@ and the boards safe.
 <a name="review"></a>
 
 ## 08　What reads without the name?
+
+Try [Puddle’s size preview](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/preview.png) first. If your friend sees a bucket, go back to [the boot lesson](../starter/START-HERE.en.md) and check the toe and tread.
 
 Give a fresh viewer the small images first. If independent review is unavailable, try the test with a friend who hasn’t seen the brief.
 
@@ -278,9 +283,9 @@ The 27-file example uses automatic black and white wordmarks. Store submission a
 
 - **[Offline first lesson](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip)** · Includes the 3.1.2 skill, walkthrough and all 18 images in the Puddle sample. Extract it and open `START-HERE.html`. Local agents use the `mascot-design-icon` folder. For Claude web use the [skill-only ZIP](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-3.1.2.zip).
 - **[Original bilingual gallery](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip)** · Extract the whole archive, open `index.html` and pick a character. Each of the ten folders includes `角色`, `输出` and `角色.json` as described above. That’s 20 PNGs and two supporting files per character. The continuation notes use only the public references. Original generation files, standalone hero art, the two production HTML pages and process notes stay out of the public sample. If local links are blocked, browse the numbered folders.
-- **[90 stickers](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)** · Open `09-puddle/12.png` for Puddle’s “I’m spent.” In the full gallery the same sticker lives at `09-puddle/角色/12.png`. Both archives have a bilingual caption index in `README.md`.
+- **[90 stickers](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)** · Pop’s peek is `01-pop/06.png` in the sticker ZIP and `01-pop/角色/06.png` in the gallery. Open `09-puddle/12.png` for Puddle’s “I’m spent.” In the full gallery the same sticker lives at `09-puddle/角色/12.png`. Both archives have a bilingual caption index in `README.md`.
 - **[Puddle only](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-example-3.1.2.zip)** · The `puddle` folder contains 18 PNGs. The three icon names start with `icon-`. Look for `preview.png`, `character-board.png`, `sticker-board.png` and files 01 through 12. Wordmarks and continuation notes are in the larger gallery.
 
-**Missing pictures?** Extract to a fresh folder and keep the HTML beside its files. If your agent can’t find the skill, check the [installation path and version](../starter/START-HERE.en.md) in a new chat. A text-only session can help plan the brief. Use a session with image generation and viewing to produce the art.
+**Missing pictures?** Extract to a fresh folder and keep the HTML beside its files. If your agent can’t find the skill, check the [installation path and version](../starter/START-HERE.en.md#install) in a new chat. A text-only session can help plan the brief. Use a session with image generation and viewing to produce the art.
 
 [Back to the prompts](#idea) · [Meet the cast](../examples/README.en.md) · [Attribution and licenses](../NOTICE)

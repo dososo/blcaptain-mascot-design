@@ -1,4 +1,4 @@
-[← 图鉴](../README.md) · [Gallery](../README.en.md) · [下一位 爆米 / Pop →](pop.md)
+[← 图鉴](../README.md) · [Gallery](../README.en.md) · [下一位 夜兜 / Dusk →](dusk.md)
 
 # 08　阿嚼 · Chomp
 

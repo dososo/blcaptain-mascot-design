@@ -12,7 +12,7 @@
 
 ## 01　只知道产品，不知道该画谁
 
-先要几个想法，挑中一个再画。想判断点子够不够具体，试着把产品名遮住。
+先看[呼呼的两张草稿和定稿](studio.md#seed)。人吹蒲公英，换成蒲公英吹自己的发型，主角立刻有了自己的主意。换到你的产品，试着让一样东西主动做点什么。
 
 ```text
 请使用技能
@@ -44,56 +44,58 @@ mascot-design-icon。
 
 <a name="kit"></a>
 
-## 03　从一只雨靴到一个下雨天
+## 03　从爆米的第一声笑到整套设计
 
-需要完整作品就直接说。可以先定图标，把力气花在喜欢的那个角色上。
+**还没选图标？** 先用[首页那句话](../README.md#start)画一版。**已经选好了？** 在原对话里接着发下面这段，换了对话就附上定稿。
 
 ```text
-请使用技能
-mascot-design-icon。
-给孩子的雨天探索应用
-设计一只爱踩水的雨靴。
-先让我看图标，等我选定。
-再用同一角色做整套设计，
-含主视觉、三视图、
-九张透明表情、两张展示板。
+请用 mascot-design-icon
+沿用我选定的爆米图标，
+保留红白条纹和桶沿比例。
+画主视觉、三视图、
+九张无字透明表情。
+其中三张要笑得蹦起来、
+趴在桶沿偷看、哭掉半桶。
+另交三档图标、实寸预览、
+角色板和表情板。
 保留原画和续作资料，
 最后打包给我。
 ```
 
-[![踩踩的作品拼图，左边讲造型和配色，右边排三视图和九个回复](art/puddle.jpg)](../examples/replies/puddle.md)
+[![爆米的图标、配色、三视图与九张表情](art/cast-pop.jpg)](../examples/replies/pop.md)
+
+[角色板](art/boards/pop-role.jpg) · [表情板](art/boards/pop-stickers.jpg) · [重排首页三格](../examples/README.md#pop) · [用踩踩核对文件](#files)
 
 <a name="reply"></a>
 
-## 04　让旧角色接管群聊
+## 04　让老朋友接管群聊
 
-附上自己的角色原画。下面是九句日常回复，你也可以换成群里最常说的九句。
+鼓鼓答应憋住笑，气泡先跑了。点开下面三张，试试哪张最想发给朋友。再附上自己的角色原画，换成你们常说的九句话。
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-05.png"><img width="25%" src="../examples/replies/puff-05.png" alt="憋住了"></a>
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-06.png"><img width="25%" src="../examples/replies/puff-06.png" alt="漏气了"></a>
+  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/puff-08.png"><img width="25%" src="../examples/replies/puff-08.png" alt="笑翻了"></a>
+</p>
 
 ```text
-请使用技能
-mascot-design-icon。
+请用 mascot-design-icon
 用我附的角色画九张表情。
-收到、等等我、太棒了、
-你说、吓一跳、我错了、
-抱一下、下班啦、晚安。
-每句有不同的身体动作。
+憋住了、呼、笑翻了、
+不敢看、我真生气了、
+委屈巴巴、嗨、亲一个、
+歇会儿。每句换一个动作。
 单张透明无字，另给一张
 带回话的九宫格展示板。
 ```
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/hush-04.png"><img width="76" src="../examples/replies/hush-04.png" alt="你说"></a>
-  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/post-09.png"><img width="76" src="../examples/replies/post-09.png" alt="啊？！"></a>
-  <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/replies/dusk-12.png"><img width="76" src="../examples/replies/dusk-12.png" alt="晚安啦"></a>
-</p>
-
-同样是回朋友消息，[小声侧耳听](../examples/replies/hush.md)、[红豆邮差大吃一惊](../examples/replies/post.md)、[夜兜打烊睡觉](../examples/replies/dusk.md)。点一张打开透明原图。
+[鼓鼓的九张表情](../examples/replies/puff.md) · [初稿为什么像在求亲亲](studio.md#revisions)
 
 <a name="style"></a>
 
 ## 05　喜欢它的颜色，想画自己的故事
 
-说清楚喜欢参考图的哪一点。可以试试[画室里的三种材质](studio.md)。
+说清楚喜欢参考图的哪一点。可以试试[画室里的三种材质](studio.md#chair)。
 
 ```text
 请使用技能
@@ -124,7 +126,7 @@ mascot-design-icon。
 两版缩小后的对照。
 ```
 
-[![鼓鼓、小声和调色尾，每组左旧右新。](art/revisions.jpg)](studio.md)
+[![鼓鼓、小声和调色尾，每组左旧右新。](art/revisions.jpg)](studio.md#revisions)
 
 <a name="extra"></a>
 
@@ -146,6 +148,8 @@ mascot-design-icon。
 <a name="review"></a>
 
 ## 08　名字遮住，它还演得明白吗
+
+先拿[踩踩的实寸预览](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/preview.png)练眼力。如果朋友看成了水桶，回[雨靴第一课](../starter/START-HERE.md)找鞋头和鞋底。
 
 先只发小图。测试者看过产品名和预期动作，第一眼就回不来了。没有独立评审条件时，自己找一位没看过的朋友试试。
 
@@ -248,9 +252,9 @@ mascot-design-icon。
 
 - **[离线第一课](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip)**　含 3.1.2 技能、入门页和下方「踩踩单套」的全部 18 张示例图。双击 `从这里开始.html`，选一张，再点保存。本地安装只复制 `mascot-design-icon` 文件夹。Claude 网页版用[纯技能 ZIP](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-3.1.2.zip)。
 - **[原版双语离线图册](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip)**　解压整个包，双击 `index.html`，可选十位角色。每位有上面的 `角色` 和 `输出` 两个文件夹及 `角色.json`，共 20 张 PNG 和两份资料。续作说明按公开文件改写。未收录原画、单独的主视觉、两份原始网页及创作记录。浏览器阻止本地跳转时，直接打开编号文件夹。
-- **[90 张贴纸](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)**　只要聊天用图就拿这个。打开 `09-puddle/12.png` 就是踩踩的「累扁了」。图册里同一张在 `09-puddle/角色/12.png`。两包的 `README.md` 都有中英对照和编号。
+- **[90 张贴纸](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)**　想找爆米？贴纸包里的 `01-pop/06.png` 对应「那段过了吗？」这句台词。同一张在图册的 `01-pop/角色/06.png`。踩踩的「累扁了」在贴纸包的 `09-puddle/12.png`。两包的 `README.md` 都有中英对照和编号。
 - **[踩踩单套](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-example-3.1.2.zip)**　`puddle` 下平铺 18 张 PNG。三档图标以 `icon-` 开头，预览叫 `preview.png`，两张板叫 `character-board.png` 和 `sticker-board.png`，其余为 01 至 12。没有字标和续作资料。
 
-**打不开或少图时**，先完整解压到新文件夹，别单独拖走网页。找不到技能时，按[安装说明](../skills/mascot-design-icon/先读我.md)在新对话里核对位置和版本。当前工具不能生成或查看图片时，可以先整理构思，换到支持图片的环境再出图。
+**打不开或少图时**，先完整解压到新文件夹，别单独拖走网页。找不到技能时，按[第一课的安装说明](../starter/START-HERE.md#install)在新对话里核对位置和版本。当前工具不能生成或查看图片时，可以先整理构思，换到支持图片的环境再出图。
 
 [回到八种用法](#idea) · [逛图鉴](../examples/README.md) · [查看署名和许可](../NOTICE)

@@ -1,10 +1,35 @@
 [← Home](../README.en.md) · [中文](studio.md) · [Meet the cast](../examples/README.en.md)
 
-# The seat that laughed before the movie started
+# Sketchbook · Who blew the dandelion’s hair away?
 
-Try covering the face on a character sketch. What else could move enough to give the feeling away?
+<a name="seed"></a>
+
+## Puffball · A haircut, one breath at a time
+
+Usually we blow the seeds off a dandelion. What if **the dandelion did the blowing**? With each puff, a seed sets off on a trip and Puffball loses a little hair.
+
+[![Three drawings of Puffball. An open mouth reads as a shout. A tiny one disappears. One curl of wind and one seed make the final puff clear.](art/dandelion.jpg)](../examples/icons/dandelion.png)
+
+1. **Left, a shout.** The mouth opens wide and two seeds compete for your attention.
+2. **Middle, a whisper.** At icon size the tiny lips disappear into the cheek.
+3. **Right, a puff.** Scoot the face left to leave some sky. Follow the red lips, one curl of white air and a single seed all the way across the blue.
+
+[Full icon](../examples/icons/dandelion.png) · [See Puffball at 32 and 64 pixels](art/dandelion-preview.png) · [Find three ideas for your own product](guide.en.md#idea)
+
+<details>
+<summary>How do I try this with my product?</summary>
+
+Ask what you usually do with the object. Now give it your part. People eat popcorn at the movies, so [Pop buys a front-row ticket](../examples/README.en.md#pop). Ask what scares Pop and the striped bucket suddenly doubles as a hiding place.
+
+Your turn. People open umbrellas in the rain. What would an umbrella do for fun when the rain stops? See if a friend can guess from a single small icon.
+
+</details>
+
+<a name="chair"></a>
 
 ## One seat, three finishes
+
+Back at the movies, Pop peeks over the rim in row one. [Puff](../examples/replies/puff.md) lets a few bubbles slip in row two. What’s going on in row three?
 
 ![The same red theater chair as flat shapes, layered paper and short plush. The cushion lifts one corner of its smile.](art/chair.jpg)
 
@@ -58,8 +83,8 @@ Warm toast makes a wonderful bed. One buttery foot drips over the dark crust, ri
 **Sprout · I can lift it**<br>
 The rock is heavy enough. A ladybug hops on for good measure. A triangle of pink under the elbow makes the effort visible.
 
-**Puffball · One more breath**<br>
-A dandelion blows away one of its own seeds. Follow the curl of wind from the red lips to the upper right. A single seed gives the breeze a direction.
+**[Puffball · One more breath](#seed)**<br>
+Cover the floating seed at bottom left. From the cheeks and lips alone, how far do you think it went?
 
 **Kettle · Perfectly calm**<br>
 Hide the glaring eyes and the steam still gives the game away.
@@ -90,7 +115,7 @@ Each pair runs from **earlier sketch on the left to final icon on the right**. W
 <details>
 <summary>Reveal the mix-ups and the fixes</summary>
 
-**Puff was holding a breath. It looked like a kiss.** The red mouth stood out too much. Tucking it between the cheeks and looking up at the surface helped. One intermediate draft read well but lost the fan tail and soft red spikes, so we took another pass. [See Puff](../examples/replies/puff.md)
+**Puff was holding its breath. It looked like a kiss.** The red mouth stood out too much. Tucking it between the cheeks and looking up at the surface helped. One intermediate draft read well but lost the fan tail and soft red spikes, so we took another pass. [See Puff](../examples/replies/puff.md)
 
 **Hush was listening. It looked like a wave.** At small sizes the paw merged into the ear. Lowering it gave the tilted head and cupped ear room to speak. [See Hush](../examples/replies/hush.md)
 
