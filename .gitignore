@@ -1,0 +1,9 @@
+.DS_Store
+._*
+.env
+.env.*
+*.zip
+node_modules/
+__pycache__/
+/dist/
+/preview-out/

@@ -1,0 +1,56 @@
+"""从指定的成品清单构建发行包，原档案、时间戳与本机属性均不带入。"""
+import hashlib
+from pathlib import Path
+import re
+import sys
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
+
+ROOT = Path(__file__).resolve().parents[1]
+SKILL = 'mascot-design-icon'
+PREFIX = 'skills/' + SKILL + '/'
+ENTRY = (ROOT / PREFIX / 'SKILL.md').read_text(encoding='utf-8')
+VERSION = re.search(r'(?m)^  version: "(\d+\.\d+\.\d+)"$', ENTRY).group(1)
+LEGAL = {n: n for n in ['LICENSE', 'LICENSE-docs', 'NOTICE']}
+FILES = [
+    'SKILL.md', '先读我.md', 'agents/openai.yaml',
+    'references/art.md', 'references/delivery.md', 'references/example.json',
+    'scripts/board.cjs', 'scripts/split.cjs',
+    *[f'assets/{s}.png' for s in ('咕嘟', '哼哼', '啪嗒', '笑场平面', '笑场短绒')],
+    *[f'references/{s}.png' for s in ('六种性格', '取景前', '同形异材', '四处小改动', '并排')]
+]
+SKILL_FILES = {f'{SKILL}/{f}': PREFIX + f for f in FILES}
+GUIDES = {f: 'starter/' + f for f in ['从这里开始.html', 'START-HERE.en.md']}
+EXAMPLE = {f'puddle/{s}.png': f'examples/puddle/{s}.png' for s in [
+    *[f'{i:02}' for i in range(1, 13)], 'icon-32', 'icon-64',
+    'preview', 'character-board', 'sticker-board']}
+EXAMPLE['puddle/icon-1024.png'] = 'examples/icons/09.png'
+
+
+def write_package(out, suffix, files):
+    path = out / f'{SKILL}{suffix}-{VERSION}.zip'
+    with ZipFile(path, 'x') as archive:
+        for name, src in sorted({**LEGAL, **files}.items()):
+            source = ROOT / src
+            if source.resolve() != source or not source.is_file():
+                raise ValueError(src)
+            item = ZipInfo(name, (2026, 1, 1, 0, 0, 0))
+            item.create_system = 3
+            item.external_attr = 0o100644 << 16
+            archive.writestr(item, source.read_bytes(), compress_type=ZIP_DEFLATED, compresslevel=9)
+    return hashlib.sha256(path.read_bytes()).hexdigest() + '  ' + path.name
+
+
+def main():
+    out = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'dist'
+    out.mkdir(parents=True, exist_ok=True)
+    if any(out.iterdir()):
+        raise SystemExit('请指定新的空目录 / Use an empty output directory.')
+    sums = [write_package(out, '', SKILL_FILES),
+            write_package(out, '-starter', {**SKILL_FILES, **GUIDES}),
+            write_package(out, '-example', EXAMPLE)]
+    (out / 'SHA256SUMS.txt').write_bytes(('\n'.join(sums)+'\n').encode('ascii'))
+    print('\n'.join(sums))
+
+
+if __name__ == '__main__':
+    main()

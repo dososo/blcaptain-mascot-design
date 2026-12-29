@@ -1,0 +1,36 @@
+万物有戏 · Mascot Design
+Copyright 2026 爆裂队长NEXT (BLCaptain)
+https://github.com/dososo/blcaptain-mascot-design
+
+技能说明 SKILL.md、agents/ 下的配置、references/ 中的功能性指令与
+JSON 模板、scripts/ 和 tools/ 下的程序，以及新手页中的脚本采用
+Apache License 2.0。完整条款见 LICENSE。
+
+两份 README、先读我.md、入门说明和展示文案、技能内的示例图、
+examples/ 与 docs/art/ 中的原创展示内容，在作者享有权利的范围内
+采用 Creative Commons Attribution 4.0 International。完整条款见
+LICENSE-docs。引用示例时请署名、给出作品来源和许可链接并标明改动。
+独立示例包 puddle/ 下的图片也按上述 CC BY 4.0 条款提供。
+示例作品含 AI 辅助生成的图像。
+
+第三方名称和商标由各自权利人持有。概念练习与所提及的公司和产品
+没有隶属、合作或背书关系。本项目不分发第三方模型、参考原图、字体
+或运行时。个人输入和使用技能新生成的作品不因使用本技能而自动适用
+以上许可。使用外部服务时请遵守相应条款。
+
+Apache License 2.0 applies to SKILL.md, agent configuration, functional
+reference text, the JSON template, all code in scripts/ and tools/, and
+the starter page's scripts. See LICENSE.
+
+CC BY 4.0 applies, to the extent of the author's rights, to the READMEs,
+the introductory guides and display copy, sample images in the skill,
+and original showcase material in examples/ and docs/art/. See LICENSE-docs.
+Credit BLCaptain, link the source and license, and indicate any changes.
+The same CC BY 4.0 terms cover the images under puddle/ in the separate
+example ZIP. Example artwork includes AI-assisted imagery.
+https://creativecommons.org/licenses/by/4.0/
+
+Third-party names and trademarks belong to their owners. Concept studies
+do not imply affiliation or endorsement. No third-party models, reference
+originals, fonts or runtimes are bundled. Use of the skill alone does not
+place your inputs or new work under these licenses. Service terms may apply.
