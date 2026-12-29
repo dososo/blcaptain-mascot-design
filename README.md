@@ -1,12 +1,12 @@
 <p align="center">
-  <strong>中文</strong> · <a href="README.en.md">English</a>　<a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip"><strong>下载第一课</strong></a> · <a href="https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1">全部下载</a>
+  <strong>中文</strong> · <a href="README.en.md">English</a>　<a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip"><strong>下载第一课</strong></a> · <a href="https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1">存档</a>
 </p>
 
 ![万物有戏 · 一枚图标，一个会接话的角色。黄色雨靴正往水洼里跳。](docs/art/zh.jpg)
 
 **万物有戏** 是给 Codex 用的吉祥物设计技能。说一句你的产品帮谁做什么，先看一枚应用图标。选定主角，再让它演九个动作，交给你两张展示板和一套能接着画的文件。
 
-**[跟着画第一套](starter/START-HERE.md)**　·　[挑一张表情](examples/README.md)　·　[八种用法](docs/guide.md)　·　[下载与文件](#downloads)
+**[跟着画](starter/START-HERE.md)** · [挑表情](examples/README.md) · [用法](docs/guide.md) · [下载](#downloads)
 
 ## 说好只踩一个
 
@@ -14,9 +14,9 @@
 
 [![踩踩跳进水洼说「只踩一个。」水漫过了鞋面，它问「这算游泳吗？」最后瘪在地上说「抱我回去。」](docs/art/chat-zh.jpg)](examples/replies/puddle.md)
 
-今天的你是哪一张？点开就能另存透明 PNG。
+今天的你是哪一张？点开另存透明 PNG。
 
-[只踩一个](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png)　·　[这算游泳吗](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/09.png)　·　[抱我回去](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/12.png)　·　[九张都看看](examples/replies/puddle.md)
+[只踩一个](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png) · [这算游泳吗](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/09.png) · [抱我回去](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/12.png)
 
 <details>
 <summary><strong>回家路上，又出现了一个水洼。猜猜它怎么选？</strong></summary>
@@ -67,7 +67,7 @@ $mascot-design-icon
 
 [![左边是踩踩的造型、配色和雨天场景。右边是三视图与九张贴纸。](docs/art/puddle.jpg)](examples/replies/puddle.md)
 
-**[放大角色板](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/character-board.png)**　·　[放大表情板](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/sticker-board.png)　·　[查原套 27 个文件的用途](docs/guide.md#files)
+**[放大角色板](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/character-board.png)**　·　[九张任选](examples/replies/puddle.md) · [放大表情板](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/sticker-board.png)　·　[查原套 27 个文件的用途](docs/guide.md#files)
 
 想回「累扁了」，打开样例的 `puddle/12.png`。想再画一张，留好自己作品包的原画、三视图和续作说明。
 

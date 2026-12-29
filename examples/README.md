@@ -1,20 +1,20 @@
 [← 回首页](../README.md) · [English](README.en.md) · [用法与文件](../docs/guide.md)
 
-# 九位主角，八十一句回话
+# 九人小剧场
 
-**挑一个今天遇到的小场面。** 朋友有秘密要说，还是小孩不肯睡？点名字进九宫格，再点单张存透明 PNG。
+**九位主角，81 张透明贴纸。** 选个场面进九宫格，再点单张存 PNG。
 
 <a name="cast"></a>
 
-[踩踩 · 跳进水里](replies/puddle.md)　·　[小声 · 听个秘密](replies/hush.md)　·　[阿嚼 · 偷吃被抓](replies/chomp.md)<br>
-[爆米 · 想看又害怕](replies/pop.md)　·　[鼓鼓 · 憋住别笑](replies/puff.md)　·　[夜兜 · 再讲一篇](replies/dusk.md)<br>
-[红豆邮差 · 来信太多](replies/post.md)　·　[绒团 · 躲猫猫](replies/yarn.md)　·　[调色尾 · 玩变色](replies/swatch.md)
+[踩水洼](replies/puddle.md)　·　[听秘密](replies/hush.md)　·　[偷一口](replies/chomp.md)<br>
+[偷偷看](replies/pop.md)　·　[憋住笑](replies/puff.md)　·　[讲故事](replies/dusk.md)<br>
+[收来信](replies/post.md)　·　[躲猫猫](replies/yarn.md)　·　[玩变色](replies/swatch.md)
 
 **试着当一次导演。** 每张大图里有图标、五个色样、三视图和九个动作。读完小剧情，先凭感觉挑三张图，把故事讲明白。展开看我的选法，你可以剪出不同的结尾。
 
 [跟着第一课安装](../starter/START-HERE.md)后，在 Codex 新对话里输入 `$mascot-design-icon`，接上任意一句委托。例句根据成品重新写过，每次生成会有变化。
 
-编号沿用原档案，方便对照文件夹。[原版十套图册](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip) · [原版 90 张贴纸](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)
+查文件名可对照旧版下载。[原版十套图册](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip) · [原版 90 张贴纸](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)
 
 <a name="puddle"></a>
 

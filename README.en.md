@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="README.md">中文</a> · <strong>English</strong>　<a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip"><strong>Get lesson one</strong></a> · <a href="https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1">Releases</a>
+  <a href="README.md">中文</a> · <strong>English</strong>　<a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip"><strong>Lesson ZIP</strong></a> · <a href="https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1">Archive</a>
 </p>
 
 ![Mascot Design. A yellow rain boot leaps into a puddle.](docs/art/en.jpg)
 
 **Mascot Design** is a Codex skill. Say who your product helps and how. Start with an app icon. Pick a character and give it nine reactions, two presentation boards and a kit you can draw from later.
 
-**[Make your first set](starter/START-HERE.en.md)** · [Pick a sticker](examples/README.en.md) · [Eight briefs](docs/guide.en.md) · [Downloads](#downloads)
+**[Start](starter/START-HERE.en.md)** · [Stickers](examples/README.en.md) · [Briefs](docs/guide.en.md) · [Files](#downloads)
 
 ## Just one puddle
 
@@ -16,7 +16,7 @@ The rain stops. Puddle, a little yellow boot, promises to jump in just one puddl
 
 Which one are you today? Open a reply and save the transparent PNG.
 
-[Just one](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png) · [Am I swimming?](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/09.png) · [Carry me?](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/12.png) · [All nine replies](examples/replies/puddle.md)
+[Just one](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png) · [Am I swimming?](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/09.png) · [Carry me?](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/12.png)
 
 <details>
 <summary><strong>Another puddle on the way home. Guess what happens.</strong></summary>
@@ -69,7 +69,7 @@ Keep the answer a secret. Save the [size preview](https://raw.githubusercontent.
 
 [![Puddle’s character design, palette and rainy-day scene alongside three views and nine replies.](docs/art/puddle.jpg)](examples/replies/puddle.md)
 
-**[Character board](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/character-board.png)** · [Sticker board](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/sticker-board.png) · [Tour the original 27 files](docs/guide.en.md#files)
+**[Character board](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/character-board.png)** · [All nine replies](examples/replies/puddle.md) · [Sticker board](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/sticker-board.png) · [Tour the original 27 files](docs/guide.en.md#files)
 
 For “I’m spent”, open `puddle/12.png` in the sample. To draw another pose later, keep your own original, views and continuation notes.
 

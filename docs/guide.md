@@ -1,6 +1,6 @@
-[← 回首页](../README.md) · [English](guide.en.md) · [九个案例](../examples/README.md) · [直达文件清单](#files)
+[← 首页](../README.md) · [English](guide.en.md) · [图鉴](../examples/README.md) · [查文件](#files)
 
-# 想画什么，挑一句开聊
+# 八种用法，挑一句
 
 **第一次来？** [从踩踩的第一课开始](../starter/START-HERE.md)，或[下载离线第一课](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip)，解压后打开 `从这里开始.html`。跟着选一个动作、改一次稿、找到一张贴纸。
 

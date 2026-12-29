@@ -1,20 +1,20 @@
 [← Home](../README.en.md) · [中文](README.md) · [Prompts and files](../docs/guide.en.md)
 
-# Nine characters, 81 replies
+# The sticker theater
 
-**Choose an everyday predicament.** Want to hear a secret? Need another bedtime story? Click a name to open a nine-sticker picker. Tap a sticker for the transparent PNG.
+**Nine characters. 81 replies.** Pick a scene to see nine reactions. Tap a sticker for the full transparent PNG.
 
 <a name="cast"></a>
 
-[Puddle · Splash](replies/puddle.md)　·　[Hush · Listen](replies/hush.md)　·　[Chomp · Sneak a bite](replies/chomp.md)<br>
-[Pop · Peek](replies/pop.md)　·　[Puff · Hold it](replies/puff.md)　·　[Dusk · One more story](replies/dusk.md)<br>
-[Pip · Mail rush](replies/post.md)　·　[Purl · Hide](replies/yarn.md)　·　[Swatch · Blend in](replies/swatch.md)
+[Splash](replies/puddle.md) · [Listen](replies/hush.md) · [Sneak a bite](replies/chomp.md)<br>
+[Peek](replies/pop.md) · [Hold it](replies/puff.md) · [Bedtime](replies/dusk.md)<br>
+[Mail rush](replies/post.md) · [Hide](replies/yarn.md) · [Blend in](replies/swatch.md)
 
 **Try directing three frames.** In each spread, find the icon, five colors, three views and nine poses. Read the tiny plot. Pick three files to tell it without words, then open the answer. There is more than one good cut.
 
 [Join the first lesson](../starter/START-HERE.en.md) to install the skill. In a fresh chat, type `$mascot-design-icon` and paste a brief below. These examples were written from finished artwork. Results will vary.
 
-File numbers follow the original archive. [All ten sets](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip) · [90 stickers](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)
+The file numbers match the archive. [All ten sets](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip) · [90 stickers](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)
 
 <a name="puddle"></a>
 
