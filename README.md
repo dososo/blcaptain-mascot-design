@@ -182,7 +182,7 @@ Claude Code 输入 `/mascot-design-icon`。Codex 用技能菜单或 `$mascot-des
 
 ## 关于作者
 
-**爆裂队长NEXT（BLCaptain）** 独立创作与维护。做了 15 年产品，现在和一支 AI 团队一起做产品，关注 AI 和鸿蒙生态，也分享实战里的弯路和收获。
+**爆裂队长NEXT（BLCaptain）** 独立创作与维护。
 
 [GitHub @dososo](https://github.com/dososo) · [X @thinkszyg](https://x.com/thinkszyg) · [反馈与建议](https://github.com/dososo/blcaptain-mascot-design/issues) · [公开联系页](https://github.com/dososo/blcaptain-measure-cjk#关于作者)
 

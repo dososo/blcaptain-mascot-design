@@ -184,7 +184,7 @@ The gallery and stickers are separate collections of finished art. The [cover an
 
 ## About the author
 
-Independently created and maintained by **爆裂队长NEXT (BLCaptain)**. After 15 years in product management, I now build products with a team of AI agents. I work on AI and HarmonyOS and share what worked, what broke and what I learned.
+Independently created and maintained by **爆裂队长NEXT (BLCaptain)**.
 
 [GitHub @dososo](https://github.com/dososo) · [X @thinkszyg](https://x.com/thinkszyg) · [Feedback and issues](https://github.com/dososo/blcaptain-mascot-design/issues) · [Public contact page](https://github.com/dososo/blcaptain-measure-cjk#关于作者)
 
