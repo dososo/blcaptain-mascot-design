@@ -1,4 +1,4 @@
 interface:
   display_name: "吉祥物与应用图标"
   short_description: "说一句用途，画应用图标、吉祥物和九张透明表情，也能接着原画改"
-  default_prompt: "用 $mascot-design-icon 给提醒我下雨前收衣服的应用做套吉祥物，先给我看图标，再给角色展示板、九宫格表情包展示板和完整作品包。"
+  default_prompt: "用 $mascot-design-icon 给雨天探险应用画一只专挑水洼踩的黄雨靴。先给图标和小图预览，等我选定再做两张展示板、九张透明表情和完整作品包。"

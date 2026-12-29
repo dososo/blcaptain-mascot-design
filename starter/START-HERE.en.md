@@ -10,43 +10,54 @@ The rain stops. Puddle promises to jump in just one puddle. Nobody checks how de
 
 Try dragging the last sticker into a chat draft. Look for the chat background around the boot. You just tried the thing you’re about to design.
 
-**Just here to look?** Try steps 3–5 with the sample. To create your own, use Codex on a computer with file access, image viewing and image generation. Models and credits are separate. Check service costs and data handling first. Only use art you have permission to share.
+**Just here to look?** Try steps 3–5 with the sample. **To make new art**, your agent needs image generation, image viewing and a way to save files. The included exporter uses Node.js, sharp, Playwright, Chrome or Chromium, and Chinese fonts. Check tool access, data handling and fees first. Models and credits come from your provider. A text-only session can plan the character and write briefs.
 
-## 1　Give Puddle a workspace
+<a name="install"></a>
 
-**Already have the skill-only ZIP?** Extract it. Open the folder containing `mascot-design-icon` as your Codex project, then go straight to item 3 in the list below. That ZIP has no lesson page or sample images. You can view the pictures here.
+## 1　Where does the skill go?
 
-1. [Get the first lesson ZIP](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip) and extract the whole thing into a fresh folder. Already have it? Skip the download.
-2. In Codex, open the folder containing `START-HERE.html`, `puddle` and `mascot-design-icon` as your project.
-3. Review the skill files. If you trust them, send the following in the project chat to install only in that project.
+**Working on your computer?** Get the [lesson ZIP](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip) or just the [skill ZIP](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-3.1.2.zip). Extract to a new folder, read the files and find `mascot-design-icon/SKILL.md`. In the lesson, open `START-HERE.html` to fill in your install request automatically.
 
-> Check that the mascot-design-icon folder in this project contains SKILL.md at version 3.1.1 and its companion files. Copy the whole folder into .agents/skills/mascot-design-icon under the project root. Stop if it already exists or anything is missing. Don't run scripts or change settings. Compare the copy with the source and report the installed path and version.
+1. Open the folder containing `mascot-design-icon` as your project. To use an existing project, copy the complete source folder to its top level first. Stop if that name already exists.
+2. Find your tool below. Use the first path for this project or the second for all your projects. `~` means your home directory. Install once.
+3. Copy the whole `mascot-design-icon` folder inside that parent, or paste the request below after filling in **one** destination.
 
-**What should I see?** Look for the full path ending in `.agents/skills/mascot-design-icon/SKILL.md` and version 3.1.1. Compare and back up any older copy.
+| Agent | Project / Personal |
+| --- | --- |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills`<br>`~/.claude/skills` |
+| [Codex](https://developers.openai.com/codex/skills) | `.agents/skills`<br>`~/.agents/skills` |
+| [Gemini CLI](https://geminicli.com/docs/cli/skills/) | `.gemini/skills`<br>`~/.gemini/skills` |
+| [VS Code](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference) | `.github/skills`<br>`~/.copilot/skills` |
 
-<details>
-<summary>Using this skill across several projects?</summary>
+In Claude Code, type `/mascot-design-icon`. In Codex, use the skills menu or `$mascot-design-icon`. In Gemini CLI, use `/skills reload` then `/skills list`. In VS Code’s GitHub Copilot Chat, type `/` to look it up.
 
-Choose this request instead of the project-only one. You may need permission to write to your home folder. Check for an earlier copy first.
+> Copy the whole mascot-design-icon folder from this project’s top level into [replace with one parent folder above]. Check the name, version 3.1.2 and supporting files first. Create missing parent directories only. Stop if there is a conflict, a missing file or a permission problem. Do not overwrite anything, run scripts or change settings. Compare the copy to the source and report the installed SKILL.md path and version.
 
-> Check that the mascot-design-icon folder in this project contains SKILL.md at version 3.1.1 and its companion files. Copy the whole folder into ~/.agents/skills/mascot-design-icon under my home folder. Stop if it already exists or anything is missing. Don't run scripts or change settings. Compare the copy with the source and report the installed path and version.
+For example, the Claude Code project path ends in `.claude/skills/mascot-design-icon/SKILL.md`. Avoid nesting the folder twice.
 
-</details>
+<a name="claude-web"></a>
 
-## 2　Check in a fresh chat
+**Claude on the web** · Review the [skill-only ZIP](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-3.1.2.zip), then upload that ZIP intact via **Plugins → Add → Upload plugin** and enable the skill. In the older sidebar use **Customize → Skills → + → Create skill → Upload a skill**. Check code execution, file creation and organization permissions. Keep the lesson ZIP for offline use. [Claude instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
-Stay in that project. Start a **new chat** and send this.
+**Other agents** · For [Agent Skills](https://agentskills.io/specification) clients use the skill folder or importer their docs specify. If your agent can read a folder but has no skill loader, ask it to read `mascot-design-icon/SKILL.md` and follow the linked files in this session. That is manual use.
 
-> Read the mascot-design-icon skill discovered in this chat. Report the installed SKILL.md path, name and version. If missing, say so. Do not substitute the unpacked source. Check whether image viewing, generation and local saving are available. Flag untested capabilities. Do not generate art yet.
+## 2　Check before the first splash
 
-Match the installed path, skill name and version. If missing, look for a nested duplicate folder, reopen the project and start a new chat. Text only? Use the samples below for practice.
+In a fresh chat in the same project or account, select the skill if available. For manual use, show the agent the folder again. Send this first.
+
+> Check whether mascot-design-icon is available in this session. Report its name, actual version and installed path if visible. Distinguish an installed skill from a folder opened manually. Check image viewing, generation, file write access and board export tools separately. Mark anything untested. Do not generate art, install tools or spend credits.
+
+For local installs, compare the installed path and version **3.1.2** with the copy you made. On Claude web, look for the enabled skill in your list. Missing? Reopen the project, check for nested folders or an older copy and back it up before changing anything. If all you have is text, you can still practice on the pictures below.
+
+**What we checked** · Codex CLI 0.154.0 and Claude Code 2.1.296 discovered the skill in both project and personal folders in isolated tests. Other routes follow the linked documentation. Finding a skill does not verify image generation or export.
 
 ## 3　Freeze the moment you would tap
 
-“Draw a cute boot” leaves out the best part. The kids step around the puddle. Their boot aims straight for the middle. Give Codex a moment to draw.
+“Draw a cute boot” leaves out the best part. The kids step around the puddle. Their boot aims straight for the middle. Give your agent that moment to draw.
 
 ```text
-$mascot-design-icon
+Use the skill called
+mascot-design-icon.
 My app gets kids
 out on rainy days.
 Draw a yellow boot
@@ -113,6 +124,24 @@ Pictures in the chat but no files in sight? Send this back in the same chat.
 
 > Show me where to open my icon, both boards, the individual stickers and the ZIP. Identify the exhausted pose. Flag missing items without generating anything.
 
+<details>
+<summary>Check the contents of your full kit</summary>
+
+For one character with nine stickers and automatic black and white wordmarks, the quick layout includes **24 files** (22 PNGs, one JSON file and one Markdown file). A custom board adds `版面.html`, bringing a full custom layout to **25**. Puddle’s original **27** also included a local viewer and process notes. Counts exclude the ZIP.
+
+| What you get | Where to find it and how to use it |
+| --- | --- |
+| Art · 2 | `原画.png` is the approved square original. Use `主视觉.png` as a wide hero image. |
+| App icon · 3 | In `输出/`, use `图标-1024.png` for the large square, `图标-64.png` and `图标-32.png` for small-size checks. |
+| Preview · 1 | `输出/实寸预览.png` shows light, dark, rounded, circular and grayscale treatments. View at 100%. |
+| Views · 3 | `角色/01.png`, `02.png`, `03.png` show the front, side and back on transparent backgrounds. |
+| Stickers · 9 | `角色/04.png` through `12.png` are individual, transparent and text-free. Drop one into a chat. |
+| Boards · 2 | `输出/角色展示板.png` presents the character and palette. `输出/表情包展示板.png` pairs nine poses with short replies. |
+| Wordmarks · 2 | `输出/字标-黑.png` for light surfaces and `输出/字标-白.png` for dark ones. Both are transparent. |
+| References · 2 | `角色.json` maps colors and captions to the files. `输出/续作.md` tells the next artist what to keep. |
+
+</details>
+
 ## 6　“Wait. There’s another one!”
 
 <details>
@@ -127,7 +156,8 @@ The cuff springs up. This is file 11 from the original set. Same green sole. Sud
 To **add a new pose** to your own set, attach `原画.png`, all three views and `输出/续作.md`. With just the sample, use the 1024 icon and files 01–03. Mention that these are your only references.
 
 ```text
-$mascot-design-icon
+Use the skill called
+mascot-design-icon.
 Match the attached
 art and any notes
 I’ve included.
@@ -155,4 +185,4 @@ Let it stand on tiptoe and tilt its spout up. One last drop balances on the tip 
 
 > Check the saved work against my brief. List what is finished, missing or unverified. Tell me what you can recover before continuing. Keep finished files. Do not regenerate them, install software or make purchases.
 
-[Eight briefs](https://github.com/dososo/blcaptain-mascot-design/blob/main/docs/guide.en.md) · [27-file tour](https://github.com/dososo/blcaptain-mascot-design/blob/main/docs/guide.en.md#files) · [Revision studio](https://github.com/dososo/blcaptain-mascot-design/blob/main/docs/studio.en.md) · [Attribution](https://github.com/dososo/blcaptain-mascot-design/blob/main/NOTICE)
+[Eight briefs](https://github.com/dososo/blcaptain-mascot-design/blob/main/docs/guide.en.md) · [Full file list](https://github.com/dososo/blcaptain-mascot-design/blob/main/docs/guide.en.md#files) · [Revision studio](https://github.com/dososo/blcaptain-mascot-design/blob/main/docs/studio.en.md) · [Attribution](https://github.com/dososo/blcaptain-mascot-design/blob/main/NOTICE)

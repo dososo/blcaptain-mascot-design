@@ -17,7 +17,8 @@ Meet **Giggles (笑场)**, a folding theater seat. One corner of the cushion lif
 To try this on your own design, attach an image you have permission to use.
 
 ```text
-$mascot-design-icon
+Use the skill called
+mascot-design-icon.
 Keep the pose, shape
 and signature detail.
 Try flat, cut paper

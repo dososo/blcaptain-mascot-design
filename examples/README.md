@@ -12,7 +12,7 @@
 
 **试着当一次导演。** 每张大图里有图标、五个色样、三视图和九个动作。读完小剧情，先凭感觉挑三张图，把故事讲明白。展开看我的选法，你可以剪出不同的结尾。
 
-[跟着第一课安装](../starter/START-HERE.md)后，在 Codex 新对话里输入 `$mascot-design-icon`，接上任意一句委托。例句根据成品重新写过，每次生成会有变化。
+[按工具选好入口](../starter/START-HERE.md#install)后，新对话先说「请用 mascot-design-icon 技能」，再接上任意一句委托。例句根据成品重新写过，每次生成会有变化。
 
 查文件名可对照旧版下载。[原版十套图册](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip) · [原版 90 张贴纸](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)
 

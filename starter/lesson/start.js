@@ -9,8 +9,36 @@ function clearCopy() {
   return ++revision
 }
 
-scope.addEventListener('change', () => {
+const client = $('#client')
+function selectClient() {
   clearCopy()
+  const info = client.selectedOptions[0].dataset
+  $('#local').hidden = !info.project
+  $('#web').hidden = client.value !== 'web'
+  $('#other').hidden = client.value !== 'other'
+  for (const el of scope.querySelectorAll('[data-target]')) {
+    el.textContent = info.project ? info[el.dataset.target] + '/skills/mascot-design-icon' : ''
+  }
+  scope.querySelector('.project').hidden = $('#all').checked
+  scope.querySelector('.personal').hidden = $('#only').checked
+  $('#expected').hidden = !info.project
+  $('#expected code').textContent = info.project
+    ? ($('#all').checked ? info.personal : info.project) + '/skills/mascot-design-icon/SKILL.md'
+    : ''
+  $('#scope-note').textContent = ''
+  $('#switch').textContent = ''
+}
+
+client.addEventListener('change', () => {
+  $('#only').checked = true
+  selectClient()
+  if (!$('#local').hidden) $('#switch').textContent = en
+    ? 'This project is selected. Copy the new request before pasting.'
+    : '已选「仅本项目」。剪贴板不会自动改变，请复制下方的新请求。'
+})
+
+scope.addEventListener('change', () => {
+  selectClient()
   const name = scope.querySelector('input:checked').labels[0].textContent
   $('#scope-note').textContent = en
     ? 'Switched to ' + name + '. Copy again before pasting.'
@@ -38,7 +66,7 @@ for (const box of document.querySelectorAll('.say')) {
     try {
       writing = navigator.clipboard.writeText(words.textContent)
       await writing
-      if (request === revision) status.textContent = en ? 'Copied. Paste into Codex and review before sending.' : '已复制。粘贴到 Codex，核对后再发送。'
+      if (request === revision) status.textContent = en ? 'Copied. Check the text in your chat before sending.' : '已复制。粘贴到对话里，核对后再发送。'
     } catch {
       if (request !== revision) return
       status.textContent = en ? 'Select the text and press ⌘C or Ctrl+C, or touch and hold to copy.' : '自动复制未成功。选中文字，按 ⌘C 或 Ctrl+C，或长按复制。'
@@ -79,17 +107,19 @@ function compose() {
   const text = en
     ? 'My product helps people ' + app + '. Draw ' + who + ' as it ' + action + '. Show me a square app icon and a small preview. Wait for my choice before making the set.'
     : '我做的产品能' + app + '。主角是' + who + '。画它' + action + '的那一刻。先给我方图和小图预览，等我选定再做全套。'
-  $('#custom .say p').textContent = '$mascot-design-icon ' + text
+  $('#custom .say p').textContent = (en ? 'Use the mascot-design-icon skill. ' : '请用 mascot-design-icon 技能。') + text
 }
 $('.fields').addEventListener('input', compose)
 compose()
 
-for (const el of document.querySelectorAll('.replies, .result, #custom')) el.hidden = false
+selectClient()
+$('#manual').hidden = true
+for (const el of document.querySelectorAll('.replies, .result, #custom, #picker')) el.hidden = false
 $('#fallback').hidden = true
 
 // 返回页面时，浏览器可能在脚本执行完毕后恢复控件的值。
 window.addEventListener('pageshow', () => setTimeout(() => {
   pick()
   compose()
-  $('#scope-note').textContent = ''
+  selectClient()
 }, 0))

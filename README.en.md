@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="README.md">中文</a> · <strong>English</strong>　<a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip"><strong>Lesson ZIP</strong></a> · <a href="https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1">Archive</a>
+  <a href="README.md">中文</a> · <strong>English</strong>　<a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip"><strong>Lesson ZIP</strong></a> · <a href="https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1">Archive</a>
 </p>
 
 ![Mascot Design. A yellow rain boot leaps into a puddle.](docs/art/en.jpg)
 
-**Mascot Design** is a Codex skill. Say who your product helps and how. Start with an app icon. Pick a character and give it nine reactions, two presentation boards and a kit you can draw from later.
+**Mascot Design** is an [Agent Skill](https://agentskills.io/specification) for **Claude, Codex, Gemini CLI, GitHub Copilot and other AI agents**. Tell it who your product helps. Pick a favorite icon and turn that character into nine stickers, two presentation boards and a kit for future stories.
 
-**[Start](starter/START-HERE.en.md)** · [Stickers](examples/README.en.md) · [Briefs](docs/guide.en.md) · [Files](#downloads)
+**[Choose your agent](#agents)** · [First lesson](starter/START-HERE.en.md) · [What you get](#kit) · [Gallery](examples/README.en.md) · [Eight briefs](docs/guide.en.md) · [Downloads](#downloads)
 
 ## Just one puddle
 
@@ -36,7 +36,8 @@ Which one are you today? Open a reply and save the transparent PNG.
 Imagine an app that gets kids outdoors after the rain. **A yellow boot** gives us a shape. **A boot that aims for puddles** gives us a character.
 
 ```text
-$mascot-design-icon
+Use the skill called
+mascot-design-icon.
 My app gets kids
 out on rainy days.
 Draw a yellow boot
@@ -50,15 +51,35 @@ and a size preview.
 Wait for my choice.
 ```
 
-**First time? Start here.**
+<a name="agents"></a>
 
-1. [Download the offline lesson](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip), extract the entire ZIP on a computer and open `START-HERE.html`. Save a sticker before you even open Codex.
-2. Open the folder containing the lesson and `mascot-design-icon` as a Codex project. Review the skill files. Send the “This project” installation request from the lesson.
-3. Open a fresh chat in that project. Follow the lesson to check the installed name, location and version **3.1.1**. Send the brief above, replacing any suggested example.
+## Which agent are you using?
 
-[Follow the lesson on GitHub →](starter/START-HERE.en.md) Go from installation and feedback to finding your files and adding a tenth sticker.
+- **Working on a computer?** [Get the first lesson](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip), extract it and open `START-HERE.html`. Pick your agent and installation scope, then copy the location-specific request. You can try a sticker offline first.
+- **Using Claude on the web?** [Get the skill-only ZIP](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-3.1.2.zip). Use the [upload route](starter/START-HERE.en.md#claude-web). No local project is needed.
+- **Ready to draw?** Check that `mascot-design-icon` is enabled. In a new chat, send the boot brief above. Start with the preview and give the go-ahead when you like it.
 
-Creating art requires Codex with image viewing, generation and project file access. Check service costs and artwork permissions first. Models and credits are separate. The offline brief builder runs locally.
+<details>
+<summary>Install locations, other agents and what we tested</summary>
+
+Copy the entire `mascot-design-icon` folder into **one** parent listed below. The top line is for this project. The second line starts at your home folder and applies across projects.
+
+| Agent | Project / Personal |
+| --- | --- |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills`<br>`~/.claude/skills` |
+| [Codex](https://developers.openai.com/codex/skills) | `.agents/skills`<br>`~/.agents/skills` |
+| [Gemini CLI](https://geminicli.com/docs/cli/skills/) | `.gemini/skills`<br>`~/.gemini/skills` |
+| [VS Code](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference) | `.github/skills`<br>`~/.copilot/skills` |
+
+In Claude Code, type `/mascot-design-icon`. In Codex, use the skills menu or `$mascot-design-icon`. In Gemini CLI, use `/skills reload` then `/skills list`. In VS Code’s GitHub Copilot Chat, type `/` to look it up.
+
+**Other agents** · For [Agent Skills](https://agentskills.io/specification) clients use the skill folder or importer their docs specify. If your agent can read a folder but has no skill loader, ask it to read `mascot-design-icon/SKILL.md` and follow the linked files in this session. That is manual use.
+
+**What we checked** · Codex CLI 0.154.0 and Claude Code 2.1.296 discovered the skill in both project and personal folders in isolated tests. Other routes follow the linked documentation. Finding a skill does not verify image generation or export.
+
+</details>
+
+**To make new art**, your agent needs image generation, image viewing and a way to save files. The included exporter uses Node.js, sharp, Playwright, Chrome or Chromium, and Chinese fonts. Check tool access, data handling and fees first. Models and credits come from your provider. A text-only session can plan the character and write briefs.
 
 ## What if your friend sees a bucket?
 
@@ -69,9 +90,30 @@ Keep the answer a secret. Save the [size preview](https://raw.githubusercontent.
 
 [![Puddle’s character design, palette and rainy-day scene alongside three views and nine replies.](docs/art/puddle.jpg)](examples/replies/puddle.md)
 
-**[Character board](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/character-board.png)** · [All nine replies](examples/replies/puddle.md) · [Sticker board](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/sticker-board.png) · [Tour the original 27 files](docs/guide.en.md#files)
+**[Character board](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/character-board.png)** · [All nine replies](examples/replies/puddle.md) · [Sticker board](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/sticker-board.png) · [File-by-file guide](docs/guide.en.md#files)
 
 For “I’m spent”, open `puddle/12.png` in the sample. To draw another pose later, keep your own original, views and continuation notes.
+
+<a name="kit"></a>
+
+## What do I get?
+
+**Take the icon to your app, the boards to your team and the stickers to your group chat.** [Open the file-by-file inventory](docs/guide.en.md#files) for exact names, variations and sample images.
+
+| What you get | Where to find it and how to use it |
+| --- | --- |
+| Art · 2 | `原画.png` is the approved square original. Use `主视觉.png` as a wide hero image. |
+| App icon · 3 | In `输出/`, use `图标-1024.png` for the large square, `图标-64.png` and `图标-32.png` for small-size checks. |
+| Preview · 1 | `输出/实寸预览.png` shows light, dark, rounded, circular and grayscale treatments. View at 100%. |
+| Views · 3 | `角色/01.png`, `02.png`, `03.png` show the front, side and back on transparent backgrounds. |
+| Stickers · 9 | `角色/04.png` through `12.png` are individual, transparent and text-free. Drop one into a chat. |
+| Boards · 2 | `输出/角色展示板.png` presents the character and palette. `输出/表情包展示板.png` pairs nine poses with short replies. |
+| Wordmarks · 2 | `输出/字标-黑.png` for light surfaces and `输出/字标-白.png` for dark ones. Both are transparent. |
+| References · 2 | `角色.json` maps colors and captions to the files. `输出/续作.md` tells the next artist what to keep. |
+
+For one character with nine stickers and automatic black and white wordmarks, the quick layout includes **24 files** (22 PNGs, one JSON file and one Markdown file). A custom board adds `版面.html`, bringing a full custom layout to **25**. Puddle’s original **27** also included a local viewer and process notes. Counts exclude the ZIP.
+
+**Smaller brief?** Icon export gives three square PNGs and one preview. A sticker set gives nine individual PNGs and one board. The lesson includes **18 sample images** to practice with. When you commission your own kit, look for a delivery table listing the actual files and any gaps.
 
 ## Anything can be a mascot. Anything can be a reaction.
 
@@ -99,13 +141,13 @@ Earlier in the studio, even a folding seat got a laugh.
 
 ## Which download do I need?
 
-**Start with the first one.** It includes the skill and all 18 Puddle images. The lesson is bilingual. Sample boards and some file names are in Chinese.
+**Choose the lesson for local practice, the skill ZIP for Claude web or the sample for pictures.** The lesson is bilingual. Sample boards and some file names are in Chinese.
 
-| Goal | After extraction |
+| Goal | How to use it |
 | --- | --- |
-| [Offline first lesson · ~24 MB](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip) | Open `START-HERE.html` to try a sticker, install the skill and compose a brief |
-| [Skill only](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-3.1.1.zip) | Follow the [install steps](starter/START-HERE.en.md) with the whole skill folder in your project |
-| [Puddle sample](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-example-3.1.1.zip) | Open `puddle` for three icon sizes, preview, two boards, three views and nine poses |
+| [Offline first lesson · ~24 MB](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip) | Open `START-HERE.html` to try a sticker, install the skill and compose a brief |
+| [Skill only](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-3.1.2.zip) | [Choose a route](starter/START-HERE.en.md#install). Locally, copy the folder. On Claude web, upload this ZIP intact |
+| [Puddle sample](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-example-3.1.2.zip) | Open `puddle` for three icon sizes, preview, two boards, three views and nine poses |
 
 <details>
 <summary>Original gallery, 90 transparent stickers and checksums</summary>
@@ -114,7 +156,7 @@ Earlier in the studio, even a folding seat got a laugh.
 
 The archive keeps the full original cast. The current gallery features nine. The 27-file tour documents a full production project. Public downloads contain selections from that work.
 
-[Lesson, skill and sample checksums](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/FIRST-LESSON-SHA256SUMS.txt) · [Gallery and sticker checksums](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/GALLERY-SHA256SUMS.txt) · [Release archive](https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1)
+[Lesson, skill and sample checksums](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/FIRST-LESSON-SHA256SUMS.txt) · [Gallery and sticker checksums](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/GALLERY-SHA256SUMS.txt) · [Release archive](https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1)
 
 </details>
 

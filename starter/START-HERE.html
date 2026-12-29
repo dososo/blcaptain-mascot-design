@@ -10,7 +10,7 @@
 </head>
 <body id="top">
 <header>
-  <a class="brand" href="#top"><img src="../examples/puddle/icon-64.png" alt="">Mascot Design <small>3.1.1</small></a>
+  <a class="brand" href="#top"><img src="../examples/puddle/icon-64.png" alt="">Mascot Design <small>3.1.2</small></a>
   <nav aria-label="Steps"><a href="#install">Install</a><a href="#check">Check</a><a href="#draw">Draw</a><a href="#decide">Choose</a><a href="#files">Files</a><a href="#next">More</a><a href="#help">Help</a></nav>
   <a lang="zh-CN" href="从这里开始.html">中文</a>
 </header>
@@ -37,32 +37,59 @@
     <div id="fallback"><p><a href="../examples/puddle/05.png" target="_blank" rel="noopener">05 Yay!</a> · <a href="../examples/puddle/09.png" target="_blank" rel="noopener">09 Help!</a> · <a href="../examples/puddle/12.png" target="_blank" rel="noopener">12 Carry me?</a></p><p class="note">With scripts disabled, use the files directly and copy the prompts by hand.</p></div>
   </div>
   <section id="install"><h2><span>01</span>Give the skill a home</h2><div>
-    <p>Use Codex on a computer with project access and image viewing and generation. No models or credits are included. Check your service’s costs and data handling. Use art you have permission to share.</p>
-    <ol>
-      <li>Extract the entire lesson ZIP. Find the folder containing this page and the <code>mascot-design-icon</code> folder.</li>
-      <li>Open that folder as a project in Codex. Read the skill files before enabling them.</li>
-      <li>Leave “This project” selected. Copy the request below and send it in the project chat.</li>
-    </ol>
-    <details><summary>Using an existing project?</summary>
+    <p>Choose your AI agent. The request follows your selection. This page never installs or uploads anything.</p>
+    <div id="picker" hidden>
+      <label for="client">I’m using</label>
+      <select id="client">
+        <option value="">Choose your agent…</option>
+        <option value="claude" data-project=".claude" data-personal="~/.claude">Claude Code</option>
+        <option value="codex" data-project=".agents" data-personal="~/.agents">Codex</option>
+        <option value="gemini" data-project=".gemini" data-personal="~/.gemini">Gemini CLI</option>
+        <option value="copilot" data-project=".github" data-personal="~/.copilot">VS Code · GitHub Copilot</option>
+        <option value="web">Claude on the web</option>
+        <option value="other">Another AI agent</option>
+      </select>
+      <p id="switch" class="note" role="status"></p>
+    </div>
+    <div id="local" hidden>
+      <ol>
+        <li>Extract the entire lesson. Review the skill files. Open the folder containing this page and <code>mascot-design-icon</code> as your project.</li>
+        <li>Start with “This project”. Copy the request into your project chat and check the destination before you send. Choose “Personal” for multiple projects.</li>
+      </ol>
+      <details><summary>Using an existing project?</summary>
     <p>Check for an existing copy before moving anything. If present, compare versions first. Otherwise copy the entire <code>mascot-design-icon</code> folder into your project root and open that project.</p></details>
-    <fieldset id="scope"><legend>Where to install</legend>
+      <fieldset id="scope"><legend>Where to install</legend>
       <div class="options"><input type="radio" id="only" name="scope" checked><label for="only">This project</label>
       <input type="radio" id="all" name="scope"><label for="all">Personal</label></div>
       <p id="scope-note" class="note" role="status"></p>
-      <div class="project"><blockquote class="say" data-action="Copy project install"><p>Check that the mascot-design-icon folder in this project contains SKILL.md at version 3.1.1 and its companion files. Copy the whole folder into .agents/skills/mascot-design-icon under the project root. Stop if it already exists or anything is missing. Don't run scripts or change settings. Compare the copy with the source and report the installed path and version.</p></blockquote></div>
-      <div class="personal"><p class="note">For other projects on this computer. You may need permission to write to your home folder.</p><blockquote class="say" data-action="Copy personal install"><p>Check that the mascot-design-icon folder in this project contains SKILL.md at version 3.1.1 and its companion files. Copy the whole folder into ~/.agents/skills/mascot-design-icon under my home folder. Stop if it already exists or anything is missing. Don't run scripts or change settings. Compare the copy with the source and report the installed path and version.</p></blockquote></div>
+      <div class="project"><blockquote class="say" data-action="Copy project install"><p>Check that the mascot-design-icon folder in this project contains SKILL.md at version 3.1.2 and its companion files. Copy the whole folder into <span data-target="project"></span> under the project root. Create missing parents only. Stop on conflicts, missing files or insufficient permissions. Don't run scripts or change settings. Compare the copy with the source and report the installed path and version.</p></blockquote></div>
+      <div class="personal"><p class="note">For other projects on this computer. You may need permission to write to your home folder.</p><blockquote class="say" data-action="Copy personal install"><p>Check that the mascot-design-icon folder in this project contains SKILL.md at version 3.1.2 and its companion files. Copy the whole folder into <span data-target="personal"></span> under my home folder. Create missing parents only. Stop on conflicts, missing files or insufficient permissions. Don't run scripts or change settings. Compare the copy with the source and report the installed path and version.</p></blockquote></div>
     </fieldset>
-    <p class="note">Look for the installed path and version 3.1.1. If a copy button fails, select the text inside the blue box.</p>
+    </div>
+    <div id="web"><p><strong>Claude on the web</strong> · Review the <a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-3.1.2.zip" rel="noopener" target="_blank">skill-only ZIP</a>, then upload that ZIP intact via <strong>Plugins → Add → Upload plugin</strong> and enable the skill. In the older sidebar use <strong>Customize → Skills → + → Create skill → Upload a skill</strong>. Check code execution, file creation and organization permissions. Keep the lesson ZIP for offline use. <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude" rel="noopener" target="_blank">Claude instructions</a></p></div>
+    <div id="other"><p><strong>Other agents</strong> · For <a href="https://agentskills.io/specification" rel="noopener" target="_blank">Agent Skills</a> clients use the skill folder or importer their docs specify. If your agent can read a folder but has no skill loader, ask it to read <code>mascot-design-icon/SKILL.md</code> and follow the linked files in this session. That is manual use.</p></div>
+    <div id="manual">
+      <p>For manual installation, copy the whole mascot-design-icon folder into one parent below. Each entry lists the project path, then the personal path.</p>
+      <dl>
+        <dt>Claude Code</dt><dd><code>.claude/skills/</code> · <code>~/.claude/skills/</code></dd>
+        <dt>Codex</dt><dd><code>.agents/skills/</code> · <code>~/.agents/skills/</code></dd>
+        <dt>Gemini CLI</dt><dd><code>.gemini/skills/</code> · <code>~/.gemini/skills/</code></dd>
+        <dt>VS Code · GitHub Copilot</dt><dd><code>.github/skills/</code> · <code>~/.copilot/skills/</code></dd>
+      </dl>
+    </div>
+    <details><summary>Can my agent also make the art?</summary>
+      <p><strong>To make new art</strong>, your agent needs image generation, image viewing and a way to save files. The included exporter uses Node.js, sharp, Playwright, Chrome or Chromium, and Chinese fonts. Check tool access, data handling and fees first. Models and credits come from your provider. A text-only session can plan the character and write briefs.</p><p><strong>What we checked</strong> · Codex CLI 0.154.0 and Claude Code 2.1.296 discovered the skill in both project and personal folders in isolated tests. Other routes follow the linked documentation. Finding a skill does not verify image generation or export.</p>
+    </details>
   </div></section>
-  <section id="check"><h2><span>02</span>Find it in a new chat</h2><div>
-    <p>Start a <strong>new chat in that project</strong> and send this check before generating anything.</p>
-    <blockquote class="say" data-action="Copy check"><p>Read the mascot-design-icon skill discovered in this chat. Report the installed SKILL.md path, name and version. If missing, say so. Do not substitute the unpacked source. Check whether image viewing, generation and local saving are available. Flag untested capabilities. Do not generate art yet.</p></blockquote>
-    <p>Expect version <b>3.1.1</b> and the same installed path as before, ending in <code>.agents/skills/mascot-design-icon/SKILL.md</code>. Seeing only the unpacked source? Check the installation folder.</p>
-    <p class="note">The display name is 吉祥物与应用图标. If image tools are missing, try the sticker exercise or see <a href="#help">Help</a>.</p>
+  <section id="check"><h2><span>02</span>Check before drawing</h2><div>
+    <p>Open a fresh chat in the same project or account. Select the skill if available. For manual use, show the agent the folder again.</p>
+    <blockquote class="say" data-action="Copy check"><p>Check whether mascot-design-icon is available in this session. Report its name, actual version and installed path if visible. Distinguish an installed skill from a folder opened manually. Check image viewing, generation, file write access and board export tools separately. Mark anything untested. Do not generate art, install tools or spend credits.</p></blockquote>
+    <p id="expected" class="note" hidden>Look for version 3.1.2 at <code></code></p>
+    <p class="note">If it can only read the extracted folder, check your installation. Select the text by hand if copy fails. If you need image tools, try the sticker exercise or see <a href="#help">Help</a>.</p>
   </div></section>
   <section id="draw"><h2><span>03</span>Catch the splash</h2><div>
     <p>Send this in the same chat. Show how much the boot loves rain by catching the instant the sole hits water.</p>
-    <blockquote class="say" data-action="Copy first brief"><p>$mascot-design-icon My app gets kids out on rainy days. Draw a yellow boot with a yellow cuff and dark green tread. It loves puddles. Catch the instant it makes a splash. Show a square icon and a size preview. Wait for my choice.</p></blockquote>
+    <blockquote class="say" data-action="Copy first brief"><p>Use the mascot-design-icon skill. My app gets kids out on rainy days. Draw a yellow boot with a yellow cuff and dark green tread. It loves puddles. Catch the instant it makes a splash. Show a square icon and a size preview. Wait for my choice.</p></blockquote>
     <p>Look for a square icon and a small preview. Your results will vary. Here’s the preview from our finished set.</p>
     <a target="_blank" rel="noopener" title="Open original in a new tab" href="../examples/puddle/preview.png"><img class="preview" src="../examples/puddle/preview.png" width="448" alt="Puddle under different crops and backgrounds"></a>
     <p class="note">Small screens resize this. Open the original and view it at 100% on a computer.</p>
@@ -83,6 +110,49 @@
       <dt>Lesson sample</dt><dd>In the unzipped sample <code>puddle/12.png</code> is the exhausted boot. Open <code>05.png</code> for “Yay!”</dd>
       <dt>Your own files</dt><dd>Extract your kit first if it came as a ZIP. Open <code>输出</code> for both boards, three icons and the preview. Match <code>角色.json</code> to files in <code>角色</code>. 01–03 are views and 04–12 are nine transparent stickers. Your number 12 might be smiling.</dd>
     </dl>
+    <details id="inventory"><summary>What’s in a full kit?</summary>
+      <p>For one character with nine stickers and automatic black and white wordmarks, the quick layout includes <strong>24 files</strong> (22 PNGs, one JSON file and one Markdown file). A custom board adds <code>版面.html</code>, bringing a full custom layout to <strong>25</strong>. Puddle’s original <strong>27</strong> also included a local viewer and process notes. Counts exclude the ZIP.</p>
+      <p>The captions and sample dimensions belong to Puddle. Check your own delivery table and character file.</p>
+      <table><caption>Top level</caption><tbody>
+        <tr><th scope="row"><code>原画.png</code></th><td>The approved square original anchors future drawings.</td></tr>
+        <tr><th scope="row"><code>主视觉.png</code></th><td>Standalone scene for a banner. Puddle’s is 1774 × 887.</td></tr>
+        <tr><th scope="row"><code>角色.json</code></th><td>Name, personality, color values, pose order and captions.</td></tr>
+        <tr><th scope="row"><code>版面.html</code></th><td>Custom layouts only. Keep the character board source beside its images.</td></tr>
+      </tbody></table>
+      <table><caption>角色/ · Three views and nine stickers</caption><tbody>
+        <tr><th scope="row"><code>01.png</code></th><td>Front. Check the face, toe and sole.</td></tr>
+        <tr><th scope="row"><code>02.png</code></th><td>Side or three-quarter view. Check depth and silhouette.</td></tr>
+        <tr><th scope="row"><code>03.png</code></th><td>Back. Check the details that survive a turn.</td></tr>
+        <tr><th scope="row"><code>04.png</code></th><td>Sticker 1 · Morning</td></tr>
+        <tr><th scope="row"><code>05.png</code></th><td>Sticker 2 · Yay!</td></tr>
+        <tr><th scope="row"><code>06.png</code></th><td>Sticker 3 · Ouch</td></tr>
+        <tr><th scope="row"><code>07.png</code></th><td>Sticker 4 · No fair</td></tr>
+        <tr><th scope="row"><code>08.png</code></th><td>Sticker 5 · Love this</td></tr>
+        <tr><th scope="row"><code>09.png</code></th><td>Sticker 6 · Help!</td></tr>
+        <tr><th scope="row"><code>10.png</code></th><td>Sticker 7 · Waaah</td></tr>
+        <tr><th scope="row"><code>11.png</code></th><td>Sticker 8 · Let’s go</td></tr>
+        <tr><th scope="row"><code>12.png</code></th><td>Sticker 9 · I’m spent</td></tr>
+      </tbody></table>
+      <table><caption>输出/ · Eight images and one guide</caption><tbody>
+        <tr><th scope="row"><code>图标-1024.png</code></th><td>1024 × 1024 opaque square icon.</td></tr>
+        <tr><th scope="row"><code>图标-64.png</code></th><td>64 × 64. Check expression and action.</td></tr>
+        <tr><th scope="row"><code>图标-32.png</code></th><td>32 × 32. Can you recognize it without the name?</td></tr>
+        <tr><th scope="row"><code>实寸预览.png</code></th><td>448 × 226. At 100%, compare light and dark, masks and grayscale.</td></tr>
+        <tr><th scope="row"><code>角色展示板.png</code></th><td>Design, personality, palette and context. Puddle’s is 1824 × 5464.</td></tr>
+        <tr><th scope="row"><code>表情包展示板.png</code></th><td>Nine poses with replies. Puddle’s is 1824 × 2244.</td></tr>
+        <tr><th scope="row"><code>字标-黑.png</code></th><td>Transparent black wordmark for light surfaces.</td></tr>
+        <tr><th scope="row"><code>字标-白.png</code></th><td>Transparent white wordmark for dark surfaces.</td></tr>
+        <tr><th scope="row"><code>续作.md</code></th><td>Traits, colors and pose index. Bring this for sticker ten.</td></tr>
+      </tbody></table>
+      <table><caption>Puddle’s two extras · Top level</caption><tbody>
+        <tr><th scope="row"><code>打开作品.html</code></th><td>A local viewer for the original project.</td></tr>
+        <tr><th scope="row"><code>创作记录.md</code></th><td>Original process notes. Review for private details before sharing.</td></tr>
+      </tbody></table>
+      <table><caption>Optional wordmark files</caption><tbody>
+        <tr><th scope="row"><code>字标.png</code></th><td>Keep this transparent original at the top level when supplied.</td></tr>
+        <tr><th scope="row"><code>输出/彩色字标.png</code></th><td>With color enabled, the bundled exporter produces this file in place of both monochrome versions.</td></tr>
+      </tbody></table>
+    </details>
     <details><summary>See a picture but can’t find the file?</summary><blockquote class="say" data-action="Copy file request"><p>Show me where to open my icon, both boards, the individual stickers and the ZIP. Identify the exhausted pose. Flag missing items without generating anything.</p></blockquote></details>
   </div></section>
   <section id="next"><h2><span>06</span>One more puddle!</h2><div>
@@ -92,12 +162,12 @@
       <p>The cuff springs upright. This is number 11 in the sample. Try adding a new pose to your own project.</p>
     </details>
     <p>From your full project, attach <code>原画.png</code>, the views and <code>输出/续作.md</code>. With only the sample, use the 1024 icon and 01–03 as references. Details may vary.</p>
-    <blockquote class="say" data-action="Copy new pose"><p>$mascot-design-icon Match the attached art and any notes I’ve included. Add “One more!” The cuff springs up. The toe points at another puddle. Save a separate PNG with transparency. Keep the set intact.</p></blockquote>
+    <blockquote class="say" data-action="Copy new pose"><p>Use the mascot-design-icon skill. Match the attached art and any notes I’ve included. Add “One more!” The cuff springs up. The toe points at another puddle. Save a separate PNG with transparency. Keep the set intact.</p></blockquote>
     <div id="custom" hidden>
       <h3>Your turn</h3>
       <p>Fill in three details to make your own brief. Blank fields use the examples. Text stays on this page until you copy it.</p>
       <div class="fields"><label>My product helps people…<input type="text" maxlength="110" autocomplete="off" placeholder="remember to water plants"></label><label>The character<input type="text" maxlength="110" autocomplete="off" placeholder="a tiny watering can"></label><label>The character…<input type="text" maxlength="110" autocomplete="off" placeholder="stands on tiptoe to reach a flower"></label></div>
-      <blockquote class="say" data-action="Copy my brief"><p>$mascot-design-icon Draw a watering can on tiptoe. Show the icon first.</p></blockquote>
+      <blockquote class="say" data-action="Copy my brief"><p>Use the mascot-design-icon skill. Draw a watering can on tiptoe. Show the icon first.</p></blockquote>
     </div>
   </div></section>
   <section id="help"><h2><span>07</span>Pick up where you left off</h2><div>
@@ -109,11 +179,11 @@
       <p>Use a text session to draft your idea. Continue in an environment with image tools and file access. If export tools are missing, review the required software and installation scope first.</p>
     </details>
     <details><summary>Only need an icon or stickers?</summary>
-      <blockquote class="say" data-action="Copy icon brief"><p>$mascot-design-icon Draw a splashing rain boot for an app. Give me just the icon in three sizes and a size preview.</p></blockquote>
-      <blockquote class="say" data-action="Copy sticker brief"><p>$mascot-design-icon Give my attached character nine distinct poses. Save nine text-free transparent stickers and a captioned sheet.</p></blockquote>
+      <blockquote class="say" data-action="Copy icon brief"><p>Use the mascot-design-icon skill. Draw a splashing rain boot for an app. Give me just the icon in three sizes and a size preview.</p></blockquote>
+      <blockquote class="say" data-action="Copy sticker brief"><p>Use the mascot-design-icon skill. Give my attached character nine distinct poses. Save nine text-free transparent stickers and a captioned sheet.</p></blockquote>
     </details>
     <details><summary>Borrow the style of a reference</summary>
-      <blockquote class="say" data-action="Copy style brief"><p>$mascot-design-icon Borrow the bright palette and soft texture of my reference. Create an original mascot and show the icon first.</p></blockquote>
+      <blockquote class="say" data-action="Copy style brief"><p>Use the mascot-design-icon skill. Borrow the bright palette and soft texture of my reference. Create an original mascot and show the icon first.</p></blockquote>
     </details>
   </div></section>
 </main>

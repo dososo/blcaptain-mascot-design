@@ -2,9 +2,9 @@
 
 # Eight prompts to get you drawing
 
-**First visit?** [Follow Puddle’s first lesson](../starter/START-HERE.en.md) or [get the offline lesson](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip) and open `START-HERE.html`. You’ll learn to pick a frame, give feedback and find a sticker.
+**First visit?** [Follow Puddle’s first lesson](../starter/START-HERE.en.md) or [get the offline lesson](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip) and open `START-HERE.html`. You’ll learn to pick a frame, give feedback and find a sticker.
 
-**Already set up?** Copy one block below into a new Codex chat. Swap in your product or character. Attach art you have permission to use when a prompt refers to an existing design. Just here for a reply? [Pick a PNG](../examples/README.en.md).
+**Already set up?** Copy one block below into a new chat with the skill enabled. Swap in your product or character. Attach art you have permission to use when a prompt refers to an existing design. Just here for a reply? [Pick a PNG](../examples/README.en.md).
 
 [Ideas](#idea) · [Icon](#icon) · [Full kit](#kit) · [Stickers](#reply) · [Style](#style) · [Small fix](#tweak) · [One more](#extra) · [Review](#review)
 
@@ -15,7 +15,8 @@
 Ask for ideas first. Hide the product name and see whether the gesture gives it away.
 
 ```text
-$mascot-design-icon
+Use the skill called
+mascot-design-icon.
 My app sends plant
 watering reminders.
 No guilt, please.
@@ -32,7 +33,8 @@ Ideas only for now.
 Pick the second you want people to remember. The washer has stopped. One sock would like another spin.
 
 ```text
-$mascot-design-icon
+Use the skill called
+mascot-design-icon.
 Make an icon for
 a laundry timer.
 The drum has stopped.
@@ -51,7 +53,8 @@ Icon only, please.
 Start with an icon you like. Let the same character carry the whole kit.
 
 ```text
-$mascot-design-icon
+Use the skill called
+mascot-design-icon.
 My app gets kids
 out on rainy days.
 Draw a rain boot
@@ -76,7 +79,8 @@ Zip the finished set.
 Attach the original art. Swap in the nine things your friends actually say.
 
 ```text
-$mascot-design-icon
+Use the skill called
+mascot-design-icon.
 Use my character for
 nine chat stickers.
 Got it. Wait for me.
@@ -105,7 +109,8 @@ Three ways to answer a friend. [Hush listens](../examples/replies/hush.md), [Pip
 Say what you like about the reference. Try the [three finishes in the studio](studio.en.md).
 
 ```text
-$mascot-design-icon
+Use the skill called
+mascot-design-icon.
 Use only the bright
 colors and soft feel
 of my reference.
@@ -125,7 +130,8 @@ Draw a close-up icon.
 Tell the artist what you read at first glance. See the middle pair in [the comparison](art/revisions.jpg) for Hush before and after the fix.
 
 ```text
-$mascot-design-icon
+Use the skill called
+mascot-design-icon.
 At small sizes the
 rabbit looks like
 it’s waving.
@@ -148,7 +154,8 @@ small sizes.
 Attach your previous `原画.png`, three views and `输出/续作.md`. With the public gallery you can use the 1024 icon and views as a reference. Some details may vary.
 
 ```text
-$mascot-design-icon
+Use the skill called
+mascot-design-icon.
 Use my character
 and follow the notes.
 Add “I’m here!” as
@@ -170,7 +177,8 @@ and the boards safe.
 Give a fresh viewer the small images first. If independent review is unavailable, try the test with a friend who hasn’t seen the brief.
 
 ```text
-$mascot-design-icon
+Use the skill called
+mascot-design-icon.
 Use an independent
 reviewer here only.
 Do not share outside.
@@ -192,20 +200,43 @@ Flag missing tests.
 
 ## Which files should I keep?
 
-**Browse the boards, send individual stickers, save the original for later.** Here are all 27 files in Puddle’s original project. A smaller brief gets a smaller delivery. The local viewer and process notes were extras for this collection.
+**Open the boards, send the individual stickers and keep the original.** For one character with nine stickers and automatic black and white wordmarks, the quick layout includes **24 files** (22 PNGs, one JSON file and one Markdown file). A custom board adds `版面.html`, bringing a full custom layout to **25**. Puddle’s original **27** also included a local viewer and process notes. Counts exclude the ZIP.
 
-### Top level · Six files
+**Follow the links to see Puddle’s 18 example PNGs.** The filenames on the left are the paths within your own kit. The public samples use shorter filenames. The Chinese boards and captions are examples. Dimensions marked as Puddle’s vary across projects.
 
-- `打开作品.html` opens the project overview after extraction.
-- `原画.png` is the approved artwork to share with the three views for future poses.
-- `主视觉.png` is a wide, standalone illustration of the splash, ready for a product page.
-- `角色.json` lists the name, personality, colors, poses and captions.
-- `版面.html` is the custom presentation layout. Keep the adjacent images in their original folders.
-- `创作记录.md` contains process notes. Check for private project details before sharing.
+| Brief | Files to look for |
+| --- | --- |
+| Icon only | Three square PNGs and one preview. Keep the original separately. |
+| Nine reactions | Nine transparent PNGs and a captioned board. |
+| Full kit | Files below, including the original, hero, views, boards and handoff notes. The reply should list the actual files and any gaps. |
 
-### 角色 · Twelve transparent PNGs
+### Top level
 
-[01 Front](../examples/puddle/01.png) · [02 Side](../examples/puddle/02.png) · [03 Back](../examples/puddle/03.png) are the three views. **Stickers start at 04.** Choose a filename to open a text-free original.
+| File | Purpose |
+| --- | --- |
+| `原画.png` | The approved square original anchors future drawings. |
+| `主视觉.png` | Standalone scene for a banner. Puddle’s is 1774 × 887. |
+| `角色.json` | Name, personality, color values, pose order and captions. |
+| `版面.html` | Custom layouts only. Keep the character board source beside its images. |
+
+### 角色/ · Three views and nine stickers
+
+The first three files are 2D model references. All twelve have transparent backgrounds. Sticker captions follow Puddle’s order. Check your own `角色.json` to find a pose.
+
+| File | Purpose |
+| --- | --- |
+| [`01.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/01.png) | Front. Check the face, toe and sole. |
+| [`02.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/02.png) | Side or three-quarter view. Check depth and silhouette. |
+| [`03.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/03.png) | Back. Check the details that survive a turn. |
+| [`04.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/04.png) | Sticker 1 · Morning |
+| [`05.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png) | Sticker 2 · Yay! |
+| [`06.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/06.png) | Sticker 3 · Ouch |
+| [`07.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/07.png) | Sticker 4 · No fair |
+| [`08.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/08.png) | Sticker 5 · Love this |
+| [`09.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/09.png) | Sticker 6 · Help! |
+| [`10.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/10.png) | Sticker 7 · Waaah |
+| [`11.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/11.png) | Sticker 8 · Let’s go |
+| [`12.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/12.png) | Sticker 9 · I’m spent |
 
 | 04–06 | 07–09 | 10–12 |
 | --- | --- | --- |
@@ -213,24 +244,43 @@ Flag missing tests.
 | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/05.png"><img width="51" src="../examples/puddle/05.png" alt="Yay!"><br>05.png</a><br>Yay! | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/08.png"><img width="51" src="../examples/puddle/08.png" alt="Love this"><br>08.png</a><br>Love this | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/11.png"><img width="51" src="../examples/puddle/11.png" alt="Let’s go"><br>11.png</a><br>Let’s go |
 | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/06.png"><img width="51" src="../examples/puddle/06.png" alt="Ouch"><br>06.png</a><br>Ouch | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/09.png"><img width="51" src="../examples/puddle/09.png" alt="Help!"><br>09.png</a><br>Help! | <a href="https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/12.png"><img width="51" src="../examples/puddle/12.png" alt="I’m spent"><br>12.png</a><br>I’m spent |
 
-### 输出 · Eight images and a guide
+### 输出/ · Eight images and one guide
 
-- [图标-1024.png](../examples/icons/09.png) is the large square icon. [图标-64.png](../examples/puddle/icon-64.png) and [图标-32.png](../examples/puddle/icon-32.png) are the two smaller sizes.
-- [实寸预览.png](../examples/puddle/preview.png) compares crops, light and dark backgrounds and grayscale. Save the original and view at 100% since phones scale the page.
-- [角色展示板.png](../examples/puddle/character-board.png) presents the three views, scene, shapes, colors and personality.
-- [表情包展示板.png](../examples/puddle/sticker-board.png) shows nine reactions with Chinese captions.
-- `字标-黑.png` and `字标-白.png` are transparent wordmarks. If the white one seems to have vanished, try a dark background.
-- `续作.md` lists the traits to keep and the details that can change in the next pose.
+| File | Purpose |
+| --- | --- |
+| [`图标-1024.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/icons/09.png) | 1024 × 1024 opaque square icon. |
+| [`图标-64.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/icon-64.png) | 64 × 64. Check expression and action. |
+| [`图标-32.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/icon-32.png) | 32 × 32. Can you recognize it without the name? |
+| [`实寸预览.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/preview.png) | 448 × 226. At 100%, compare light and dark, masks and grayscale. |
+| [`角色展示板.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/character-board.png) | Design, personality, palette and context. Puddle’s is 1824 × 5464. |
+| [`表情包展示板.png`](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/sticker-board.png) | Nine poses with replies. Puddle’s is 1824 × 2244. |
+| `字标-黑.png` | Transparent black wordmark for light surfaces. |
+| `字标-白.png` | Transparent white wordmark for dark surfaces. |
+| `续作.md` | Traits, colors and pose index. Bring this for sticker ten. |
 
-With a custom color wordmark you may also have `字标.png` and `输出/彩色字标.png` beyond these 27 files. The three views are 2D visual guides. A 3D model or a store submission needs separate work.
+### Puddle’s two extras · Top level
+
+| File | Purpose |
+| --- | --- |
+| `打开作品.html` | A local viewer for the original project. |
+| `创作记录.md` | Original process notes. Review for private details before sharing. |
+
+### Optional wordmark files
+
+| File | Purpose |
+| --- | --- |
+| `字标.png` | Keep this transparent original at the top level when supplied. |
+| `输出/彩色字标.png` | With color enabled, the bundled exporter produces this file in place of both monochrome versions. |
+
+The 27-file example uses automatic black and white wordmarks. Store submission assets, layered design files and a rotatable 3D model require separate work.
 
 ### Which public sample should I get?
 
-- **[Offline first lesson](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip)** · Includes the 3.1.1 skill, walkthrough and all 18 images in the Puddle sample. Extract it and open `START-HERE.html`. Only the `mascot-design-icon` folder needs installing.
+- **[Offline first lesson](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip)** · Includes the 3.1.2 skill, walkthrough and all 18 images in the Puddle sample. Extract it and open `START-HERE.html`. Local agents use the `mascot-design-icon` folder. For Claude web use the [skill-only ZIP](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-3.1.2.zip).
 - **[Original bilingual gallery](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip)** · Extract the whole archive, open `index.html` and pick a character. Each of the ten folders includes `角色`, `输出` and `角色.json` as described above. That’s 20 PNGs and two supporting files per character. The continuation notes use only the public references. Original generation files, standalone hero art, the two production HTML pages and process notes stay out of the public sample. If local links are blocked, browse the numbered folders.
 - **[90 stickers](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)** · Open `09-puddle/12.png` for Puddle’s “I’m spent.” In the full gallery the same sticker lives at `09-puddle/角色/12.png`. Both archives have a bilingual caption index in `README.md`.
-- **[Puddle only](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-example-3.1.1.zip)** · The `puddle` folder contains 18 PNGs. The three icon names start with `icon-`. Look for `preview.png`, `character-board.png`, `sticker-board.png` and files 01 through 12. Wordmarks and continuation notes are in the larger gallery.
+- **[Puddle only](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-example-3.1.2.zip)** · The `puddle` folder contains 18 PNGs. The three icon names start with `icon-`. Look for `preview.png`, `character-board.png`, `sticker-board.png` and files 01 through 12. Wordmarks and continuation notes are in the larger gallery.
 
-**Missing pictures?** Extract to a fresh folder and keep the HTML beside its files. If Codex can’t find the skill, check the [installation path and version](../starter/START-HERE.en.md) in a new chat. A text-only session can help plan the brief. Use a session with image generation and viewing to produce the art.
+**Missing pictures?** Extract to a fresh folder and keep the HTML beside its files. If your agent can’t find the skill, check the [installation path and version](../starter/START-HERE.en.md) in a new chat. A text-only session can help plan the brief. Use a session with image generation and viewing to produce the art.
 
 [Back to the prompts](#idea) · [Meet the cast](../examples/README.en.md) · [Attribution and licenses](../NOTICE)

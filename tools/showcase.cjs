@@ -52,7 +52,7 @@ const splash = `<svg width="1600" height="660" viewBox="0 0 1600 660" fill="none
 </svg>`
 function header(en) {
   return `<div class="sky">${splash}
-    <div class="logo">BLCaptain<b>✳</b><span>${en ? 'CODEX SKILL' : 'MASCOT DESIGN'}</span></div>
+    <div class="logo">BLCaptain<b>✳</b><span>${en ? 'AGENT SKILL' : 'MASCOT DESIGN'}</span></div>
     <div class="title ${en?'en':''}">${en?'Mascot<br>Design':'万物有戏'}</div>
     <div class="sub ${en?'en':''}">${en?'Give everyday things a personality.':'一枚图标，一个会接话的角色。'}</div>
     ${image('puddle/11','hero')}</div>`

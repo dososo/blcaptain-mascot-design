@@ -1,12 +1,12 @@
 <p align="center">
-  <strong>中文</strong> · <a href="README.en.md">English</a>　<a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip"><strong>下载第一课</strong></a> · <a href="https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1">存档</a>
+  <strong>中文</strong> · <a href="README.en.md">English</a>　<a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip"><strong>下载第一课</strong></a> · <a href="https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1">存档</a>
 </p>
 
 ![万物有戏 · 一枚图标，一个会接话的角色。黄色雨靴正往水洼里跳。](docs/art/zh.jpg)
 
-**万物有戏** 是给 Codex 用的吉祥物设计技能。说一句你的产品帮谁做什么，先看一枚应用图标。选定主角，再让它演九个动作，交给你两张展示板和一套能接着画的文件。
+**万物有戏** 是一款面向 **Claude、Codex、Gemini CLI、GitHub Copilot 等 AI Agent** 的[吉祥物设计技能](https://agentskills.io/specification)。说一句你的产品帮谁做什么，先看一枚应用图标。选定主角，再让它演九个动作，带走两张展示板和一套能接着画的文件。
 
-**[跟着画](starter/START-HERE.md)** · [挑表情](examples/README.md) · [用法](docs/guide.md) · [下载](#downloads)
+**[按工具安装](#agents)** · [跟着画](starter/START-HERE.md) · [交付清单](#kit) · [挑表情](examples/README.md) · [八种用法](docs/guide.md) · [下载](#downloads)
 
 ## 说好只踩一个
 
@@ -36,7 +36,8 @@
 要是你在做一款鼓励孩子雨天出门的应用，可以从这一句开始。**黄雨靴**让人认出它，**专挑水洼踩**让人记住它。
 
 ```text
-$mascot-design-icon
+请使用技能
+mascot-design-icon。
 我做了个小朋友雨天
 出门探险的应用。
 主角是一只黄色雨靴，
@@ -48,15 +49,35 @@ $mascot-design-icon
 等我选定再继续。
 ```
 
-**第一次用，先做这三步。**
+<a name="agents"></a>
 
-1. [下载离线第一课](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip)，完整解压到电脑，双击 `从这里开始.html`。挑张图试试保存，没装 Codex 也能玩。
-2. 用 Codex 打开同时放着引导页和 `mascot-design-icon` 文件夹的目录。读过技能文件后，把引导页里「仅本项目」的安装请求发给它。
-3. 留在这个项目里新建对话。按引导核对已安装的技能名、位置和 **3.1.1**，再发上面的委托。若界面预填了另一道题，换成这段就行。
+## 我用的 Agent 怎么装？
 
-[打开网页版，逐步照着做 →](starter/START-HERE.md)　有能直接发的安装、改稿和续作请求，还有小图预览和两张展示板可对照。
+- **在电脑项目里用**　[下载离线第一课](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip)，完整解压，双击 `从这里开始.html`。选 Claude Code、Codex、Gemini CLI 或 VS Code 里的 GitHub Copilot，再选使用范围，安装请求会自动填好目录。还没装也能先存张表情。
+- **在 Claude 网页版用**　[下载纯技能 ZIP](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-3.1.2.zip)，按[上传步骤](starter/START-HERE.md#claude-web)启用，省去本地项目安装。
+- **开始画**　确认已启用 `mascot-design-icon`，新对话发上面的雨靴委托。先看一张小图，喜欢再继续。
 
-自己画需要 Codex 能看图、生成图片、读写项目。模型与额度由你使用的服务提供，开始前先确认费用和素材权限。离线页只在本机组合你的委托。
+<details>
+<summary>查看安装目录、其他 Agent 的用法和实测范围</summary>
+
+把整个 `mascot-design-icon` 文件夹复制到一个父目录即可。每行上面是项目目录，下面是个人目录，`~` 代表你的主目录。
+
+| 工具 · 官方说明 | 项目目录 / 个人目录 |
+| --- | --- |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills`<br>`~/.claude/skills` |
+| [Codex](https://developers.openai.com/codex/skills) | `.agents/skills`<br>`~/.agents/skills` |
+| [Gemini CLI](https://geminicli.com/docs/cli/skills/) | `.gemini/skills`<br>`~/.gemini/skills` |
+| [VS Code](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference) | `.github/skills`<br>`~/.copilot/skills` |
+
+Claude Code 输入 `/mascot-design-icon`。Codex 用技能菜单或 `$mascot-design-icon`。Gemini CLI 先发 `/skills reload` 再发 `/skills list`。VS Code 的 GitHub Copilot 对话里输入 `/` 查找。
+
+**其他 AI Agent**　支持 [Agent Skills](https://agentskills.io/specification) 的工具，按它的说明导入或放到对应目录。只会读文件的工具，可以让它在本次对话里打开 `mascot-design-icon/SKILL.md` 并按需读取引用文件。这属于手动使用，不会自动安装。
+
+**验证范围**　已在隔离环境实测 Codex CLI 0.154.0、Claude Code 2.1.296 的项目和个人目录发现。其他入口依据对应官方说明。发现技能后，还要单独确认本次对话能否出图、导出。
+
+</details>
+
+**要画新图**，当前对话得能看图、生图、保存文件。随包导出工具用到 Node.js、sharp、Playwright、Chrome 或 Chromium 及中文字体。请先核对服务权限、费用和素材去向。技能不含模型或额度。纯文字对话可以先做构思和绘图指令。
 
 ## 朋友说「这是个水桶」怎么办？
 
@@ -67,9 +88,30 @@ $mascot-design-icon
 
 [![左边是踩踩的造型、配色和雨天场景。右边是三视图与九张贴纸。](docs/art/puddle.jpg)](examples/replies/puddle.md)
 
-**[放大角色板](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/character-board.png)**　·　[九张任选](examples/replies/puddle.md) · [放大表情板](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/sticker-board.png)　·　[查原套 27 个文件的用途](docs/guide.md#files)
+**[放大角色板](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/character-board.png)**　·　[九张任选](examples/replies/puddle.md) · [放大表情板](https://raw.githubusercontent.com/dososo/blcaptain-mascot-design/main/examples/puddle/sticker-board.png)　·　[逐件对照作品包](docs/guide.md#files)
 
 想回「累扁了」，打开样例的 `puddle/12.png`。想再画一张，留好自己作品包的原画、三视图和续作说明。
+
+<a name="kit"></a>
+
+## 这套设计，最后交给我什么？
+
+**图标给产品，展示板给团队，九张表情给群里那个最爱接话的人。** [逐个查文件名、可选件和实物图 →](docs/guide.md#files)
+
+| 交到你手里的东西 | 到哪里找，怎么用 |
+| --- | --- |
+| 原画与主视觉 · 2 件 | `原画.png` 是选定的方图原件，续画靠它认脸。`主视觉.png` 是独立横幅，适合放在产品介绍页。 |
+| 应用图标 · 3 件 | 在 `输出/` 取 `图标-1024.png` 做大图，用 `图标-64.png` 和 `图标-32.png` 检查缩小效果。 |
+| 实寸预览 · 1 件 | `输出/实寸预览.png` 对照深浅底、圆角、圆形与灰度。保存后按 100% 看。 |
+| 三视图 · 3 件 | `角色/01.png`、`02.png`、`03.png` 依次是正面、侧面、背面，透明底，给后续画师对造型。 |
+| 单张表情 · 9 件 | `角色/04.png` 到 `12.png`，九张无字透明图，一张一个动作。发消息直接取这里。 |
+| 展示板 · 2 件 | `输出/角色展示板.png` 看造型、性格、配色和场景。`输出/表情包展示板.png` 看九个动作配哪九句回话。 |
+| 透明字标 · 2 件 | `输出/字标-黑.png` 放浅底，`输出/字标-白.png` 放深底。 |
+| 续作资料 · 2 件 | `角色.json` 查色值、动作编号和回话。`输出/续作.md` 记下下次换动作也要保留的特征。 |
+
+以一位主角、九张表情、自动黑白字标为例，快捷排版共 **24 件**（22 张 PNG、1 份 JSON、1 份 Markdown）。完整自排版还会保留 `版面.html`，共 **25 件**。踩踩原套另附作品首页和创作记录，所以是 **27 件**。压缩包外壳不计数。
+
+**只做图标**，导出三档方图和一张预览。**只做九张表情**，交九张单图和一张合览。第一课里有 **18 张练习用图**。委托自己的整套作品时，回复里还会列出本次实交文件和缺件。
 
 ## 万物皆可表情包，皆可 Mascot Design
 
@@ -97,13 +139,13 @@ $mascot-design-icon
 
 ## 我该下哪个？
 
-**第一次用，拿第一份就够了。** 里面已经有技能和踩踩的 18 张示例图。
+**本地跟练选第一份，Claude 网页上传选第二份。** 只想先收图，拿第三份。
 
-| 想做什么 | 解压后打开 |
+| 想做什么 | 拿到后怎么用 |
 | --- | --- |
-| [离线第一课 · 约 24 MB](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-first-lesson-3.1.1.zip) | `从这里开始.html`，选回复、复制安装请求、写自己的故事 |
-| [只装技能](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-3.1.1.zip) | 按[安装说明](skills/mascot-design-icon/先读我.md)放好整个技能文件夹 |
-| [只看踩踩](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-example-3.1.1.zip) | `puddle` 里的三档图标、实寸预览、两张板、三视图和九个动作 |
+| [离线第一课 · 约 24 MB](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-first-lesson-3.1.2.zip) | `从这里开始.html`，选回复、复制安装请求、写自己的故事 |
+| [只装技能](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-3.1.2.zip) | [按工具安装](starter/START-HERE.md#install)。本地复制整个技能文件夹，Claude 网页端上传这份 ZIP |
+| [只看踩踩](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-example-3.1.2.zip) | `puddle` 里的三档图标、实寸预览、两张板、三视图和九个动作 |
 
 <details>
 <summary>收藏原版图册、90 张透明表情和校验文件</summary>
@@ -112,7 +154,7 @@ $mascot-design-icon
 
 这里保留了早期全部角色。当前图鉴精选九位。上面的 27 件清单对照的是当时的完整创作目录，公开下载收录的是精选文件。
 
-[第一课、技能和示例校验值](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/FIRST-LESSON-SHA256SUMS.txt) · [图册和贴纸校验值](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/GALLERY-SHA256SUMS.txt) · [历史附件](https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1)
+[第一课、技能和示例校验值](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/FIRST-LESSON-SHA256SUMS.txt) · [图册和贴纸校验值](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/GALLERY-SHA256SUMS.txt) · [历史附件](https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1)
 
 </details>
 

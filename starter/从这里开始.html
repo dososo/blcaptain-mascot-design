@@ -10,7 +10,7 @@
 </head>
 <body id="top">
 <header>
-  <a class="brand" href="#top"><img src="../examples/puddle/icon-64.png" alt="">万物有戏 <small>3.1.1</small></a>
+  <a class="brand" href="#top"><img src="../examples/puddle/icon-64.png" alt="">万物有戏 <small>3.1.2</small></a>
   <nav aria-label="使用步骤"><a href="#install">安装</a><a href="#check">确认</a><a href="#draw">开画</a><a href="#decide">定稿</a><a href="#files">拿图</a><a href="#next">续作</a><a href="#help">排错</a></nav>
   <a lang="en" href="START-HERE.html">English</a>
 </header>
@@ -37,32 +37,59 @@
     <div id="fallback"><p><a href="../examples/puddle/05.png" target="_blank" rel="noopener">05 好耶</a> · <a href="../examples/puddle/09.png" target="_blank" rel="noopener">09 救命呀</a> · <a href="../examples/puddle/12.png" target="_blank" rel="noopener">12 累扁了</a></p><p class="note">关闭脚本时，请直接取文件并手动复制示范文字。</p></div>
   </div>
   <section id="install"><h2><span>01</span>先把技能放好</h2><div>
-    <p>接下来要用能读写项目、看图和生成图片的电脑端 Codex。技能不含模型和额度。先了解所用服务的费用和素材处理方式，只用有权使用的内容。</p>
-    <ol>
-      <li>完整解压新手包。找到同时有本页和 <code>mascot-design-icon</code> 文件夹的那一层。</li>
-      <li>在 Codex 中把这一层作为项目打开。先读技能文件，确认愿意启用。</li>
-      <li>保留「仅本项目」，复制下面一段，粘贴到项目对话里发送。</li>
-    </ol>
-    <details><summary>想装到手头已有的项目？</summary>
+    <p>选你正在用的 AI Agent。安装请求随工具和使用范围变化，本页不会替你安装或上传。</p>
+    <div id="picker" hidden>
+      <label for="client">我在用</label>
+      <select id="client">
+        <option value="">选择工具…</option>
+        <option value="claude" data-project=".claude" data-personal="~/.claude">Claude Code</option>
+        <option value="codex" data-project=".agents" data-personal="~/.agents">Codex</option>
+        <option value="gemini" data-project=".gemini" data-personal="~/.gemini">Gemini CLI</option>
+        <option value="copilot" data-project=".github" data-personal="~/.copilot">VS Code · GitHub Copilot</option>
+        <option value="web">Claude 网页版</option>
+        <option value="other">其他 AI Agent</option>
+      </select>
+      <p id="switch" class="note" role="status"></p>
+    </div>
+    <div id="local" hidden>
+      <ol>
+        <li>完整解压第一课，先检查技能文件。把同时放着本页和 <code>mascot-design-icon</code> 文件夹的那一层作为项目打开。</li>
+        <li>先用「仅本项目」。把下方请求复制到项目对话，核对目录再发。想在其他项目使用，可选「个人多项目」。</li>
+      </ol>
+      <details><summary>想装到手头已有的项目？</summary>
     <p>先检查有没有同名文件夹，已有副本先比较版本。把完整的 <code>mascot-design-icon</code> 文件夹复制到项目主目录，再打开那个项目，别覆盖旧文件。</p></details>
-    <fieldset id="scope"><legend>使用范围</legend>
+      <fieldset id="scope"><legend>使用范围</legend>
       <div class="options"><input type="radio" id="only" name="scope" checked><label for="only">仅本项目</label>
       <input type="radio" id="all" name="scope"><label for="all">个人多项目</label></div>
       <p id="scope-note" class="note" role="status"></p>
-      <div class="project"><blockquote class="say" data-action="复制项目安装请求"><p>请把项目主文件夹里的 mascot-design-icon 整个复制到本项目的 .agents/skills/mascot-design-icon，缺的父目录可以创建。先核对源 SKILL.md 的名称、版本 3.1.1 和配套文件。缺件、已安装同名技能或没权限就停下告诉我。不覆盖、不运行脚本、不改配置。复制后比对文件，告诉我已安装的 SKILL.md 完整路径和版本。</p></blockquote></div>
-      <div class="personal"><p class="note">供同一台电脑的其他项目使用，可能需要允许写入个人目录。</p><blockquote class="say" data-action="复制个人安装请求"><p>请把项目主文件夹里的 mascot-design-icon 整个复制到我的个人技能目录 ~/.agents/skills/mascot-design-icon，缺的父目录可以创建。先核对源 SKILL.md 的名称、版本 3.1.1 和配套文件。缺件、已安装同名技能或没权限就停下告诉我。不覆盖、不运行脚本、不改配置。复制后比对文件，告诉我已安装的 SKILL.md 完整路径和版本。</p></blockquote></div>
+      <div class="project"><blockquote class="say" data-action="复制项目安装请求"><p>请把项目主文件夹里的 mascot-design-icon 整个复制到本项目的 <span data-target="project"></span>，缺的父目录可以创建。先核对源 SKILL.md 的名称、版本 3.1.2 和配套文件。缺件、已安装同名技能或没权限就停下告诉我。不覆盖、不运行脚本、不改配置。复制后比对文件，告诉我已安装的 SKILL.md 完整路径和版本。</p></blockquote></div>
+      <div class="personal"><p class="note">供同一台电脑的其他项目使用，可能需要允许写入个人目录。</p><blockquote class="say" data-action="复制个人安装请求"><p>请把项目主文件夹里的 mascot-design-icon 整个复制到我的个人技能目录 <span data-target="personal"></span>，缺的父目录可以创建。先核对源 SKILL.md 的名称、版本 3.1.2 和配套文件。缺件、已安装同名技能或没权限就停下告诉我。不覆盖、不运行脚本、不改配置。复制后比对文件，告诉我已安装的 SKILL.md 完整路径和版本。</p></blockquote></div>
     </fieldset>
-    <p class="note">看到安装路径和 3.1.1 就能往下走。若复制按钮不可用，请直接选中蓝框里的文字复制。</p>
+    </div>
+    <div id="web"><p><strong>Claude 网页版</strong>　先检查<a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.2/mascot-design-icon-3.1.2.zip" rel="noopener" target="_blank">纯技能 ZIP</a> 的内容。把这份原始 ZIP 通过「Plugins → Add → Upload plugin」上传并启用。旧侧栏可走「Customize → Skills → + → Create skill → Upload a skill」。确认已开放代码执行、文件创建及组织权限。第一课 ZIP 留在电脑上看。<a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude" rel="noopener" target="_blank">Claude 官方步骤</a></p></div>
+    <div id="other"><p><strong>其他 AI Agent</strong>　支持 <a href="https://agentskills.io/specification" rel="noopener" target="_blank">Agent Skills</a> 的工具，按它的说明导入或放到对应目录。只会读文件的工具，可以让它在本次对话里打开 <code>mascot-design-icon/SKILL.md</code> 并按需读取引用文件。这属于手动使用，不会自动安装。</p></div>
+    <div id="manual">
+      <p>手动安装时，把整个 mascot-design-icon 文件夹复制到下列一个父目录。每行先列项目，再列个人。</p>
+      <dl>
+        <dt>Claude Code</dt><dd><code>.claude/skills/</code> · <code>~/.claude/skills/</code></dd>
+        <dt>Codex</dt><dd><code>.agents/skills/</code> · <code>~/.agents/skills/</code></dd>
+        <dt>Gemini CLI</dt><dd><code>.gemini/skills/</code> · <code>~/.gemini/skills/</code></dd>
+        <dt>VS Code · GitHub Copilot</dt><dd><code>.github/skills/</code> · <code>~/.copilot/skills/</code></dd>
+      </dl>
+    </div>
+    <details><summary>能加载技能，就一定能画图吗？</summary>
+      <p><strong>要画新图</strong>，当前对话得能看图、生图、保存文件。随包导出工具用到 Node.js、sharp、Playwright、Chrome 或 Chromium 及中文字体。请先核对服务权限、费用和素材去向。技能不含模型或额度。纯文字对话可以先做构思和绘图指令。</p><p><strong>验证范围</strong>　已在隔离环境实测 Codex CLI 0.154.0、Claude Code 2.1.296 的项目和个人目录发现。其他入口依据对应官方说明。发现技能后，还要单独确认本次对话能否出图、导出。</p>
+    </details>
   </div></section>
-  <section id="check"><h2><span>02</span>在新对话里找到它</h2><div>
-    <p>在刚才的项目里<strong>新建一个对话</strong>，发下面这句。这一步只检查环境，先不画图。</p>
-    <blockquote class="say" data-action="复制检查请求"><p>请打开本对话已发现的 mascot-design-icon 技能，告诉我实际读到的 SKILL.md 路径、名称和版本。没发现请直说，别用解压出来的原始副本代替，另查能否看图、生成图片、保存文件。没有实测的能力请说明。先不画图。</p></blockquote>
-    <p>要看到版本 <b>3.1.1</b>，安装路径要和上一步相同，以 <code>.agents/skills/mascot-design-icon/SKILL.md</code> 结尾。只读到解压目录，就回去查安装位置。</p>
-    <p class="note">技能列表里显示「吉祥物与应用图标」。缺少生图能力时先练上面的选图，再看<a href="#help">排错</a>。</p>
+  <section id="check"><h2><span>02</span>开画前先点名</h2><div>
+    <p>在同一项目或账号里新建对话。能从菜单选中技能就先选中它。手动使用时，把文件夹再指给助手。</p>
+    <blockquote class="say" data-action="复制检查请求"><p>检查本次对话能否使用 mascot-design-icon。告诉我实际读到的名称、版本和安装位置，看不到就说明。区分已启用技能和手动打开的文件。分别检查能否看图、生图、保存文件、运行展示板导出工具，未实测的标出来。先不出图、不装工具、不付费。</p></blockquote>
+    <p id="expected" class="note" hidden>核对安装位置和 3.1.2 版本。预计路径为 <code></code></p>
+    <p class="note">仅能读取解压副本时，先核对安装或启用状态。复制按钮不可用时请直接选中文字。缺少图片工具时可以先练选图，或看 <a href="#help">排错</a>。</p>
   </div></section>
   <section id="draw"><h2><span>03</span>先等那一声「啪嗒」</h2><div>
     <p>现在发第一句。想让人一眼看出它喜欢下雨，就把画面停在鞋底碰到水的那一刻。</p>
-    <blockquote class="say" data-action="复制第一句话"><p>$mascot-design-icon 我做了个小朋友雨天出门探险的应用。主角是一只黄色雨靴，黄翻口，深绿齿底，专挑水洼踩。先画它刚踩出水花那一刻的图标。给我看方图和小图预览，等我选定再继续。</p></blockquote>
+    <blockquote class="say" data-action="复制第一句话"><p>请用 mascot-design-icon 技能。 我做了个小朋友雨天出门探险的应用。主角是一只黄色雨靴，黄翻口，深绿齿底，专挑水洼踩。先画它刚踩出水花那一刻的图标。给我看方图和小图预览，等我选定再继续。</p></blockquote>
     <p>先收到一枚图标和小图对照。生成会有变化。下面是踩踩定稿的实寸预览。</p>
     <a target="_blank" rel="noopener" title="新标签页打开原图" href="../examples/puddle/preview.png"><img class="preview" src="../examples/puddle/preview.png" width="448" alt="浅色、深色、圆角、圆形和灰度下的踩踩"></a>
     <p class="note">窄屏会缩图。点开原图，在电脑上按 100% 查看。</p>
@@ -83,6 +110,49 @@
       <dt>跟练样例</dt><dd>打开解压包里的 <code>puddle/12.png</code>。你会看见瘪成一团的踩踩。<code>05.png</code> 是「好耶」。</dd>
       <dt>你自己的成品</dt><dd>如果拿到的是压缩包，先完整解压。看 <code>输出</code> 里的两张板、三档图标和预览。再按 <code>角色.json</code> 的顺序去 <code>角色</code> 取件。01–03 是正侧背，04–12 是九张无字透明表情。你的第 12 张可能在笑。</dd>
     </dl>
+    <details id="inventory"><summary>完整作品包里，每个文件做什么？</summary>
+      <p>以一位主角、九张表情、自动黑白字标为例，快捷排版共 <strong>24 件</strong>（22 张 PNG、1 份 JSON、1 份 Markdown）。完整自排版还会保留 <code>版面.html</code>，共 <strong>25 件</strong>。踩踩原套另附作品首页和创作记录，所以是 <strong>27 件</strong>。压缩包外壳不计数。</p>
+      <p>下表用踩踩的动作和尺寸举例。你自己的作品以交付表和角色资料为准。</p>
+      <table><caption>作品根目录</caption><tbody>
+        <tr><th scope="row"><code>原画.png</code></th><td>选定的方图原件，决定续作画谁。</td></tr>
+        <tr><th scope="row"><code>主视觉.png</code></th><td>独立的场景横幅。踩踩这张是 1774 × 887。</td></tr>
+        <tr><th scope="row"><code>角色.json</code></th><td>角色名、性格、色值、动作顺序与回话。色样存在这里。</td></tr>
+        <tr><th scope="row"><code>版面.html</code></th><td>自排版时保留。角色展示板的排版源文件，保留相对路径。</td></tr>
+      </tbody></table>
+      <table><caption>角色/ · 三视图与九张表情</caption><tbody>
+        <tr><th scope="row"><code>01.png</code></th><td>正面，核对五官、鞋头和鞋底。</td></tr>
+        <tr><th scope="row"><code>02.png</code></th><td>侧面或斜侧，核对厚度和轮廓。</td></tr>
+        <tr><th scope="row"><code>03.png</code></th><td>背面，核对转过去还能认出的特征。</td></tr>
+        <tr><th scope="row"><code>04.png</code></th><td>表情 1 · 早呀！</td></tr>
+        <tr><th scope="row"><code>05.png</code></th><td>表情 2 · 好耶！</td></tr>
+        <tr><th scope="row"><code>06.png</code></th><td>表情 3 · 哎哟</td></tr>
+        <tr><th scope="row"><code>07.png</code></th><td>表情 4 · 我不服</td></tr>
+        <tr><th scope="row"><code>08.png</code></th><td>表情 5 · 喜欢！</td></tr>
+        <tr><th scope="row"><code>09.png</code></th><td>表情 6 · 救命呀</td></tr>
+        <tr><th scope="row"><code>10.png</code></th><td>表情 7 · 哇呜呜</td></tr>
+        <tr><th scope="row"><code>11.png</code></th><td>表情 8 · 冲呀！</td></tr>
+        <tr><th scope="row"><code>12.png</code></th><td>表情 9 · 累扁了</td></tr>
+      </tbody></table>
+      <table><caption>输出/ · 八张图与一份续作说明</caption><tbody>
+        <tr><th scope="row"><code>图标-1024.png</code></th><td>1024 × 1024，不透明应用方图。</td></tr>
+        <tr><th scope="row"><code>图标-64.png</code></th><td>64 × 64，看神情和动作。</td></tr>
+        <tr><th scope="row"><code>图标-32.png</code></th><td>32 × 32，遮住名字检查辨识度。</td></tr>
+        <tr><th scope="row"><code>实寸预览.png</code></th><td>448 × 226，原尺寸对照深浅底、圆角、圆形和灰度。</td></tr>
+        <tr><th scope="row"><code>角色展示板.png</code></th><td>造型、性格、配色和场景。踩踩为 1824 × 5464。</td></tr>
+        <tr><th scope="row"><code>表情包展示板.png</code></th><td>九张动作配九句回话。踩踩为 1824 × 2244。</td></tr>
+        <tr><th scope="row"><code>字标-黑.png</code></th><td>黑色透明字标，放浅底。</td></tr>
+        <tr><th scope="row"><code>字标-白.png</code></th><td>白色透明字标，放深底看。</td></tr>
+        <tr><th scope="row"><code>续作.md</code></th><td>固定特征、可变动作、色样和编号。加第十张时带上它。</td></tr>
+      </tbody></table>
+      <table><caption>踩踩原套另附 · 根目录</caption><tbody>
+        <tr><th scope="row"><code>打开作品.html</code></th><td>当时制作的整套浏览页。</td></tr>
+        <tr><th scope="row"><code>创作记录.md</code></th><td>当时的设计过程，公开前先复核隐私。</td></tr>
+      </tbody></table>
+      <table><caption>按需定制的字标</caption><tbody>
+        <tr><th scope="row"><code>字标.png</code></th><td>根目录的定制透明原件，使用时保留。</td></tr>
+        <tr><th scope="row"><code>输出/彩色字标.png</code></th><td>开启彩色字标时，配套脚本用这一件替代黑白两件。</td></tr>
+      </tbody></table>
+    </details>
     <details><summary>能看见图，却找不到文件</summary><blockquote class="say" data-action="复制取件请求"><p>请把这套成品的图标、两张展示板、九张单图和整包路径列出来，让我能逐个打开。帮我找出「累扁了」那一张。没有对应文件就直说，先别补画。</p></blockquote></details>
   </div></section>
   <section id="next"><h2><span>06</span>又一个水洼！</h2><div>
@@ -92,12 +162,12 @@
       <p>刚才的靴筒瘪着，现在它挺起来了。上面用的是现成的第 11 号图。下面试着为自己的角色另添一张。</p>
     </details>
     <p>在自己的完整作品包里，附上 <code>原画.png</code>、三个转面和 <code>输出/续作.md</code>。只有教学样例时，改用 1024 图标与 01–03 参考，造型可能会有差异。</p>
-    <blockquote class="say" data-action="复制续作请求"><p>$mascot-design-icon 延续我附图里的造型。若附有续作说明，沿用里面的设定。补画一张「等等，前面还有一个！」靴筒一下子弹了起来，鞋尖已经朝向水洼。另存透明单图，保留原套。</p></blockquote>
+    <blockquote class="say" data-action="复制续作请求"><p>请用 mascot-design-icon 技能。 延续我附图里的造型。若附有续作说明，沿用里面的设定。补画一张「等等，前面还有一个！」靴筒一下子弹了起来，鞋尖已经朝向水洼。另存透明单图，保留原套。</p></blockquote>
     <div id="custom" hidden>
       <h3>轮到你的主角了</h3>
       <p>改下面三处，蓝框里会变成你的第一句话。留空时使用示例。内容只在当前页面组合。</p>
       <div class="fields"><label>帮谁做什么<input type="text" maxlength="110" autocomplete="off" placeholder="提醒我给花浇水"></label><label>谁来演<input type="text" maxlength="110" autocomplete="off" placeholder="一只小水壶"></label><label>它在干什么<input type="text" maxlength="110" autocomplete="off" placeholder="踮起脚尖够最高的花瓣"></label></div>
-      <blockquote class="say" data-action="复制我的创意"><p>$mascot-design-icon 画一只踮脚浇花的小水壶，先给我看图标。</p></blockquote>
+      <blockquote class="say" data-action="复制我的创意"><p>请用 mascot-design-icon 技能。 画一只踮脚浇花的小水壶，先给我看图标。</p></blockquote>
     </div>
   </div></section>
   <section id="help"><h2><span>07</span>卡住了，接着来</h2><div>
@@ -109,11 +179,11 @@
       <p>只有文字工具时可以先写好委托。换到能看图、画图和读写文件的环境再继续。导出若缺依赖，先核对需要的软件和安装范围。</p>
     </details>
     <details><summary>只想画一枚图标，或只要贴纸</summary>
-      <blockquote class="say" data-action="复制单图请求"><p>$mascot-design-icon 只为雨天探索应用设计一枚踩水的雨靴图标。给我三档图标和实寸预览。</p></blockquote>
-      <blockquote class="say" data-action="复制九张请求"><p>$mascot-design-icon 用我附的角色画九种不同动作。给我九张无字透明表情和带回话的九宫格合览。</p></blockquote>
+      <blockquote class="say" data-action="复制单图请求"><p>请用 mascot-design-icon 技能。 只为雨天探索应用设计一枚踩水的雨靴图标。给我三档图标和实寸预览。</p></blockquote>
+      <blockquote class="say" data-action="复制九张请求"><p>请用 mascot-design-icon 技能。 用我附的角色画九种不同动作。给我九张无字透明表情和带回话的九宫格合览。</p></blockquote>
     </details>
     <details><summary>只想借鉴参考图的风格</summary>
-      <blockquote class="say" data-action="复制参考请求"><p>$mascot-design-icon 只参考附图的明亮色彩和柔软质感，给我的应用设计新角色。先让我看图标。</p></blockquote>
+      <blockquote class="say" data-action="复制参考请求"><p>请用 mascot-design-icon 技能。 只参考附图的明亮色彩和柔软质感，给我的应用设计新角色。先让我看图标。</p></blockquote>
     </details>
   </div></section>
 </main>

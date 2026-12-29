@@ -33,7 +33,9 @@ EXAMPLE['puddle/icon-1024.png'] = 'examples/icons/09.png'
 def write_package(out, suffix, files):
     path = out / f'{SKILL}{suffix}-{VERSION}.zip'
     with ZipFile(path, 'x') as archive:
-        for name, src in sorted({**LEGAL, **files}.items()):
+        # 单独上传技能时，ZIP 只含一个技能目录，署名和许可随目录一起走。
+        legal = LEGAL if suffix else {f'{SKILL}/{n}': n for n in LEGAL}
+        for name, src in sorted({**legal, **files}.items()):
             source = ROOT / src
             if source.resolve() != source or not source.is_file():
                 raise ValueError(src)

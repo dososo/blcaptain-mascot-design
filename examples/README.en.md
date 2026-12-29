@@ -12,7 +12,7 @@
 
 **Try directing three frames.** In each spread, find the icon, five colors, three views and nine poses. Read the tiny plot. Pick three files to tell it without words, then open the answer. There is more than one good cut.
 
-[Join the first lesson](../starter/START-HERE.en.md) to install the skill. In a fresh chat, type `$mascot-design-icon` and paste a brief below. These examples were written from finished artwork. Results will vary.
+[Choose your agent in the first lesson](../starter/START-HERE.en.md#install). In a fresh chat, start with “Use the mascot-design-icon skill.” Then paste any brief below. These examples were written from finished artwork. Results will vary.
 
 The file numbers match the archive. [All ten sets](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip) · [90 stickers](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip)
 
