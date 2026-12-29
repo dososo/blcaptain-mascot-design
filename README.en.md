@@ -100,16 +100,16 @@ For “I’m spent”, open `puddle/12.png` in the sample. To draw another pose 
 
 **Take the icon to your app, the boards to your team and the stickers to your group chat.** [Open the file-by-file inventory](docs/guide.en.md#files) for exact names, variations and sample images.
 
-| What you get | Where to find it and how to use it |
-| --- | --- |
-| Art · 2 | `原画.png` is the approved square original. Use `主视觉.png` as a wide hero image. |
-| App icon · 3 | In `输出/`, use `图标-1024.png` for the large square, `图标-64.png` and `图标-32.png` for small-size checks. |
-| Preview · 1 | `输出/实寸预览.png` shows light, dark, rounded, circular and grayscale treatments. View at 100%. |
-| Views · 3 | `角色/01.png`, `02.png`, `03.png` show the front, side and back on transparent backgrounds. |
-| Stickers · 9 | `角色/04.png` through `12.png` are individual, transparent and text-free. Drop one into a chat. |
-| Boards · 2 | `输出/角色展示板.png` presents the character and palette. `输出/表情包展示板.png` pairs nine poses with short replies. |
-| Wordmarks · 2 | `输出/字标-黑.png` for light surfaces and `输出/字标-白.png` for dark ones. Both are transparent. |
-| References · 2 | `角色.json` maps colors and captions to the files. `输出/续作.md` tells the next artist what to keep. |
+| Qty | Files and uses |
+| :-: | --- |
+| 2 | **Original and hero**<br>`原画.png` anchors future art.<br>`主视觉.png` is a wide banner. |
+| 3 | **App icons** · `输出/`<br>`图标-1024.png` is the large square.<br>`图标-64.png` checks expression.<br>`图标-32.png` checks silhouette. |
+| 1 | **Preview** · `输出/`<br>`实寸预览.png` compares light and dark backgrounds, masks and grayscale at 100% zoom. |
+| 3 | **Views** · `角色/`<br>`01.png`, `02.png` and `03.png` show the front, side and back on transparent backgrounds. |
+| 9 | **Stickers** · `角色/`<br>`04.png` through `12.png` are transparent, text-free reactions ready to send. |
+| 2 | **Boards** · `输出/`<br>`角色展示板.png` presents the character and palette.<br>`表情包展示板.png` pairs each pose with a reply. |
+| 2 | **Wordmarks** · `输出/`<br>`字标-黑.png` for light backgrounds.<br>`字标-白.png` for dark ones. |
+| 2 | **References**<br>`角色.json` maps colors and captions to files.<br>`输出/续作.md` explains what to keep in the next drawing. |
 
 For one character with nine stickers and automatic black and white wordmarks, the quick layout includes **24 files** (22 PNGs, one JSON file and one Markdown file). A custom board adds `版面.html`, bringing a full custom layout to **25**. Puddle’s original **27** also included a local viewer and process notes. Counts exclude the ZIP.
 
