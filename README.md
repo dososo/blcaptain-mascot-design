@@ -4,17 +4,37 @@
 
 ![万物有戏 · 一枚图标，一个会接话的角色。黄色雨靴正往水洼里跳。](docs/art/zh.jpg)
 
-**万物有戏** 是给 Codex 用的吉祥物设计技能。说说你的产品是做什么的，它会从一个生活里的小动作出发，设计应用图标，再把同一个角色画成三视图和九张能发给朋友的表情。
+**万物有戏** 是一款给 Codex 用的吉祥物设计技能。说一句你的产品是做什么的，把它画成一枚应用图标、一个有脾气的角色，再让它替你回九句话。
 
-> 万物皆可表情包，皆可 Mascot Design。
+**[开始画](#start)**　·　[逛十个案例](examples/README.md)　·　[抄八种用法](docs/guide.md)　·　[拿贴纸](#downloads)
 
-[![十枚图标。上排是爆米、鼓鼓、夜兜、小声和红豆邮差，下排是乌溜、调色尾、阿嚼、踩踩和绒团。](docs/art/icons.jpg)](examples/icons)
+## 请一滴墨喝奶茶，话得一次说完
 
-**爆米** 还没听到笑点，桶就开始抖了。**红豆邮差** 嘴上说保密，旗子却先竖了起来。**调色尾** 每见到一种新颜色，都要拿自己的尾巴比一比。
+[![你问「有空吗？」乌溜歪头。「我请你喝奶茶。」它飞奔而来。「顺便帮我搬家。」它化成了一滩。](docs/art/chat-zh.jpg)](examples/README.md#ink)
 
-[图标原图](examples/icons) · [踩踩示例包](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-example-3.1.1.zip) · [美术方法](skills/mascot-design-icon/references/art.md)
+乌溜没说一个字。你甚至能猜到它是从哪条消息开始后悔的。
 
-## 从一句话开始
+直接拿去回消息　[嗯？](examples/replies/ink-07.png)　·　[马上到](examples/replies/ink-05.png)　·　[我化了](examples/replies/ink-12.png)
+
+## 万物皆可表情包，皆可 Mascot Design
+
+[![十枚图标。上排是爆米、鼓鼓、夜兜、小声和红豆邮差，下排是乌溜、调色尾、阿嚼、踩踩和绒团。](docs/art/icons.jpg)](examples/README.md)
+
+[给观影手帐挑个胆小鬼](examples/README.md#pop)　·　[找只兔子听秘密](examples/README.md#hush)　·　[让冰箱替你记菜](examples/README.md#chomp)
+
+**[翻开十个角色的图鉴 →](examples/README.md)**　每个都有一句能照着写的委托、五个色值、三视图、九张表情和两张展示板。也可以[逐张取十枚图标](examples/icons)。
+
+<a name="start"></a>
+
+## 第一次用，三步开画
+
+你需要能读写项目文件、看图和生成图片的 Codex。技能包不含模型或生图额度，费用和可用工具取决于你使用的服务。开始前请确认素材可用，保密内容不要发给外部服务。
+
+1. **[下载新手包](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-starter-3.1.1.zip)**，完整解压，双击打开 `从这里开始.html`。页面可离线阅读，安装和验证用的句子都能复制。
+2. **选一个项目。** 第一次用，直接在 Codex 里打开同时放着引导页和 `mascot-design-icon` 文件夹的那一层。如有同名文件夹，先比较版本，别覆盖。想用已有项目，就把整个技能文件夹复制到项目主目录，再打开项目。读过文件后，把引导页里的「仅本项目」安装请求发给 Codex。
+3. **开一个新对话。** 按引导确认发现的技能来自 `.agents/skills/mascot-design-icon/SKILL.md`，版本是 **3.1.1**。把下面例子里的雨天应用换成你的点子，发给 Codex。
+
+## 别人绕开水洼，它偏要挨个踩
 
 ```text
 $mascot-design-icon
@@ -24,42 +44,64 @@ $mascot-design-icon
 先给我看图标。
 ```
 
-我们给这只小雨靴起名叫 **踩踩**。别人绕开水洼，它偏要挨个踩。高靴筒、金黄翻口和深绿齿底让它转过身也认得出来。说「好耶」时整只靴子弹出水面，说「累扁了」时连靴筒都撑不住了。
+这只小雨靴叫 **踩踩**。高靴筒、金黄翻口和深绿齿底让它转过身也认得出来。说「好耶」时整只靴子弹出水面，说「累扁了」时连靴筒都撑不住了。
 
-[![左侧是踩踩的角色设计、色样和雨天场景。右侧是三视图与九张表情，从早呀到累扁了。](docs/art/puddle.jpg)](examples/puddle)
+[![左侧是踩踩的角色设计、色样和雨天场景。右侧是三视图与九张表情，从早呀到累扁了。](docs/art/puddle.jpg)](examples/README.md#puddle)
 
 <p align="center">
   <a href="examples/puddle/character-board.png">角色板</a> · <a href="examples/puddle/sticker-board.png">表情板</a> · <a href="examples/puddle/05.png">「好耶！」贴纸</a>
 </p>
 
-画完还要缩小看。先在 **32 像素** 下认角色、看动作，再到 **64 像素** 对照浅底、深底、圆角、圆形和灰度。遮住名字，看看第一眼读到了什么。窄屏会自动缩图。要看实际尺寸，请将[预览原图](examples/puddle/preview.png)保存到本机，以 100% 比例查看。
+<details>
+<summary><strong>缩到 32 像素，还认得它吗？</strong></summary>
+
+先在 **32 像素** 下认角色、看动作，再到 **64 像素** 对照浅底、深底、圆角、圆形和灰度。遮住名字，看看第一眼读到了什么。窄屏会自动缩图。要看实际尺寸，请将[预览原图](examples/puddle/preview.png)保存到本机，以 100% 比例查看。
 
 <p align="center">
   <a href="examples/puddle/preview.png"><img width="448" src="examples/puddle/preview.png" alt="踩踩的 32 和 64 像素模拟预览，上浅下深，最后一列是灰度"></a>
 </p>
 
-## 第一次用，跟着做就好
+</details>
 
-你需要能读写项目文件、看图和生成图片的 Codex。技能包不含模型或生图额度，费用和可用工具取决于你使用的服务。开始前请确认素材可用，保密内容不要发给外部服务。
+再来一题？[还没想好画什么](docs/guide.md#idea) · [只要图标](docs/guide.md#icon) · [交付整套](docs/guide.md#kit) · [给老角色添第十张表情](docs/guide.md#extra)
 
-1. **[下载新手包](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-starter-3.1.1.zip)**，完整解压，双击打开 `从这里开始.html`。页面可离线阅读，安装和验证用的句子都能复制。
-2. **选一个项目。** 第一次用，直接在 Codex 里打开同时放着引导页和 `mascot-design-icon` 文件夹的那一层。已有项目才需要先把整个技能文件夹复制到项目主目录，再打开项目。读过文件后，把引导页里的「仅本项目」安装请求发给 Codex。遇到同名目录先核对版本，别覆盖。
-3. **开一个新对话。** 按引导确认发现的技能来自 `.agents/skills/mascot-design-icon/SKILL.md`，版本是 **3.1.1**。把上面那句里的应用换成你的想法，就能开始了。
+## 一句「出事了」，谁来演？
 
-熟悉技能安装的用户可以直接[下载纯技能包](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-3.1.1.zip)，把整个 `mascot-design-icon` 放到项目的 `.agents/skills/` 下。也可以从仓库的 [skills 目录](skills) 取同一份。个人安装、旧版处理和找不到技能时的检查见[先读我](skills/mascot-design-icon/先读我.md)。
+[![爆米戴上眼镜、偷看、哭花了脸。红豆邮差收信、塞满、闭嘴。绒团从毛线里窥看、藏好、扑出去。](docs/art/encore.jpg)](examples/README.md)
 
-## 想拿什么，就说什么
+- [爆米](examples/README.md#pop) 买了恐怖片的票。开场戴好眼镜，正片全靠偷看，散场哭得比主角还惨。
+- [红豆邮差](examples/README.md#post) 收到第一封信时笑眯眯。到第九十九封，信箱满了，嘴也闭紧了。
+- [绒团](examples/README.md#yarn) 听见自己的名字，立刻缩回毛线球。露在外面的那截线偏偏动了一下。
 
-| 你可以这样说 | 会拿到什么 |
+再往前翻，还有一把靠坐垫偷笑的椅子。
+
+[![笑场的三种做法，平面、纸雕和短绒。](docs/art/chair.jpg)](docs/studio.md)
+
+[逛画室，看七件早期作品和三次改稿 →](docs/studio.md)　猜猜哪一稿把「憋气」画成了「求亲亲」。
+
+<a name="downloads"></a>
+
+## 挑一份带走
+
+| 你想做什么 | 下载后从哪里开始 |
 | --- | --- |
-| 「给观影手帐只做一枚图标。」 | 1024、64、32 像素方图和实寸预览 |
-| 「让这只雨靴替我回九句话。」 | 九张无字透明 PNG 和一张带回话的九宫格合览 |
-| 「给我的产品做一整套吉祥物。」 | 图标、原画、主视觉、三视图、九张表情、两张中文展示板、角色资料和续作说明 |
-| 「沿用上次的角色，添一张『马上到』。」 | 指定原画和续作说明后，另存新动作，保留原稿 |
+| [第一次用](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-starter-3.1.1.zip) | 解压新手包，打开 `从这里开始.html` |
+| [只装技能](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-3.1.1.zip) | 把整个技能文件夹放进项目的 `.agents/skills/` |
+| [先看踩踩](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-example-3.1.1.zip) | 打开 `puddle`，有 18 张 PNG |
+| [收齐十套图册](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-gallery-10.zip) | 完整解压后开 `index.html`，中英切换，200 张图，约 115 MB |
+| [只想斗图](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-stickers-90.zip) | 按角色取 90 张透明表情，约 26 MB |
 
-**三个视角和九个表情分开算。** 完整作品包里，`角色/01.png` 至 `03.png` 是转面，`04.png` 至 `12.png` 才是表情。两张板在 `输出` 里。下次接着画，请保留 `原画.png` 和 `输出/续作.md`。
+**做自己的整套设计时**，记得收好原画、三档图标、实寸预览、主视觉、三视图、九张透明贴纸、两张中文展示板、字标、角色资料和续作说明。公开图册精选了成品，保留每套 20 张图和两份资料。它和上面的贴纸包有 90 张图相同，下载一份图册就能收齐。
 
-[公开示例包](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-example-3.1.1.zip)收录的是踩踩的三档图标、预览、两张板和十二张透明单件。文件集中在 `puddle` 文件夹。示例由 AI 辅助创作，每次生成会有变化。这里展示的是静态设计和模拟预览，应用上架还要按目标平台制作与实测。
+[逐个文件查用途](docs/guide.md#files) · [安装与更新](skills/mascot-design-icon/先读我.md) · [原三包校验值](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/SHA256SUMS.txt) · [图册和贴纸校验值](https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/GALLERY-SHA256SUMS.txt)
+
+示例含 AI 辅助创作，生成结果会有变化。图中是静态设计和小图模拟，提交应用前还需按平台要求制作和实测。
+
+## 下一位，轮到谁？
+
+「一台怕打针的订书机。」这题你会怎么画？欢迎[来出道题](https://github.com/dososo/blcaptain-mascot-design/issues)，写下**一样东西和它的小脾气**。公开讨论里记得给未发布产品保密。
+
+喜欢就点仓库右上角的 **Star** 收藏。想看新角色和改稿过程，来 [GitHub 关注队长](https://github.com/dososo) 或在 [X 上找我](https://x.com/thinkszyg)。
 
 <details>
 <summary><strong>给开发者 · 查看源码、复跑导出和打包</strong></summary>
@@ -73,7 +115,7 @@ node skills/mascot-design-icon/scripts/board.cjs examples/icons/09.png preview-o
 python3 tools/package.py
 ```
 
-第一条需要上述运行环境，第二条只用 Python 3 标准库，在空的 `dist/` 中创建三个压缩包和校验清单。[封面和画廊源码](tools/showcase.cjs)使用 Playwright 与本地字体，重新排版会更新 `docs/art/`。安装用户无需运行这些命令。
+第一条需要上述运行环境，第二条只用 Python 3 标准库，在空的 `dist/` 中创建新手包、纯技能包、踩踩示例包和校验清单。十个角色的图册和贴纸包由之前的定稿单独整理。[封面和图标墙排版](tools/showcase.cjs)使用 Playwright 与本地字体，重新排版会更新 `docs/art/`。安装用户无需运行这些命令。
 
 </details>
 

@@ -1,0 +1,91 @@
+[← Home](../README.en.md) · [中文](studio.md) · [Meet the cast](../examples/README.en.md)
+
+# The seat that laughed before the movie started
+
+Try covering the face on a character sketch. What else could move enough to give the feeling away?
+
+## One seat, three finishes
+
+![The same red theater chair as flat shapes, layered paper and short plush. The cushion lifts one corner of its smile.](art/chair.jpg)
+
+Meet **Giggles (笑场)**, a folding theater seat. One corner of the cushion lifts into a smirk. The armrests look like little clenched fists.
+
+- **Flat shapes.** A dark seam between the red back and cushion keeps the smile readable at a glance.
+- **Cut paper.** The cushion sits just in front of the backrest. A sliver of shadow gives it depth.
+- **Short plush.** Light catches the fuzzy edges of the armrests. The eye and the single tooth stay crisp.
+
+To try this on your own design, attach an image you have permission to use.
+
+```text
+$mascot-design-icon
+Keep the pose, shape
+and signature detail.
+Try flat, cut paper
+and short plush.
+Show them together
+and save each as
+a separate square.
+```
+
+## Six friends from the sketchbook
+
+![A goose carrying a snail, butter on toast, a lifting sprout, a dandelion blowing a seed, a steaming kettle and a stretching orange cat.](art/archive.jpg)
+
+Read left to right, starting with the top row.
+
+**Goose Express · Running late**<br>
+The goose has already taken off. A snail has hitched a ride. That little blue coil against a red sky lets you find the slower friend on a second look.
+
+**Butter · Taking it easy**<br>
+Warm toast makes a wonderful bed. One buttery foot drips over the dark crust, right where the green background makes it stand out.
+
+**Sprout · I can lift it**<br>
+The rock is heavy enough. A ladybug hops on for good measure. A triangle of pink under the elbow makes the effort visible.
+
+**Puffball · One more breath**<br>
+A dandelion blows away one of its own seeds. Follow the curl of wind from the red lips to the upper right. A single seed gives the breeze a direction.
+
+**Kettle · Perfectly calm**<br>
+Hide the glaring eyes and the steam still gives the game away.
+
+**Snooze · Ninety percent awake**<br>
+The back legs are up. The front half is still in bed. A high arch and two outstretched paws tell you how long that last ten percent might take.
+
+## Three replies from the same prop
+
+![Three earlier studies. The goose hurries, hugs and naps. Butter jumps, hangs on and hides. The kettle pops its lid, pours tea and blows a heart.](art/classics.jpg)
+
+These earlier studies show three reactions per character. A full brief today asks for nine reactions from a single character.
+
+- **Goose Express** carries a friend, pulls them in for a hug and finally takes a nap alongside them.
+- **Butter** leaps for joy and hangs on for dear life. When it's time to hide, the toast becomes a blanket.
+- **Kettle** is so startled its lid pops off. That same spout can pour a comforting cup or send up a heart.
+
+Cover the faces again. If changing the mouth would turn one reaction into another, try shifting the character's weight.
+
+<a name="revisions"></a>
+
+## The case of the waving ear
+
+![Three pairs, earlier on the left and revised on the right. A pufferfish tucks in its mouth, a rabbit lowers a paw, and a chameleon reveals the base of its tail.](art/revisions.jpg)
+
+Each pair runs from **earlier sketch on the left to final icon on the right**. What do you see them doing?
+
+<details>
+<summary>Reveal the mix-ups and the fixes</summary>
+
+**Puff was holding a breath. It looked like a kiss.** The red mouth stood out too much. Tucking it between the cheeks and looking up at the surface helped. One intermediate draft read well but lost the fan tail and soft red spikes, so we took another pass. [See Puff](../examples/README.en.md#puff)
+
+**Hush was listening. It looked like a wave.** At small sizes the paw merged into the ear. Lowering it gave the tilted head and cupped ear room to speak. [See Hush](../examples/README.en.md#hush)
+
+**Swatch was studying a tail. Some saw a tongue.** The tip sat too close to the mouth. Moving the spiral to one side revealed where the tail begins. The eyes followed. The tongue reading is still worth checking at small sizes. [See Swatch](../examples/README.en.md#swatch)
+
+These observations came from independent AI agents reviewing images during development. Human preference and real-device performance remain untested here.
+
+</details>
+
+Try this with a friend. Ask who they see, then what the character is doing. Wait for both answers before you tell them what your app does.
+
+[Try eight briefs](guide.en.md) · [See the ninety stickers](../examples/README.en.md) · [Suggest an object](https://github.com/dososo/blcaptain-mascot-design/issues)
+
+These earlier examples include AI-assisted artwork. The images are static designs. © BLCaptain · [CC BY 4.0](../LICENSE-docs) · [NOTICE](../NOTICE)
