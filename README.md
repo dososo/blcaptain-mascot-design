@@ -1,5 +1,5 @@
 <p align="center">
-  <strong>简体中文</strong>　·　<a href="README.en.md">English</a>　　<a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-starter-3.1.1.zip"><strong>下载新手包 ↓</strong></a>　·　<a href="https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1">全部下载</a>
+  <strong>简体中文</strong> · <a href="README.en.md">English</a>　 <a href="https://github.com/dososo/blcaptain-mascot-design/releases/download/v3.1.1/mascot-design-icon-starter-3.1.1.zip"><strong>下载新手包</strong></a> · <a href="https://github.com/dososo/blcaptain-mascot-design/releases/tag/v3.1.1">全部下载</a>
 </p>
 
 ![万物有戏 · 一枚图标，一个会接话的角色。黄色雨靴正往水洼里跳。](docs/art/zh.jpg)
@@ -17,8 +17,10 @@
 ## 从一句话开始
 
 ```text
-用 $mascot-design-icon 给一款鼓励孩子雨天出门玩的应用设计吉祥物。
-先看图标，再给我角色展示板、九张表情和完整作品包。
+用 $mascot-design-icon
+给雨天亲子出游应用设计吉祥物。
+先看图标，再给我两张展示板、
+九张表情和完整作品包。
 ```
 
 我们给这只小雨靴起名叫 **踩踩**。别人绕开水洼，它偏要挨个踩。高靴筒、金黄翻口和深绿齿底让它转过身也认得出来。说「好耶」时整只靴子弹出水面，说「累扁了」时连靴筒都撑不住了。
@@ -26,10 +28,10 @@
 [![左侧是踩踩的角色设计、色样和雨天场景。右侧是三视图与九张表情，从早呀到累扁了。](docs/art/puddle.jpg)](examples/puddle)
 
 <p align="center">
-  <a href="examples/puddle/character-board.png">放大角色展示板</a>　·　<a href="examples/puddle/sticker-board.png">放大表情包展示板</a>　·　<a href="examples/puddle/05.png">取无字贴纸「好耶！」</a>
+  <a href="examples/puddle/character-board.png">角色板原图</a> · <a href="examples/puddle/sticker-board.png">表情板原图</a> · <a href="examples/puddle/05.png">取贴纸「好耶！」</a>
 </p>
 
-画完还要缩小看。先在 **32 像素** 下认角色、看动作，再到 **64 像素** 对照浅底、深底、圆角、圆形和灰度。试着遮住名字，看看第一眼读到了什么。
+画完还要缩小看。先在 **32 像素** 下认角色、看动作，再到 **64 像素** 对照浅底、深底、圆角、圆形和灰度。遮住名字，看看第一眼读到了什么。窄屏会自动缩图，请[打开预览原图](examples/puddle/preview.png)按 100% 比例查看。
 
 <p align="center">
   <a href="examples/puddle/preview.png"><img width="448" src="examples/puddle/preview.png" alt="踩踩的 32 和 64 像素模拟预览，上浅下深，最后一列是灰度"></a>
